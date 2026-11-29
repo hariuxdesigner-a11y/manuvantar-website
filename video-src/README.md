@@ -12,14 +12,17 @@ Each folder holds everything needed to re-render one service explainer.
 
 ## Voiceover
 
-Generated with [Piper TTS](https://github.com/rhasspy/piper) (MIT) using the **LibriTTS high** voice
-(`voice-en-us-libritts-high`, dataset licence **CC BY 4.0**, credit shown in the video and on the page), speaker 5:
+Generated with [Kokoro TTS](https://github.com/thewh1teagle/kokoro-onnx) (Apache 2.0, commercial use allowed),
+female voice **af_heart**, speed 0.98. Download `kokoro-v1.0.onnx` and `voices-v1.0.bin` from the
+[model-files-v1.0 release](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0) into `kokoro/`, then:
 
 ```bash
-echo "Your line" | python3 -m piper -m en-us-libritts-high.onnx -s 5 --noise-scale 0.5 --noise-w-scale 0.6 --length-scale 1.04 -f line.wav
+pip install kokoro-onnx soundfile
+python3 gen_vo.py                 # writes vo_k/*.wav + durations.json
+VO_DIR=vo_k python3 render.py     # re-render scenes to match the new timing
 ```
 
-To use a recorded human voiceover instead, replace the clips in `vo/`, re-run `timing.py` and `render.py`, and remux.
+To use a recorded human voiceover instead, put one WAV per scene in a folder with a `durations.json`, set `VO_DIR`, re-render and remux.
 
 ## Output
 

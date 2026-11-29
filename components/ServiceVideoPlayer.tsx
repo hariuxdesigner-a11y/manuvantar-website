@@ -59,7 +59,6 @@ export function ServiceVideoPlayer({ video }: { video: ServiceVideo }) {
             ))}
           </div>
         </details>
-        <span className="text-xs text-muted">Voiceover: Piper TTS, LibriTTS voice (CC BY 4.0)</span>
       </figcaption>
     </figure>
   );

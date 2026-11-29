@@ -1,5 +1,7 @@
 import json
-vo = json.load(open('vo/durations.json'))
+import os
+VO_DIR = os.environ.get('VO_DIR', 'vo')
+vo = json.load(open(f'{VO_DIR}/durations.json'))
 order = ["intro","what","overview","concept","design","engineering","printing","reinforce","finish","benefits","end"]
 lead = {"intro": 1.0}
 tail = {"end": 1.8, "overview": 1.0}
