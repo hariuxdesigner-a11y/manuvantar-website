@@ -1,0 +1,115 @@
+import type { Metadata } from "next";
+import { site } from "@/content/site";
+import type { Faq } from "@/content/types";
+
+export const absoluteUrl = (path = "/") => new URL(path, site.url).toString();
+
+export function pageMetadata({
+  title,
+  description,
+  path,
+  keywords,
+  type = "website",
+  publishedTime,
+}: {
+  title: string;
+  description: string;
+  path: string;
+  keywords?: string[];
+  type?: "website" | "article";
+  publishedTime?: string;
+}): Metadata {
+  const url = absoluteUrl(path);
+  return {
+    title: { absolute: title },
+    description,
+    keywords,
+    alternates: { canonical: url },
+    openGraph: {
+      title,
+      description,
+      url,
+      siteName: site.name,
+      locale: "en_IN",
+      type,
+      ...(publishedTime ? { publishedTime } : {}),
+    },
+    twitter: { card: "summary_large_image", title, description },
+  };
+}
+
+// ── JSON-LD builders
+export const organizationLd = () => ({
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": absoluteUrl("/#organization"),
+  name: site.name,
+  url: site.url,
+  email: site.email,
+  description: site.description,
+  logo: absoluteUrl("/icon.svg"),
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: site.address.locality,
+    postalCode: site.address.postalCode,
+    addressRegion: site.address.region,
+    addressCountry: site.address.countryCode,
+  },
+  ...(site.social.length ? { sameAs: site.social.map((s) => s.href) } : {}),
+});
+
+export const websiteLd = () => ({
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": absoluteUrl("/#website"),
+  url: site.url,
+  name: site.name,
+  publisher: { "@id": absoluteUrl("/#organization") },
+});
+
+export const breadcrumbLd = (items: { name: string; path: string }[]) => ({
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: items.map((it, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name: it.name,
+    item: absoluteUrl(it.path),
+  })),
+});
+
+export const serviceLd = (s: { name: string; description: string; path: string; serviceType: string; audience?: string[] }) => ({
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: s.name,
+  serviceType: s.serviceType,
+  description: s.description,
+  url: absoluteUrl(s.path),
+  provider: { "@id": absoluteUrl("/#organization") },
+  areaServed: { "@type": "Country", name: "India" },
+  ...(s.audience?.length
+    ? { audience: s.audience.map((a) => ({ "@type": "BusinessAudience", audienceType: a })) }
+    : {}),
+});
+
+export const faqLd = (faqs: Faq[]) => ({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+});
+
+export const articleLd = (a: { title: string; description: string; path: string; date: string }) => ({
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: a.title,
+  description: a.description,
+  datePublished: a.date,
+  dateModified: a.date,
+  mainEntityOfPage: absoluteUrl(a.path),
+  author: { "@id": absoluteUrl("/#organization") },
+  publisher: { "@id": absoluteUrl("/#organization") },
+});
