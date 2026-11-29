@@ -36,7 +36,7 @@ The twelve services are grouped by what they help a client do, so they read as a
 All connections live in one file (`content/connections.ts`). Each connection pairs one service with one industry and gives a specific use-case title and description. That single file drives:
 
 - **Service pages:** an "Applied across industries" section listing only the connected industries, each with its use case, linking to the industry page.
-- **Industry pages:** a "Relevant services and use cases" section, grouped by capability group. Each item has an anchor (e.g. `/industries/pharmaceuticals#2d-3d-animation-visualisation`).
+- **Industry pages:** a "Relevant services and use cases" section, grouped by capability group. Each item has an anchor (e.g. `/industries/pharmaceuticals#3d-product-animation-simulation`).
 - **Homepage:** "Where services meet industries" (six featured connections) and an interactive industry selector showing which services apply.
 - **Capability map:** a full service × industry table on `/services` and `/industries`, where every dot links to the matching use case.
 
@@ -113,7 +113,8 @@ LocalBusiness schema is **not** used, because a full street address and opening 
 |---|---|---|
 | Branding, Print & Digital Marketing | /services/branding-print-digital-marketing | branding services |
 | Explainer Videos & Audio-Video Production | /services/explainer-video-production | explainer video production |
-| 2D & 3D Animation and Visualisation | /services/2d-3d-animation-visualisation | 3D animation services |
+| 2D & 3D Animated Series, Cartoons & Films | /services/animated-series-films | 2D 3D animation studio |
+| Product Animation, Simulation & 3D Visualisation | /services/3d-product-animation-simulation | 3D product animation |
 | Augmented Reality & Virtual Reality | /services/ar-vr-development | AR VR development |
 | Engineering Solutions | /services/engineering-solutions | engineering solutions |
 | Product Development & Product Automation | /services/product-development-automation | product development services |
