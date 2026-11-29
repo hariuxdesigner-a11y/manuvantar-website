@@ -979,6 +979,17 @@ export const services: Service[] = [
   // ───────────────────────────── 05 CONSTRUCT
   {
     slug: "3d-concrete-printing",
+    video: {
+      src: "/video/3d-concrete-printing/explainer.mp4",
+      poster: "/video/3d-concrete-printing/poster.jpg",
+      captions: "/video/3d-concrete-printing/captions.vtt",
+      title: "3D Concrete Printing: from concept to actual printing",
+      description: "A 70-second explainer showing how Manuvantar takes a 3D concrete printed house through six stages: concept, design, engineering, printing, reinforcement and services, and finishing.",
+      duration: "PT1M11S",
+      durationLabel: "1:11",
+      uploadDate: "2026-11-29",
+      transcript: ["Manuvantar Technologies. 3D concrete printing, from concept to actual printing.", "3D concrete printing builds walls layer by layer, straight from a digital model. A large-format printer places concrete only where the design needs it.", "Every project moves through six stages.", "First, concept. We review the site, the brief and the budget, and check that printing suits the project.", "Next, design. The architecture is developed for printing, and you see it in 3D before anything is built.", "Then, engineering. The structure is coordinated with engineers, and the model is sliced into print paths.", "Now the printer builds the walls, layer by layer, on site or as prefabricated elements.", "Reinforcement, lintels and service routes are completed, and the walls are tied into the foundations and roof.", "Finally, openings and finishes are completed, and the home is handed over.", "Curved forms. Less formwork. And one digital thread, from screen to structure.", "3D concrete printing, by Manuvantar Technologies. Let's discuss your project."],
+    },
     group: "construct",
     name: "3D Concrete Printing for Houses & Structures",
     shortName: "3D Concrete Printing",

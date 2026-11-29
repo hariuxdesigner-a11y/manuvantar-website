@@ -52,6 +52,20 @@ export type Seo = {
 
 export type Faq = { q: string; a: string };
 
+export type ServiceVideo = {
+  src: string;
+  poster: string;
+  captions: string;
+  title: string;
+  description: string;
+  /** ISO 8601 duration, e.g. PT1M11S */
+  duration: string;
+  /** Human label, e.g. 1:11 */
+  durationLabel: string;
+  uploadDate: string;
+  transcript: string[];
+};
+
 export type Glyph =
   | "storyboard" | "layout" | "character" | "animation" | "vfx" | "compositing" | "post"
   | "concept" | "design" | "engineering" | "printer" | "reinforce" | "finish"
@@ -79,6 +93,8 @@ export type Service = {
   why: { heading: string; body: string };
   offerings: { title: string; items: string[] }[];
   value: { title: string; text: string }[];
+  /** Optional explainer video shown at the top of the service page. Files live in /public/video/<slug>/. */
+  video?: ServiceVideo;
   /** Optional step-by-step production pipeline, shown as an animated infographic. */
   pipeline?: { heading: string; intro: string; steps: PipelineStep[] };
   faqs: Faq[];

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Geist"; src: url("Geist-Variable.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "GeistMono"; src: url("GeistMono-Variable.woff2") format("woff2"); font-weight: 100 900; }
+:root { --paper:#f5f3ef; --paper2:#e9edf3; --ink:#0b1220; --ink2:#2e3646; --muted:#667085; --navy:#003b89; --night:#031634; --sky:#9cc2ff; --soft:#dbe6f6; --signal:#ff7a33; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--paper); }
+body { font-family: "Geist", sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+#stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+.abs { position: absolute; }
+.label { font-family: "GeistMono", monospace; font-size: 22px; letter-spacing: 0.14em; text-transform: uppercase; }
+.grid { position:absolute; inset:0; background-image: linear-gradient(rgba(11,18,32,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(11,18,32,.05) 1px, transparent 1px); background-size: 48px 48px; }
+svg { overflow: visible; }
+</style>
+<script src="logo.js"></script>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+const W = 1920, H = 1080;
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const eo = (x) => 1 - Math.pow(1 - clamp(x), 3);           // ease out cubic
+const eio = (x) => { x = clamp(x); return x < .5 ? 4*x*x*x : 1 - Math.pow(-2*x + 2, 3) / 2; };
+const P = (t, s, d) => eo((t - s) / d);                      // eased progress
+const L = (t, s, d) => clamp((t - s) / d);                   // linear progress
+const lerp = (a, b, k) => a + (b - a) * k;
+
+const mark = (fill, size) => `<svg width="${size}" height="${size}" viewBox="${LOGO.LOGO_MARK.vb}"><path d="${LOGO.LOGO_MARK.d}" fill="${fill}" fill-rule="evenodd"/></svg>`;
+const word = (fill, w) => `<svg width="${w}" viewBox="${LOGO.LOGO_WORDMARK.vb}"><path d="${LOGO.LOGO_WORDMARK.d}" fill="${fill}" fill-rule="evenodd"/></svg>`;
+const stacked = (fill, w) => `<svg width="${w}" viewBox="${LOGO.LOGO_STACKED.vb}"><path d="${LOGO.LOGO_STACKED.d}" fill="${fill}" fill-rule="evenodd"/></svg>`;
+
+// Stroke drawing helper: pathLength=1 with dashoffset
+const draw = (k) => `pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="${(1 - clamp(k)).toFixed(4)}"`;
+
+// ── Pipeline glyphs (same icons as the website)
+const GLYPH = {
+  concept: `<path d="M18 34h12M19 39h10M21 44h6"/><path d="M24 4a12 12 0 0 1 7 22c-1.4 1-2 2.3-2 4h-10c0-1.7-.6-3-2-4A12 12 0 0 1 24 4z"/><path d="M19 18l5-5 5 5v7H19z" fill="currentColor" fill-opacity=".18"/>`,
+  design: `<path d="M6 22L24 7l18 15"/><path d="M10 19v23h28V19"/><rect x="15" y="26" width="7" height="7"/><path d="M28 42V30h6v12"/><path d="M4 46h40" stroke-dasharray="2 3"/>`,
+  engineering: `<rect x="12" y="6" width="14" height="34"/><path d="M12 13h14M12 20h14M12 27h14M12 34h14" stroke-dasharray="2 2"/><path d="M33 6v34M30 6h6M30 40h6"/><path d="M6 44h36"/><circle cx="19" cy="23" r="2" fill="currentColor"/>`,
+  printer: `<path d="M6 44V6h36v38"/><rect x="20" y="4" width="10" height="6"/><path d="M25 10v14"/><path d="M22 24h6l-3 4z" fill="currentColor"/><path d="M11 41h26M11 37h26M11 33h14" stroke-width="2.6"/>`,
+  reinforce: `<rect x="8" y="6" width="32" height="36"/><path d="M8 15h32M8 24h32M8 33h32"/><path d="M17 6v36M31 6v36" stroke-dasharray="3 2"/><circle cx="17" cy="24" r="2" fill="currentColor"/><circle cx="31" cy="24" r="2" fill="currentColor"/>`,
+  finish: `<path d="M6 22L24 7l18 15"/><path d="M10 19v23h28V19"/><path d="M17 29l5 5 9-10"/>`,
+};
+const STAGES = [
+  { k: "concept", g: "concept", t: "Concept" },
+  { k: "design", g: "design", t: "Design" },
+  { k: "engineering", g: "engineering", t: "Engineering" },
+  { k: "printing", g: "printer", t: "Printing" },
+  { k: "reinforce", g: "reinforce", t: "Reinforce & services" },
+  { k: "finish", g: "finish", t: "Finish & handover" },
+];
+const icon = (g, size, color) => `<svg width="${size}" height="${size}" viewBox="0 0 48 48" fill="none" stroke="${color}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${GLYPH[g]}</svg>`;
+
+// ── House elevation used by several scenes (viewBox units, 920×700 canvas)
+const HOUSE = { left: 160, right: 760, ground: 590, top: 250, step: 13, win: { x0: 260, x1: 380, y0: 340, y1: 450 }, door: { x0: 540, x1: 620, y0: 380, y1: 590 } };
+HOUSE.n = Math.floor((HOUSE.ground - HOUSE.top) / HOUSE.step);
+function layerSegs(y) {
+  let segs = [[HOUSE.left, HOUSE.right]];
+  for (const o of [HOUSE.win, HOUSE.door]) {
+    if (y > o.y0 && y < o.y1) {
+      const next = [];
+      for (const [a, b] of segs) { if (o.x0 > a) next.push([a, Math.min(b, o.x0)]); if (o.x1 < b) next.push([Math.max(a, o.x1), b]); }
+      segs = next;
+    }
+  }
+  return segs;
+}
+/** Printed walls: k = 0..1 printing progress. Returns svg markup and nozzle position. */
+function walls(k, opts = {}) {
+  const { ink = "#0b1220", accent = "#003b89", gantry = true, fade = 1 } = opts;
+  const total = HOUSE.n * (HOUSE.right - HOUSE.left);
+  const done = k * total;
+  let out = "", nx = HOUSE.left, ny = HOUSE.ground - HOUSE.step / 2;
+  for (let i = 0; i < HOUSE.n; i++) {
+    const y = HOUSE.ground - HOUSE.step / 2 - i * HOUSE.step;
+    const laid = done - i * (HOUSE.right - HOUSE.left);
+    if (laid <= 0) break;
+    const dir = i % 2 === 0;
+    const len = Math.min(laid, HOUSE.right - HOUSE.left);
+    const from = dir ? HOUSE.left : HOUSE.right - len, to = dir ? HOUSE.left + len : HOUSE.right;
+    const current = laid < HOUSE.right - HOUSE.left;
+    for (const [a, b] of layerSegs(y)) {
+      const s = Math.max(a, from), e = Math.min(b, to);
+      if (e > s) out += `<line x1="${s}" y1="${y}" x2="${e}" y2="${y}" stroke="${current ? accent : ink}" stroke-width="${HOUSE.step - 3}" stroke-linecap="round" opacity="${fade}"/>`;
+    }
+    if (current) { nx = dir ? to : from; ny = y; }
+    else if (i === HOUSE.n - 1) { nx = dir ? HOUSE.right : HOUSE.left; ny = y; }
+  }
+  let g = "";
+  if (gantry) {
+    const beamY = Math.min(ny - 120, 150);
+    g = `<g stroke="${ink}" stroke-width="4" fill="none">
+      <line x1="110" y1="${HOUSE.ground + 10}" x2="110" y2="${beamY - 6}"/><line x1="810" y1="${HOUSE.ground + 10}" x2="810" y2="${beamY - 6}"/>
+      <line x1="92" y1="${beamY}" x2="828" y2="${beamY}" stroke-width="6"/>
+      <rect x="${nx - 26}" y="${beamY - 14}" width="52" height="28" fill="#f5f3ef"/>
+      <line x1="${nx}" y1="${beamY + 14}" x2="${nx}" y2="${ny - 26}"/>
+    </g>
+    <path d="M${nx - 13} ${ny - 26} h26 l-9 15 h-8 z" fill="${accent}"/>
+    <circle cx="${nx}" cy="${ny}" r="${4 + 3 * Math.abs(Math.sin(k * 400))}" fill="#ff7a33"/>`;
+  }
+  return { svg: out + g, nx, ny };
+}
+const ground = (ink = "rgba(11,18,32,.45)") => `<line x1="40" y1="${HOUSE.ground + 10}" x2="880" y2="${HOUSE.ground + 10}" stroke="${ink}" stroke-width="2"/>`;
+
+// ── Common chrome for paper scenes
+function chrome(t, D, stageIdx = -1) {
+  let h = `<div class="grid"></div>
+    <div class="abs" style="left:96px;top:72px;display:flex;align-items:center;gap:16px">${mark("#003b89", 56)}<div>${word("#003b89", 180)}<div class="label" style="font-size:13px;letter-spacing:.32em;color:#667085;margin-top:6px">Technologies</div></div></div>
+    <div class="abs label" style="right:96px;top:92px;color:#667085">3D Concrete Printing</div>`;
+  if (stageIdx >= 0) {
+    // progress track at bottom
+    const x0 = 96, x1 = 1824, y = 990, n = STAGES.length;
+    const fill = (stageIdx + P(t, 0.2, 0.8)) / n;
+    h += `<svg class="abs" style="left:0;top:0" width="${W}" height="${H}">
+      <line x1="${x0}" y1="${y}" x2="${x1}" y2="${y}" stroke="rgba(11,18,32,.18)" stroke-width="2"/>
+      <line x1="${x0}" y1="${y}" x2="${lerp(x0, x1, fill)}" y2="${y}" stroke="#003b89" stroke-width="3"/>`;
+    STAGES.forEach((s, i) => {
+      const cx = x0 + ((i + 0.5) / n) * (x1 - x0);
+      const on = i <= stageIdx, cur = i === stageIdx;
+      h += `<circle cx="${cx}" cy="${y}" r="${cur ? 11 : 7}" fill="${on ? "#003b89" : "#f5f3ef"}" stroke="${on ? "#003b89" : "rgba(11,18,32,.35)"}" stroke-width="2"/>
+        <text x="${cx}" y="${y + 44}" text-anchor="middle" font-family="GeistMono" font-size="17" letter-spacing="2" fill="${cur ? "#003b89" : "#667085"}">${String(i + 1).padStart(2, "0")} ${s.t.toUpperCase()}</text>`;
+    });
+    h += `</svg>`;
+  }
+  return h;
+}
+const outFade = (t, D, d = 0.35) => 1 - L(t, D - d, d);
+
+// ── Stage scene: left text column + right illustration
+function stageScene(t, D, idx, items, art) {
+  const s = STAGES[idx];
+  const a = P(t, 0.1, 0.7), o = outFade(t, D);
+  let h = chrome(t, D, idx);
+  h += `<div class="abs" style="left:96px;top:230px;width:700px;opacity:${o}">
+    <div style="display:flex;align-items:center;gap:28px;opacity:${a};transform:translateY(${(1 - a) * 30}px)">
+      <div style="width:112px;height:112px;border-radius:50%;background:#003b89;display:grid;place-items:center">${icon(s.g, 64, "#f5f3ef")}</div>
+      <div class="label" style="color:#003b89;font-size:26px">Stage ${String(idx + 1).padStart(2, "0")} / 06</div>
+    </div>
+    <div style="margin-top:40px;font-size:112px;line-height:.95;letter-spacing:-.045em;font-weight:500;clip-path:inset(0 0 ${(1 - P(t, 0.25, 0.8)) * 100}% 0);transform:translateY(${(1 - P(t, 0.25, 0.8)) * 40}px)">${s.t}</div>
+    <div style="margin-top:48px;border-top:2px solid #0b1220">`;
+  items.forEach((it, i) => {
+    const k = P(t, 0.9 + i * 0.45, 0.6);
+    h += `<div style="display:flex;align-items:center;gap:20px;padding:22px 0;border-bottom:1px solid rgba(11,18,32,.15);opacity:${k};transform:translateX(${(1 - k) * -24}px)">
+      <svg width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="14" fill="${k > .9 ? "#003b89" : "none"}" stroke="#003b89" stroke-width="2"/><path d="M9 15.5l4 4 8-9" fill="none" stroke="#f5f3ef" stroke-width="2.6" stroke-linecap="round" ${draw(P(t, 1.2 + i * 0.45, 0.5))}/></svg>
+      <span style="font-size:34px;letter-spacing:-.01em;color:#2e3646">${it}</span></div>`;
+  });
+  h += `</div></div>`;
+  h += `<svg class="abs" style="left:880px;top:200px;opacity:${o}" width="920" height="700" viewBox="0 0 920 700" fill="none">${art}</svg>`;
+  return h;
+}
+
+// ── SCENES
+const SCENES = {
+  intro(t, D) {
+    const ring = "MANUVANTAR · TECHNOLOGIES · CONNECTED · ";
+    const m = P(t, 0.2, 1.0), w = P(t, 0.9, 0.8), ti = P(t, 1.5, 0.9), sub = P(t, 2.1, 0.8);
+    const wipe = eio(L(t, D - 0.6, 0.6));
+    return `<div class="abs" style="inset:0;background:#003b89"></div>
+      <svg class="abs" style="left:${W / 2 - 170}px;top:120px;transform:rotate(${t * 22}deg);opacity:${P(t, 0, .8)}" width="340" height="340" viewBox="0 0 200 200">
+        <defs><path id="c" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs>
+        <text fill="rgba(245,243,239,.7)" font-family="GeistMono" font-size="11.5" letter-spacing="3"><textPath href="#c" textLength="505" lengthAdjust="spacing">${ring}</textPath></text></svg>
+      <div class="abs" style="left:${W / 2 - 70}px;top:220px;clip-path:inset(${(1 - m) * 100}% 0 0 0)">${mark("#f5f3ef", 140)}</div>
+      <div class="abs" style="left:${W / 2 - 150}px;top:500px;opacity:${w}">${word("#f5f3ef", 300)}</div>
+      <div class="abs" style="left:0;right:0;top:600px;text-align:center;color:#f5f3ef;font-size:120px;font-weight:500;letter-spacing:-.045em;clip-path:inset(0 0 ${(1 - ti) * 100}% 0);transform:translateY(${(1 - ti) * 50}px)">3D Concrete Printing</div>
+      <div class="abs" style="left:0;right:0;top:770px;text-align:center;color:#9cc2ff;font-size:48px;letter-spacing:-.01em;opacity:${sub};transform:translateY(${(1 - sub) * 20}px)">From concept to actual printing</div>
+      <div class="abs" style="left:0;right:0;bottom:0;height:${wipe * H}px;background:#f5f3ef"></div>`;
+  },
+
+  what(t, D) {
+    const o = outFade(t, D);
+    const k = eio(L(t, 0.6, D - 1.4));
+    const wl = walls(k);
+    const a = P(t, 0.1, 0.8), b = P(t, 0.5, 0.8);
+    const layers = Math.round(k * HOUSE.n);
+    let h = chrome(t, D);
+    h += `<div class="abs" style="left:96px;top:250px;width:720px;opacity:${o}">
+      <div class="label" style="color:#003b89;opacity:${a}">What it is</div>
+      <div style="margin-top:28px;font-size:92px;line-height:1;letter-spacing:-.045em;font-weight:500;clip-path:inset(0 0 ${(1 - b) * 100}% 0)">Built layer by layer, from a digital model.</div>
+      <div style="margin-top:56px;display:flex;align-items:flex-end;gap:28px;opacity:${P(t, 1.2, .8)}">
+        <div style="width:28px;height:220px;border:2px solid #0b1220;position:relative"><div style="position:absolute;left:0;right:0;bottom:0;height:${k * 100}%;background:repeating-linear-gradient(0deg,#003b89 0 7px,#f5f3ef 7px 9px)"></div></div>
+        <div><div style="font-size:96px;font-weight:500;letter-spacing:-.05em;color:#003b89;font-variant-numeric:tabular-nums;line-height:1">${String(layers).padStart(2, "0")}</div>
+        <div class="label" style="color:#667085;margin-top:10px">Layers printed</div></div>
+      </div></div>`;
+    h += `<svg class="abs" style="left:880px;top:200px;opacity:${o}" width="920" height="700" viewBox="0 0 920 700" fill="none">${ground()}
+      <path d="M150 ${HOUSE.top - 8} L460 130 L770 ${HOUSE.top - 8}" stroke="rgba(11,18,32,.35)" stroke-width="2" stroke-dasharray="8 10"/>
+      ${wl.svg}</svg>`;
+    return h;
+  },
+
+  overview(t, D) {
+    const o = outFade(t, D);
+    let h = chrome(t, D);
+    const head = P(t, 0.1, 0.8);
+    h += `<div class="abs" style="left:96px;top:250px;opacity:${o}"><div class="label" style="color:#003b89;opacity:${head}">The process</div>
+      <div style="margin-top:24px;font-size:104px;font-weight:500;letter-spacing:-.045em;clip-path:inset(0 0 ${(1 - P(t, .2, .8)) * 100}% 0)">Six stages. One digital model.</div></div>`;
+    const x0 = 200, x1 = 1720, y = 680, n = 6;
+    const fill = P(t, 0.4, D - 0.9);
+    h += `<svg class="abs" style="left:0;top:0;opacity:${o}" width="${W}" height="${H}"><line x1="${x0}" y1="${y}" x2="${x1}" y2="${y}" stroke="rgba(11,18,32,.18)" stroke-width="3"/><line x1="${x0}" y1="${y}" x2="${lerp(x0, x1, fill)}" y2="${y}" stroke="#003b89" stroke-width="4"/></svg>`;
+    STAGES.forEach((s, i) => {
+      const cx = lerp(x0, x1, i / (n - 1));
+      const k = P(t, 0.4 + i * 0.22, 0.5);
+      h += `<div class="abs" style="left:${cx - 64}px;top:${y - 64}px;width:128px;height:128px;border-radius:50%;background:${fill >= i / (n - 1) - .001 ? "#003b89" : "#f5f3ef"};border:3px solid #003b89;display:grid;place-items:center;transform:scale(${k});opacity:${o}">${icon(s.g, 70, fill >= i / (n - 1) - .001 ? "#f5f3ef" : "#003b89")}</div>
+        <div class="abs" style="left:${cx - 150}px;width:300px;top:${y + 92}px;text-align:center;opacity:${k * o}"><div class="label" style="color:#003b89;font-size:20px">${String(i + 1).padStart(2, "0")}</div><div style="font-size:34px;font-weight:500;letter-spacing:-.02em;margin-top:8px">${s.t}</div></div>`;
+    });
+    return h;
+  },
+
+  concept(t, D) {
+    const p1 = L(t, 0.3, 1.6), p2 = L(t, 1.3, 1.8), p3 = P(t, 2.9, 0.8);
+    const fp = "M300 260 H560 A90 90 0 0 1 560 440 H300 Z";
+    const art = `
+      <rect x="90" y="90" width="740" height="520" stroke="rgba(11,18,32,.5)" stroke-width="3" stroke-dasharray="14 10" ${draw(p1)}/>
+      <rect x="40" y="630" width="840" height="46" fill="rgba(11,18,32,.08)" opacity="${P(t, .3, .8)}"/>
+      <text x="460" y="662" text-anchor="middle" font-family="GeistMono" font-size="18" letter-spacing="3" fill="#667085" opacity="${P(t, .5, .8)}">ACCESS ROAD</text>
+      ${[[170, 170], [200, 540], [760, 170], [760, 540], [140, 360]].map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="${28 * P(t, .6 + i * .12, .5)}" stroke="#0b1220" stroke-width="2" fill="rgba(156,194,255,.25)"/>`).join("")}
+      <path d="${fp}" stroke="#003b89" stroke-width="5" fill="rgba(0,59,137,${0.08 * p3})" ${draw(p2)}/>
+      ${[0, 1, 2].map(i => `<rect x="${300 + i * 90}" y="460" width="70" height="50" stroke="rgba(11,18,32,.4)" stroke-width="2" stroke-dasharray="5 5" opacity="${P(t, 1.8 + i * .2, .5) * (1 - p3 * .7)}"/>`).join("")}
+      <g transform="translate(800 120)" opacity="${P(t, .8, .6)}"><path d="M0 40 L14 0 L28 40 L14 30 Z" fill="#0b1220"/><text x="14" y="66" text-anchor="middle" font-family="GeistMono" font-size="20" fill="#0b1220">N</text></g>
+      <g opacity="${p3}" transform="translate(300 100) scale(${0.8 + 0.2 * p3})"><rect x="-10" y="-10" width="250" height="64" rx="32" fill="#003b89"/><text x="115" y="31" text-anchor="middle" font-family="GeistMono" font-size="20" letter-spacing="2" fill="#f5f3ef">SUITS PRINTING ✓</text></g>`;
+    return stageScene(t, D, 0, ["Site and brief review", "Feasibility for printing", "Concept options"], art);
+  },
+
+  design(t, D) {
+    // floor plan with curved wall + isometric house
+    const p1 = L(t, 0.3, 1.6), p2 = L(t, 1.4, 1.4), p3 = L(t, 2.4, 1.8);
+    const iso = (x, y, z) => [460 + (x - y) * 0.87, 470 + (x + y) * 0.5 - z];
+    const pt = (a) => a.map(v => v.toFixed(1)).join(",");
+    const box = [[-170, -110, 0], [170, -110, 0], [170, 110, 0], [-170, 110, 0]];
+    const tops = box.map(([x, y]) => [x, y, 150]);
+    const edges = [[0, 1], [1, 2], [2, 3], [3, 0]];
+    let isoS = "";
+    edges.forEach(([a, b], i) => { isoS += `<line x1="${iso(...box[a])[0]}" y1="${iso(...box[a])[1]}" x2="${iso(...box[b])[0]}" y2="${iso(...box[b])[1]}" stroke="#0b1220" stroke-width="3" ${draw(p3 * 1.4 - i * .1)}/>`; });
+    box.forEach((b, i) => { isoS += `<line x1="${iso(...b)[0]}" y1="${iso(...b)[1]}" x2="${iso(...tops[i])[0]}" y2="${iso(...tops[i])[1]}" stroke="#0b1220" stroke-width="3" ${draw(p3 * 1.4 - .2)}/>`; });
+    edges.forEach(([a, b], i) => { isoS += `<line x1="${iso(...tops[a])[0]}" y1="${iso(...tops[a])[1]}" x2="${iso(...tops[b])[0]}" y2="${iso(...tops[b])[1]}" stroke="#003b89" stroke-width="4" ${draw(p3 * 1.4 - .35)}/>`; });
+    // layer hint lines on the two visible faces
+    for (let z = 15; z < 150; z += 15) {
+      const a1 = iso(-170, 110, z), b1 = iso(170, 110, z), c1 = iso(170, -110, z);
+      isoS += `<polyline points="${pt(a1)} ${pt(b1)} ${pt(c1)}" stroke="rgba(11,18,32,.18)" stroke-width="2" opacity="${P(t, 3.2, .8)}"/>`;
+    }
+    const win = [iso(-120, 110, 50), iso(-40, 110, 50), iso(-40, 110, 110), iso(-120, 110, 110)];
+    isoS += `<polygon points="${win.map(pt).join(" ")}" fill="rgba(0,59,137,.15)" stroke="#003b89" stroke-width="3" opacity="${P(t, 3.4, .6)}"/>`;
+    const plan = `<g transform="translate(40 40) scale(.62)" opacity="${1 - P(t, 2.6, .8) * .65}">
+      <path d="M60 60 H420 A150 150 0 0 1 420 360 H60 Z" stroke="#003b89" stroke-width="10" ${draw(p1)}/>
+      <path d="M240 60 V230 M60 230 H240" stroke="#0b1220" stroke-width="5" ${draw(p2)}/>
+      <path d="M240 230 a70 70 0 0 1 70 70" stroke="rgba(11,18,32,.45)" stroke-width="3" stroke-dasharray="6 6" ${draw(p2)}/>
+      <text x="140" y="160" font-family="GeistMono" font-size="26" fill="#667085" opacity="${p2}">LIVING</text>
+      <text x="330" y="200" font-family="GeistMono" font-size="26" fill="#667085" opacity="${p2}">CURVED WALL</text></g>`;
+    const art = plan + isoS + `<g opacity="${P(t, 3.6, .6)}"><rect x="610" y="560" width="230" height="56" rx="28" fill="#003b89"/><text x="725" y="595" text-anchor="middle" font-family="GeistMono" font-size="20" letter-spacing="2" fill="#f5f3ef">3D PREVIEW</text></g>`;
+    return stageScene(t, D, 1, ["Print-ready architectural design", "3D visualisation and walkthroughs", "Design approval"], art);
+  },
+
+  engineering(t, D) {
+    // Plan-view print path traced by the nozzle
+    const k = eio(L(t, 0.6, D - 1.6));
+    const outer = "M120 140 H620 A180 180 0 0 1 620 500 H120 Z";
+    let zig = "M120 160";
+    // zig-zag infill path along the straight top wall (illustrative toolpath)
+    for (let x = 120; x <= 600; x += 24) zig += ` L${x + 12} ${x % 48 === 0 ? 140 : 180} L${x + 24} ${x % 48 === 0 ? 180 : 140}`;
+    const art = `
+      <path d="${outer}" stroke="rgba(11,18,32,.2)" stroke-width="44" stroke-linejoin="round"/>
+      <path id="tp" d="${outer}" stroke="#003b89" stroke-width="6" stroke-linejoin="round" ${draw(k)}/>
+      <path d="${outer}" transform="translate(0 0)" stroke="#0b1220" stroke-width="2" stroke-dasharray="4 8" opacity=".5" />
+      <path d="${zig}" stroke="#ff7a33" stroke-width="3" fill="none" ${draw(clamp(k * 2.2 - .2))} />
+      <g opacity="${P(t, 1, .8)}">
+        <text x="120" y="600" font-family="GeistMono" font-size="22" letter-spacing="3" fill="#667085">PRINT PATH</text>
+        <line x1="290" y1="593" x2="350" y2="593" stroke="#003b89" stroke-width="6"/>
+        <text x="390" y="600" font-family="GeistMono" font-size="22" letter-spacing="3" fill="#667085">INFILL</text>
+        <line x1="500" y1="593" x2="560" y2="593" stroke="#ff7a33" stroke-width="3"/>
+      </g>
+      <g transform="translate(835 330)" opacity="${P(t, 1.6, .8)}">
+        <rect x="0" y="0" width="60" height="220" stroke="#0b1220" stroke-width="3"/>
+        ${Array.from({ length: 10 }, (_, i) => `<line x1="0" y1="${22 * i + 11}" x2="60" y2="${22 * i + 11}" stroke="rgba(11,18,32,.35)" stroke-width="2" opacity="${clamp(k * 12 - i)}"/>`).join("")}
+        <line x1="30" y1="-10" x2="30" y2="230" stroke="#003b89" stroke-width="4" stroke-dasharray="10 6"/>
+        <text x="30" y="-40" text-anchor="middle" font-family="GeistMono" font-size="16" fill="#667085">WALL</text><text x="30" y="-20" text-anchor="middle" font-family="GeistMono" font-size="16" fill="#667085">SECTION</text>
+      </g>`;
+    const h = stageScene(t, D, 2, ["Structural coordination", "Wall and reinforcement detailing", "Slicing and print-path generation"], art);
+    return h;
+  },
+
+  printing(t, D) {
+    const k = eio(L(t, 0.4, D - 1.0));
+    const wl = walls(k);
+    const art = ground() + `<path d="M150 ${HOUSE.top - 8} L460 130 L770 ${HOUSE.top - 8}" stroke="rgba(11,18,32,.3)" stroke-width="2" stroke-dasharray="8 10"/>` + wl.svg +
+      `<g opacity="${P(t, .6, .6)}"><line x1="860" y1="${HOUSE.ground}" x2="860" y2="${lerp(HOUSE.ground, HOUSE.top, k)}" stroke="#003b89" stroke-width="3"/><line x1="848" y1="${lerp(HOUSE.ground, HOUSE.top, k)}" x2="872" y2="${lerp(HOUSE.ground, HOUSE.top, k)}" stroke="#003b89" stroke-width="3"/></g>`;
+    return stageScene(t, D, 3, ["Printer setup and calibration", "Layer-by-layer printing", "In-process quality checks"], art);
+  },
+
+  reinforce(t, D) {
+    const wl = walls(1, { gantry: false, ink: "rgba(11,18,32,.75)" });
+    const bars = [200, 420, 500, 700].map((x, i) => {
+      const k = P(t, 0.5 + i * 0.25, 0.8);
+      return `<line x1="${x}" y1="${lerp(HOUSE.top - 230, HOUSE.top - 10, k)}" x2="${x}" y2="${lerp(HOUSE.ground - 220, HOUSE.ground, k)}" stroke="#003b89" stroke-width="7" stroke-dasharray="16 6" opacity="${k}"/>`;
+    }).join("");
+    const lint = P(t, 1.8, .6);
+    const art = ground() + wl.svg + bars +
+      `<rect x="${HOUSE.win.x0 - 26}" y="${HOUSE.win.y0 - 26}" width="${(HOUSE.win.x1 - HOUSE.win.x0 + 52) * lint}" height="20" fill="#003b89"/>
+       <rect x="${HOUSE.door.x0 - 26}" y="${HOUSE.door.y0 - 26}" width="${(HOUSE.door.x1 - HOUSE.door.x0 + 52) * lint}" height="20" fill="#003b89"/>
+       <path d="M720 ${HOUSE.top} V 420 H 660" stroke="#ff7a33" stroke-width="5" stroke-dasharray="12 8" ${draw(L(t, 2.4, 1.2))}/>
+       <rect x="636" y="408" width="24" height="24" fill="#ff7a33" opacity="${P(t, 3.4, .4)}"/>
+       ${[["REBAR", 200, HOUSE.top - 60, 0.9], ["LINTEL", HOUSE.win.x0, HOUSE.win.y0 - 60, 2.0], ["SERVICES", 650, 380, 3.2]].map(([tx, x, y, s]) => `<g opacity="${P(t, s, .5)}"><rect x="${x - 8}" y="${y - 30}" width="${tx.length * 16 + 24}" height="40" fill="#f5f3ef" stroke="#003b89" stroke-width="2"/><text x="${x + 4}" y="${y - 3}" font-family="GeistMono" font-size="20" letter-spacing="2" fill="#003b89">${tx}</text></g>`).join("")}`;
+    return stageScene(t, D, 4, ["Reinforcement and lintels", "Electrical and plumbing routes", "Roof and slab connections"], art);
+  },
+
+  finish(t, D) {
+    const wl = walls(1, { gantry: false });
+    const roof = P(t, 0.4, 0.8), glaze = P(t, 0.9, 0.6), seal = P(t, 1.7, 0.6);
+    const art = ground() + wl.svg +
+      `<rect x="${HOUSE.left - 30}" y="${HOUSE.top - 40}" width="${(HOUSE.right - HOUSE.left + 60)}" height="34" fill="#0b1220" transform="translate(0 ${(1 - roof) * -60})" opacity="${roof}"/>
+       <rect x="${HOUSE.win.x0}" y="${HOUSE.win.y0}" width="${HOUSE.win.x1 - HOUSE.win.x0}" height="${HOUSE.win.y1 - HOUSE.win.y0}" fill="rgba(0,59,137,${.25 * glaze})" stroke="#003b89" stroke-width="5" opacity="${glaze}"/>
+       <line x1="${(HOUSE.win.x0 + HOUSE.win.x1) / 2}" y1="${HOUSE.win.y0}" x2="${(HOUSE.win.x0 + HOUSE.win.x1) / 2}" y2="${HOUSE.win.y1}" stroke="#003b89" stroke-width="4" opacity="${glaze}"/>
+       <rect x="${HOUSE.door.x0}" y="${HOUSE.door.y0}" width="${HOUSE.door.x1 - HOUSE.door.x0}" height="${HOUSE.door.y1 - HOUSE.door.y0}" fill="#003b89" opacity="${glaze}"/>
+       <circle cx="${HOUSE.door.x1 - 14}" cy="${(HOUSE.door.y0 + HOUSE.door.y1) / 2}" r="5" fill="#f5f3ef" opacity="${glaze}"/>
+       ${[90, 830].map((x, i) => `<g transform="translate(${x} ${HOUSE.ground + 10}) scale(${P(t, 1.1 + i * .15, .6)})"><line x1="0" y1="0" x2="0" y2="-70" stroke="#0b1220" stroke-width="3"/><circle cx="0" cy="-90" r="34" fill="rgba(156,194,255,.35)" stroke="#0b1220" stroke-width="3"/></g>`).join("")}
+       <g transform="translate(760 140) rotate(${(1 - seal) * -40}) scale(${0.6 + 0.4 * seal})" opacity="${seal}">
+         <circle r="84" fill="#003b89"/><circle r="70" fill="none" stroke="#9cc2ff" stroke-width="2" stroke-dasharray="4 6"/>
+         <path d="M-30 0 l20 20 l40 -44" stroke="#f5f3ef" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+         <text y="52" text-anchor="middle" font-family="GeistMono" font-size="14" letter-spacing="2" fill="#f5f3ef">HANDED OVER</text></g>`;
+    return stageScene(t, D, 5, ["Doors, windows and finishes", "Documentation", "Handover"], art);
+  },
+
+  benefits(t, D) {
+    const o = outFade(t, D);
+    let h = chrome(t, D);
+    h += `<div class="abs" style="left:96px;top:230px;opacity:${o}"><div class="label" style="color:#003b89;opacity:${P(t, .1, .7)}">Why print</div>
+      <div style="margin-top:20px;font-size:100px;font-weight:500;letter-spacing:-.045em;clip-path:inset(0 0 ${(1 - P(t, .2, .8)) * 100}% 0)">Designed for the printer.</div></div>`;
+    const cards = [
+      { t: "Curved forms", s: 0.5, art: (k) => `${Array.from({ length: 9 }, (_, i) => `<path d="M40 ${200 - i * 16} C 120 ${200 - i * 16} 160 ${110 - i * 16} 260 ${110 - i * 16}" stroke="${i === 8 ? "#003b89" : "#0b1220"}" stroke-width="10" stroke-linecap="round" fill="none" ${draw(clamp(k * 9 - i))}/>`).join("")}` },
+      { t: "Less formwork", s: 1.6, art: (k) => `${[0, 1, 2, 3].map(i => `<rect x="${50 + i * 52}" y="40" width="40" height="160" fill="none" stroke="rgba(11,18,32,.5)" stroke-width="3" stroke-dasharray="8 6" opacity="${1 - clamp(k * 2 - .4) * .8}"/>`).join("")}<line x1="40" y1="210" x2="260" y2="30" stroke="#ff7a33" stroke-width="8" stroke-linecap="round" ${draw(clamp(k * 2 - .6))}/>` },
+      { t: "One digital thread", s: 2.6, art: (k) => `<rect x="20" y="70" width="70" height="52" rx="4" stroke="#0b1220" stroke-width="3" fill="none"/><line x1="40" y1="134" x2="70" y2="134" stroke="#0b1220" stroke-width="3"/>
+          <g transform="translate(120 50)"><path d="M0 100V10h60v90" stroke="#0b1220" stroke-width="3" fill="none"/><path d="M24 40h12l-6 8z" fill="#003b89"/><line x1="30" y1="10" x2="30" y2="40" stroke="#0b1220" stroke-width="3"/></g>
+          <g transform="translate(210 60)"><path d="M0 40L32 12l32 28" stroke="#0b1220" stroke-width="3" fill="none"/><path d="M8 34v46h48V34" stroke="#0b1220" stroke-width="3" fill="none"/></g>
+          <path d="M90 96 H120 M180 96 H210" stroke="#003b89" stroke-width="4" ${draw(k)}/>
+          <circle cx="${lerp(90, 210, (k * 2) % 1)}" cy="96" r="6" fill="#ff7a33" opacity="${k > .05 ? 1 : 0}"/>` },
+    ];
+    cards.forEach((c, i) => {
+      const x = 96 + i * 588, k = P(t, c.s, 0.9), ak = L(t, c.s + 0.2, 1.4);
+      h += `<div class="abs" style="left:${x}px;top:520px;width:540px;height:400px;border-top:3px solid #0b1220;opacity:${k * o};transform:translateY(${(1 - k) * 40}px)">
+        <svg width="300" height="240" viewBox="0 0 300 240" style="margin-top:30px">${c.art(ak)}</svg>
+        <div style="font-size:48px;font-weight:500;letter-spacing:-.03em;margin-top:20px">${c.t}</div></div>`;
+    });
+    return h;
+  },
+
+  end(t, D) {
+    const wipe = 1 - eio(L(t, 0, 0.6));
+    const a = P(t, 0.4, 0.9), b = P(t, 1.0, 0.8), c = P(t, 1.5, 0.8);
+    return `<div class="abs" style="inset:0;background:#003b89"></div>
+      <div class="abs" style="left:0;right:0;top:0;height:${wipe * H}px;background:#f5f3ef"></div>
+      <div class="abs" style="left:${W / 2 - 160}px;top:150px;opacity:${a};transform:scale(${0.9 + 0.1 * a})">${stacked("#f5f3ef", 320)}</div>
+      <div class="abs" style="left:0;right:0;top:470px;text-align:center;font-size:30px;letter-spacing:.3em;font-family:GeistMono;color:#9cc2ff;opacity:${a}">TECHNOLOGIES</div>
+      <div class="abs" style="left:0;right:0;top:580px;text-align:center;color:#f5f3ef;font-size:110px;font-weight:500;letter-spacing:-.045em;clip-path:inset(0 0 ${(1 - b) * 100}% 0)">Let's discuss your project.</div>
+      <div class="abs" style="left:0;right:0;top:760px;text-align:center;color:#f5f3ef;font-size:40px;opacity:${c}">manuvantar.com&nbsp;&nbsp;·&nbsp;&nbsp;info@manuvantar.com</div>
+      <div class="abs" style="left:0;right:0;bottom:48px;text-align:center;color:rgba(245,243,239,.45);font-size:18px;font-family:GeistMono;letter-spacing:.08em;opacity:${c}">VOICE: PIPER TTS · LIBRITTS VOICE (CC BY 4.0)</div>`;
+  },
+};
+
+window.render = (name, t, D) => { document.getElementById("stage").innerHTML = SCENES[name](t, D); };
+window.ready = document.fonts.ready.then(() => true);
+</script>
+</body>
+</html>

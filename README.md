@@ -59,6 +59,12 @@ Keep preview videos short (5–10 s), muted, H.264 MP4, under about 3 MB.
 - **Logo:** `components/Logo.tsx` (vector redraw of the existing mark) and `app/icon.svg` (favicon).
 - **Motion components:** `Loader` (intro, once per session), `ScrollMarquee` (scroll-linked giant type), `ScrollPath` (line drawn by scrolling), `DrawOnView` (line drawings draw themselves in), `CapabilityNetwork` (interactive service × industry infographic), `CountUp`, `ProcessLine` (approach timeline filled by scrolling), `Parallax`, `HeroCanvas`.
 
+## Service explainer videos
+
+A service shows a click-to-play explainer at the top of its page when it has a `video` entry in `content/services.ts`
+(files in `public/video/<slug>/`: video, poster, captions). The page also gets a transcript and `VideoObject` schema.
+Production files for re-rendering or making new videos are in `video-src/`.
+
 ## Accessibility and motion
 
 - Skip link, visible focus states, semantic landmarks, one H1 per page, labelled form fields with inline errors.

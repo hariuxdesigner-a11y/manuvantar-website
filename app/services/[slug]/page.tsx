@@ -6,9 +6,10 @@ import { Reveal, LineReveal } from "@/components/Reveal";
 import { Breadcrumbs, FaqList, CtaBand, SectionHead } from "@/components/ui";
 import { JsonLd } from "@/components/JsonLd";
 import { PipelineFlow } from "@/components/PipelineFlow";
+import { ServiceVideoPlayer } from "@/components/ServiceVideoPlayer";
 import { services, getService, getGroup, servicesInGroup, industriesForService } from "@/lib/content";
 import { articles } from "@/content/insights";
-import { pageMetadata, serviceLd, faqLd } from "@/lib/seo";
+import { pageMetadata, serviceLd, faqLd, absoluteUrl } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -49,6 +50,22 @@ export default async function ServicePage({ params }: Props) {
             audience: applied.map((a) => a.industryData.name),
           }),
           faqLd(s.faqs),
+          ...(s.video
+            ? [
+                {
+                  "@context": "https://schema.org",
+                  "@type": "VideoObject",
+                  name: s.video.title,
+                  description: s.video.description,
+                  thumbnailUrl: absoluteUrl(s.video.poster),
+                  contentUrl: absoluteUrl(s.video.src),
+                  uploadDate: s.video.uploadDate,
+                  duration: s.video.duration,
+                  transcript: s.video.transcript.join(" "),
+                  publisher: { "@id": absoluteUrl("/#organization") },
+                },
+              ]
+            : []),
         ]}
       />
 
@@ -81,7 +98,11 @@ export default async function ServicePage({ params }: Props) {
         </div>
       </section>
       <Reveal className="shell">
-        <Plate visual={s.visual} className="aspect-[16/9] w-full md:aspect-[21/9]" alt={`Illustration for ${s.name}`} label={`${g.index} / ${s.shortName}`} />
+        {s.video ? (
+          <ServiceVideoPlayer video={s.video} />
+        ) : (
+          <Plate visual={s.visual} className="aspect-[16/9] w-full md:aspect-[21/9]" alt={`Illustration for ${s.name}`} label={`${g.index} / ${s.shortName}`} />
+        )}
       </Reveal>
 
       {/* Production pipeline (animated infographic) */}
