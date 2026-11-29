@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const a = articles.find((x) => x.slug === slug);
   if (!a) return {};
-  return pageMetadata({ title: a.title.length > 48 ? a.title : `${a.title} | Manuvantar`, description: a.description, path: `/insights/${a.slug}`, type: "article", publishedTime: a.date });
+  return pageMetadata({ title: a.seoTitle ?? (a.title.length > 48 ? a.title : `${a.title} | Manuvantar`), description: a.description, path: `/insights/${a.slug}`, type: "article", publishedTime: a.date });
 }
 
 export default async function ArticlePage({ params }: Props) {

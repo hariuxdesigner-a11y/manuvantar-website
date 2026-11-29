@@ -8,6 +8,8 @@ export type Block =
 export type Article = {
   slug: string;
   title: string;
+  /** Shorter title for search results (≤ 60 characters). Defaults to the title. */
+  seoTitle?: string;
   description: string;
   category: "Articles" | "Technology updates" | "Industry insights";
   date: string; // ISO
@@ -20,7 +22,77 @@ export type Article = {
 // CMS-ready: replace this array with a fetch from your CMS of choice; the shape is the contract.
 export const articles: Article[] = [
   {
+    slug: "how-an-animated-series-is-made",
+    seoTitle: "How an Animated Series Is Made: 7 Stages | Manuvantar",
+    title: "How an animated series is made: seven stages from storyboard to delivery",
+    description:
+      "The 2D and 3D animation pipeline explained: storyboard, layout, character, animation, VFX, compositing and post-production, and why reviews matter.",
+    category: "Articles",
+    date: "2026-11-29",
+    readingMinutes: 7,
+    services: ["animated-series-films", "explainer-video-production"],
+    industries: ["media-entertainment", "education-elearning"],
+    body: [
+      { type: "p", text: "A finished episode of an animated show can look effortless, but it is the result of a production pipeline in which every stage builds on the one before. Understanding that pipeline helps producers, broadcasters and brand owners plan budgets, schedules and review points, and avoid the most expensive kind of change: one made late." },
+      { type: "h2", text: "1. Storyboard and animatic" },
+      { type: "p", text: "The script is broken down into shots and drawn as a sequence of panels. The panels are then timed against scratch dialogue and music to create an animatic, a rough moving version of the episode. This is the cheapest point to change the story, the pacing or the jokes, so it deserves the most attention." },
+      { type: "h2", text: "2. Layout" },
+      { type: "p", text: "Layout turns the storyboard into precise shots: camera angles, lens choices, character positions and backgrounds are placed in 2D or 3D space. In 3D productions this is often called previsualisation. When layout is right, animators know exactly what the camera sees." },
+      { type: "h2", text: "3. Character and asset development" },
+      { type: "p", text: "Characters, props and sets are designed and then built for production. In 3D that means modelling, texturing and rigging, adding the controls animators use to move a character. In 2D it means character builds, turnarounds and expression sheets. In a series these assets are reused in every episode, so the effort invested here pays back many times over." },
+      { type: "h2", text: "4. Animation" },
+      { type: "p", text: "Animators bring the characters to life: performance, timing, weight and lip sync. Work usually moves from blocking (key poses) to refined, polished motion, with reviews in between so that direction is given before the detailed work is done." },
+      { type: "h2", text: "5. VFX" },
+      { type: "p", text: "Effects such as water, smoke, fire, magic, dust and destruction are created with particle systems and simulations, or drawn by hand in 2D. Effects add energy and believability, and they are planned from the layout stage so they fit the shot." },
+      { type: "h2", text: "6. Compositing" },
+      { type: "p", text: "Rendered characters, backgrounds and effects arrive as separate layers. Compositing combines them into the final image, balancing light, colour, depth and focus so that every element feels as if it belongs in the same world." },
+      { type: "h2", text: "7. Post-production and delivery" },
+      { type: "p", text: "The episode is edited to time, colour graded, and finished with titles, sound effects, music and the final voice mix. Masters are then delivered in the formats, resolutions and audio configurations each broadcaster or streaming platform requires." },
+      { type: "h2", text: "Why review points matter" },
+      { type: "ul", items: [
+        "Approve the animatic before layout begins: story changes are cheapest here.",
+        "Approve character designs and rigs before animation: they are reused in every episode.",
+        "Review blocking before polish: direction is easier to change on key poses.",
+        "Lock the edit before the final sound mix and delivery.",
+      ] },
+      { type: "p", text: "A well-run pipeline is what keeps a series consistent from the first episode to the last, and on schedule." },
+    ],
+  },
+  {
+    slug: "3d-concrete-printed-houses-concept-to-construction",
+    seoTitle: "3D Concrete Printed Houses: Concept to Construction",
+    title: "3D concrete printed houses: how a printed home goes from concept to construction",
+    description:
+      "What 3D concrete printing is, which parts of a house are printed, and the stages a printed home goes through from first concept to finished building.",
+    category: "Technology updates",
+    date: "2026-11-28",
+    readingMinutes: 6,
+    services: ["3d-concrete-printing", "engineering-solutions", "3d-product-animation-simulation"],
+    industries: ["real-estate-infrastructure", "industrial-commercial"],
+    body: [
+      { type: "p", text: "3D concrete printing is a construction method in which a large-format printer extrudes a specially designed concrete mix, layer by layer, following a path generated from a digital 3D model. Instead of building formwork and pouring concrete into it, the printer places material only where the design needs it." },
+      { type: "h2", text: "What gets printed" },
+      { type: "p", text: "In most printed houses the walls are printed, either directly on site or as prefabricated elements that are assembled later. Foundations, floor slabs and roofs are usually built with conventional methods. Reinforcement, lintels, doors, windows and the routes for electrical and plumbing services are integrated into the printed walls as the work progresses." },
+      { type: "h2", text: "From concept to actual printing" },
+      { type: "ul", items: [
+        "Concept: review the site, brief and budget, and assess whether printing suits the project.",
+        "Design: develop the architecture for printing, with wall thicknesses, openings and curves planned around the print path, and visualise it in 3D before approval.",
+        "Engineering: coordinate the structural design with engineers, detail reinforcement and services, and slice the model into printable layers.",
+        "Printing: set up and calibrate the printer, then print the walls layer by layer with ongoing quality checks.",
+        "Reinforce and services: complete reinforcement, lintels and service routes, and connect the walls to foundations and roof.",
+        "Finish and handover: install doors and windows, apply finishes, document and hand over.",
+      ] },
+      { type: "h2", text: "Why design for printing from the start" },
+      { type: "p", text: "A printed building is not simply a conventional design that happens to be printed. Layer height, bead width, wall build-ups, the size of the printer's build area and the position of openings all affect what can be printed and how. Planning for these from the first sketch avoids costly redesign later, and makes it possible to use the strengths of printing, such as curved walls and integrated cavities." },
+      { type: "h2", text: "Approvals and building codes" },
+      { type: "p", text: "Requirements for printed buildings vary by country and region, and they are still evolving in many places. Each project should be designed with qualified structural engineers and taken through the approval process that applies in its location." },
+      { type: "h2", text: "Where visualisation helps" },
+      { type: "p", text: "Because the whole process runs from a digital model, the same model can produce renders and walkthroughs for buyers and approval authorities, simulations of the print sequence, and the print paths themselves. What is approved on screen is what gets printed." },
+    ],
+  },
+  {
     slug: "what-is-a-digital-twin",
+    seoTitle: "What Is a Digital Twin? A Practical Guide | Manuvantar",
     title: "What is a digital twin? A practical starting point for industrial teams",
     description:
       "A plain explanation of digital twins: what they are, the main types, and how to choose a first use case that is worth the effort.",
