@@ -73,7 +73,7 @@ export default function Home() {
               </Reveal>
             </div>
           </div>
-          <nav aria-label="Capability groups" className="mt-14 grid grid-cols-2 border-t border-line md:grid-cols-4">
+          <nav aria-label="Capability groups" className="mt-14 grid grid-cols-2 border-t border-line sm:grid-cols-3 md:grid-cols-5">
             {groups.map((g) => (
               <Link key={g.id} href={`#${g.id}`} className="group border-b border-line py-4 pr-4 md:border-b-0">
                 <span className="t-label text-muted">{g.index}</span>
@@ -85,7 +85,7 @@ export default function Home() {
       </section>
 
       <ScrollMarquee
-        words={["Communicate", "Visualise", "Engineer", "Build & Automate"]}
+        words={["Communicate", "Visualise", "Engineer", "Build & Automate", "Construct"]}
         className="border-y border-line py-6 text-[clamp(3rem,9vw,8.5rem)] font-medium leading-none tracking-[-0.045em] text-accent"
       />
 
@@ -110,7 +110,7 @@ export default function Home() {
         {/* Infographic: the shape of the offer, counted from the site's own content */}
         <dl className="mt-20 grid grid-cols-2 border-t border-ink md:mt-28 md:grid-cols-4">
           {[
-            { n: groups.length, l: "Capability groups", s: "Communicate · Visualise · Engineer · Build" },
+            { n: groups.length, l: "Capability groups", s: "Communicate · Visualise · Engineer · Build · Construct" },
             { n: services.length, l: "Integrated services", s: "From branding to digital twins" },
             { n: industries.length, l: "Industries served", s: "From pharma to aviation" },
             { n: connections.length, l: "Documented use cases", s: "Where a service meets an industry" },
@@ -140,7 +140,7 @@ export default function Home() {
               <LineReveal as="h2" className="t-display scroll-mt-24 text-accent" lines={["What We Do"]} />
               <Reveal delay={0.1}>
                 <p className="t-lead mt-6 max-w-2xl text-ink-2">
-                  Explore our integrated services across design, digital media, engineering, software development and emerging technologies, organised into four capability groups.
+                  Explore our integrated services across design, digital media, engineering, software development and emerging technologies, organised into five capability groups.
                 </p>
               </Reveal>
             </div>
@@ -156,7 +156,7 @@ export default function Home() {
                   <div className="col-span-12 lg:col-span-4">
                     <div className="lg:sticky lg:top-28">
                       <Reveal>
-                        <p className="t-label text-muted">{g.index} / 04</p>
+                        <p className="t-label text-muted">{g.index} / {String(groups.length).padStart(2, "0")}</p>
                         <h3 className="t-h2 mt-4">{g.verb}</h3>
                         <p className="mt-2 text-lg tracking-tight text-muted">{g.name}</p>
                         <p className="mt-6 max-w-sm text-ink-2">{g.summary}</p>
@@ -206,7 +206,7 @@ export default function Home() {
               <LineReveal as="h2" className="t-h1" lines={["Where services", "meet industries."]} />
               <Reveal delay={0.1}>
                 <p className="t-lead mt-6 max-w-2xl text-paper/70">
-                  Four capability groups, ten services and ten industries, connected only where there is a practical use case.
+                  Five capability groups, eleven services and ten industries, connected only where there is a practical use case.
                 </p>
               </Reveal>
             </div>

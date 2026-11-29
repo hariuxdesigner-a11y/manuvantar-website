@@ -9,7 +9,7 @@ import type { IndustrySlug, ServiceSlug } from "@/content/types";
 import { MARK_PATH, MARK_VIEWBOX } from "./logoPaths";
 
 /**
- * Radial infographic: Manuvantar → 4 capability groups → 10 services → 10 industries.
+ * Radial infographic: Manuvantar → capability groups → services → industries.
  * Lines draw in on scroll. Hover/focus a service or industry to trace its connections.
  */
 const C = 500;
@@ -29,10 +29,11 @@ export function CapabilityNetwork() {
   const layout = useMemo(() => {
     const svcOrder = groups.flatMap((g) => g.services);
     const sAngle = new Map<ServiceSlug, number>();
-    svcOrder.forEach((s, i) => sAngle.set(s, -90 + 18 + i * 36));
+    const sStep = 360 / svcOrder.length;
+    svcOrder.forEach((s, i) => sAngle.set(s, -90 + sStep / 2 + i * sStep));
     const gAngle = new Map(groups.map((g) => [g.id, g.services.reduce((a, s) => a + sAngle.get(s)!, 0) / g.services.length]));
     const iAngle = new Map<IndustrySlug, number>();
-    industries.forEach((ind, i) => iAngle.set(ind.slug, -90 + i * 36));
+    industries.forEach((ind, i) => iAngle.set(ind.slug, -90 + (i * 360) / industries.length));
     return { svcOrder, sAngle, gAngle, iAngle };
   }, []);
 
@@ -61,7 +62,7 @@ export function CapabilityNetwork() {
         viewBox="-210 -50 1420 1080"
         className="h-auto w-full select-none"
         role="img"
-        aria-label="Diagram connecting Manuvantar's four capability groups and ten services to the ten industries they serve"
+        aria-label="Diagram connecting Manuvantar's capability groups and services to the industries they serve"
         onMouseLeave={() => setHover(null)}
       >
         {/* guide rings */}

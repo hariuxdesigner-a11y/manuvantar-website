@@ -5,6 +5,7 @@ import { Plate } from "@/components/Plate";
 import { Reveal, LineReveal } from "@/components/Reveal";
 import { Breadcrumbs, FaqList, CtaBand, SectionHead } from "@/components/ui";
 import { JsonLd } from "@/components/JsonLd";
+import { PipelineFlow } from "@/components/PipelineFlow";
 import { services, getService, getGroup, servicesInGroup, industriesForService } from "@/lib/content";
 import { articles } from "@/content/insights";
 import { pageMetadata, serviceLd, faqLd } from "@/lib/seo";
@@ -83,8 +84,18 @@ export default async function ServicePage({ params }: Props) {
         <Plate visual={s.visual} className="aspect-[16/9] w-full md:aspect-[21/9]" alt={`Illustration for ${s.name}`} label={`${g.index} / ${s.shortName}`} />
       </Reveal>
 
+      {/* Production pipeline (animated infographic) */}
+      {s.pipeline && (
+        <section className="shell py-24 md:py-32" aria-labelledby="pipeline-h">
+          <SectionHead label="How it's made" title={[s.pipeline.heading]} intro={s.pipeline.intro} />
+          <div className="mt-16">
+            <PipelineFlow steps={s.pipeline.steps} />
+          </div>
+        </section>
+      )}
+
       {/* What we deliver */}
-      <section className="shell py-24 md:py-32" aria-labelledby="deliver-h">
+      <section className={`shell py-24 md:py-32 ${s.pipeline ? "border-t border-line" : ""}`} aria-labelledby="deliver-h">
         <div className="grid-12 gap-y-6">
           <p className="t-label col-span-12 text-muted md:col-span-3">What we deliver</p>
           <h2 id="deliver-h" className="t-h2 col-span-12 md:col-span-9">{s.name}: services included</h2>

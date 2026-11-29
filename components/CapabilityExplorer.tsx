@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { ArrowRight } from "lucide-react";
-import { groups, industries, connections, getService } from "@/lib/content";
+import { groups, industries, connections, services, getService } from "@/lib/content";
 import type { IndustrySlug } from "@/content/types";
 
 const ease = [0.16, 1, 0.3, 1] as const;
@@ -37,7 +37,7 @@ export function CapabilityExplorer({ initial = "engineering-manufacturing" as In
         ))}
       </div>
 
-      <div id="explorer-panel" role="tabpanel" aria-live="polite" className="mt-10 grid gap-px border border-line bg-line md:grid-cols-2 xl:grid-cols-4">
+      <div id="explorer-panel" role="tabpanel" aria-live="polite" className="mt-10 grid gap-px border border-line bg-line md:grid-cols-3 xl:grid-cols-5">
         {groups.map((g) => (
           <div key={g.id} className="bg-paper p-5 md:p-6">
             <p className="t-label text-muted">{g.index} / {g.verb}</p>
@@ -78,7 +78,7 @@ export function CapabilityExplorer({ initial = "engineering-manufacturing" as In
 
       <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
         <p className="text-sm text-muted">
-          {links.length} of 10 services apply to {ind.name}. We only list a service where there is a practical use case.
+          {links.length} of {services.length} services apply to {ind.name}. We only list a service where there is a practical use case.
         </p>
         <Link href={`/industries/${ind.slug}`} className="group inline-flex items-center gap-2 text-sm font-medium">
           <span className="ulink">See {ind.shortName} solutions</span>

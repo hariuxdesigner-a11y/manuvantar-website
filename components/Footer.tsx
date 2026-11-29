@@ -20,7 +20,7 @@ export function Footer() {
             </div>
           </div>
 
-          <nav aria-label="Footer services" className="col-span-12 grid grid-cols-2 gap-8 sm:grid-cols-4 lg:col-span-8">
+          <nav aria-label="Footer services" className="col-span-12 grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-8 xl:grid-cols-5">
             {groups.map((g) => (
               <div key={g.id}>
                 <p className="t-label text-paper/50">{g.index} / {g.verb}</p>

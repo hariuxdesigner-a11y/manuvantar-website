@@ -196,7 +196,7 @@ export function Header() {
 
 function ServicesMenu() {
   return (
-    <div className="shell grid grid-cols-4 gap-8 py-10">
+    <div className="shell grid grid-cols-5 gap-6 py-10">
       {groups.map((g) => (
         <div key={g.id} className="border-t border-line pt-4">
           <Link href={`/services#${g.id}`} className="group block">
@@ -217,8 +217,8 @@ function ServicesMenu() {
           </ul>
         </div>
       ))}
-      <div className="col-span-4 flex items-center justify-between border-t border-line pt-5">
-        <p className="text-sm text-muted">Ten services in four capability groups, each linked to the industries it serves.</p>
+      <div className="col-span-5 flex items-center justify-between border-t border-line pt-5">
+        <p className="text-sm text-muted">Eleven services in five capability groups, each linked to the industries it serves.</p>
         <div className="flex gap-6 text-sm">
           <Link href="/services#capability-map" className="ulink">Service × industry map</Link>
           <Link href="/services" className="ulink">All services →</Link>

@@ -1,6 +1,6 @@
 import type { Group } from "./types";
 
-// The four capability groups that organise all ten services.
+// The capability groups that organise every service.
 export const groups: Group[] = [
   {
     id: "communicate",
@@ -45,5 +45,14 @@ export const groups: Group[] = [
       "application-development-maintenance",
       "ai-agents-intelligent-automation",
     ],
+  },
+  {
+    id: "construct",
+    index: "05",
+    verb: "Construct",
+    name: "3D Construction Printing",
+    summary:
+      "3D concrete printed houses and structures, taken from the first concept through design and engineering to the actual print.",
+    services: ["3d-concrete-printing"],
   },
 ];

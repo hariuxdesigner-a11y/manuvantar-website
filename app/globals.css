@@ -360,3 +360,9 @@ html.no-intro .intro-loader {
 .page-in {
   animation: page-in 0.7s var(--ease-out-expo) both;
 }
+
+/* Pipeline glyphs: fills follow state; a small pop when a stage is reached */
+.pipeline-glyph .fillc { fill: currentColor; }
+.pipeline-glyph .fillsoft { fill: currentColor; fill-opacity: 0.18; }
+.pipeline-glyph.is-on { animation: glyph-pop 0.6s var(--ease-out-expo); }
+@keyframes glyph-pop { 40% { transform: scale(1.15); } }

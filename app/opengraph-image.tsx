@@ -19,7 +19,7 @@ export default function OgImage() {
           <span>& Digital Experiences.</span>
           <span style={{ color: "#2b3fe0" }}>Connected.</span>
         </div>
-        <div style={{ display: "flex", fontSize: 24, color: "#6d6b65" }}>Communicate · Visualise · Engineer · Build & Automate</div>
+        <div style={{ display: "flex", fontSize: 24, color: "#6d6b65" }}>Communicate · Visualise · Engineer · Build · Construct</div>
       </div>
     ),
     size,

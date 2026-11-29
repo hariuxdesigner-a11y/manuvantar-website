@@ -399,7 +399,64 @@ function Architecture() {
   );
 }
 
+function Printing() {
+  // Side elevation of a house being 3D printed: gantry printer, nozzle laying the top bead.
+  const ground = 250;
+  const layers: ReactNode[] = [];
+  const left = 85, right = 315, top = 140, step = 7;
+  const openings = [
+    { x0: 135, x1: 180, y0: 172, y1: 212 }, // window
+    { x0: 228, x1: 262, y0: 186, y1: ground }, // door
+  ];
+  let i = 0;
+  for (let y = ground - step / 2; y > top; y -= step, i++) {
+    const segs: [number, number][] = [[left, right]];
+    for (const o of openings) {
+      if (y > o.y0 && y < o.y1) {
+        const next: [number, number][] = [];
+        for (const [a, b] of segs) {
+          if (o.x0 > a) next.push([a, Math.min(b, o.x0)]);
+          if (o.x1 < b) next.push([Math.max(a, o.x1), b]);
+        }
+        segs.splice(0, segs.length, ...next);
+      }
+    }
+    segs.forEach(([a, b], k) =>
+      layers.push(<line key={`${i}-${k}`} x1={a} y1={y} x2={b} y2={y} stroke="var(--plate-ink)" strokeWidth={4.2} strokeLinecap="round" />),
+    );
+  }
+  const yTop = top - step / 2 + 1;
+  const nozzleX = 236;
+  return (
+    <g fill="none" strokeWidth={1}>
+      <GridBg step={20} />
+      <g transform="translate(50 50) scale(0.75)">
+      <line x1={20} y1={ground + 4} x2={380} y2={ground + 4} stroke={L} strokeWidth={1.5} />
+      <path d={`M${left - 6} ${top - 4} L200 82 L${right + 6} ${top - 4}`} stroke={L} strokeDasharray="4 5" />
+      {layers}
+      <line x1={left} y1={yTop} x2={nozzleX} y2={yTop} stroke={A} strokeWidth={4.2} strokeLinecap="round" />
+      {/* gantry */}
+      <g stroke="var(--plate-ink)" strokeWidth={2}>
+        <line x1={55} y1={ground + 4} x2={55} y2={52} />
+        <line x1={345} y1={ground + 4} x2={345} y2={52} />
+        <line x1={45} y1={52} x2={355} y2={52} />
+        <rect x={nozzleX - 14} y={46} width={28} height={14} fill="var(--plate-bg)" />
+        <line x1={nozzleX} y1={60} x2={nozzleX} y2={yTop - 12} />
+      </g>
+      <path d={`M${nozzleX - 7} ${yTop - 12} h14 l-5 8 h-4 z`} fill={A} stroke={A} />
+      <line x1={nozzleX + 20} y1={53} x2={330} y2={53} stroke={A} className="dash-flow" />
+      <g stroke={A}>
+        <line x1={364} y1={yTop} x2={364} y2={ground} />
+        <line x1={358} y1={yTop} x2={370} y2={yTop} />
+        <line x1={358} y1={ground} x2={370} y2={ground} />
+      </g>
+      </g>
+    </g>
+  );
+}
+
 const MAP: Record<Visual, () => ReactNode> = {
+  printing: Printing,
   molecule: Molecule,
   architecture: Architecture,
   letterforms: Letterforms,

@@ -29,7 +29,7 @@ export const connections: Connection[] = [
   // ── 2D & 3D Animation
   { service: "2d-3d-animation-visualisation", industry: "engineering-manufacturing", title: "3D simulations of machines and processes", text: "Accurate 3D simulations that show how machinery operates, how assemblies fit and how production processes flow, for sales, training and design review.", featured: true, visual: "wireframe" },
   { service: "2d-3d-animation-visualisation", industry: "pharmaceuticals", title: "Mechanism-of-action animation", text: "3D animation that shows how a drug works at molecular and cellular level, developed with your scientific team.", featured: true, visual: "molecule" },
-  { service: "2d-3d-animation-visualisation", industry: "real-estate-infrastructure", title: "3D walkthroughs before construction", text: "Architectural walkthroughs and renders that let buyers, investors and authorities see a project before it is built.", featured: true, visual: "architecture" },
+  { service: "2d-3d-animation-visualisation", industry: "real-estate-infrastructure", title: "3D walkthroughs before construction", text: "Architectural walkthroughs and renders that let buyers, investors and authorities see a project before it is built." },
   { service: "2d-3d-animation-visualisation", industry: "medical-technology-healthcare", title: "Medical device visualisation", text: "3D animation of device mechanisms, placement and procedure steps that cannot be filmed." },
   { service: "2d-3d-animation-visualisation", industry: "education-elearning", title: "Educational animation", text: "2D and 3D animations that make abstract scientific and technical concepts visible." },
   { service: "2d-3d-animation-visualisation", industry: "research-development-laboratories", title: "Scientific visualisation", text: "Visualisation of apparatus, experiments and processes for publications, proposals and presentations." },
@@ -91,4 +91,8 @@ export const connections: Connection[] = [
   { service: "ai-agents-intelligent-automation", industry: "hospitals-healthcare-institutions", title: "Patient enquiry assistants", text: "AI assistants for non-clinical enquiries such as departments, timings and directions, with hand-off to staff.", featured: true, visual: "nodes" },
   { service: "ai-agents-intelligent-automation", industry: "education-elearning", title: "Learner and admissions support", text: "Conversational assistants for course information, admissions questions and learner support." },
   { service: "ai-agents-intelligent-automation", industry: "industrial-commercial", title: "Business process automation", text: "AI-powered workflows that reduce repetitive data entry, routing and reporting." },
+
+  // ── 3D Concrete Printing
+  { service: "3d-concrete-printing", industry: "real-estate-infrastructure", title: "3D printed homes", text: "Houses and residential structures taken from concept and print-ready design through engineering to actual printing, from a single digital model.", featured: true, visual: "printing" },
+  { service: "3d-concrete-printing", industry: "industrial-commercial", title: "Printed site structures", text: "Utility buildings, site offices, boundary walls and other structures where the design suits printing." },
 ];

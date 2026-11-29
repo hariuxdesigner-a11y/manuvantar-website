@@ -11,7 +11,7 @@ import { pageMetadata, absoluteUrl } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Services: Technology, Engineering & Digital | Manuvantar",
   description:
-    "Ten integrated services in four capability groups: brand and communication, visualisation and immersive, engineering and product, and software, AI and automation.",
+    "Eleven integrated services in five groups: branding and video, 3D and AR/VR, engineering and digital twins, software and AI, and 3D concrete printing.",
   path: "/services",
   keywords: ["integrated technology solutions", "engineering and technology services", "digital solutions company"],
 });
@@ -34,11 +34,11 @@ export default function ServicesPage() {
           <SectionHead
             as="h1"
             label="Services"
-            title={["Integrated services.", "Four capability groups."]}
+            title={["Integrated services.", "Five capability groups."]}
             intro="Manuvantar Technologies works across communication, visualisation, engineering and software. Our services are organised by what they help you do, so related capabilities sit together and can be combined in one project."
           />
         </div>
-        <nav aria-label="Capability groups" className="mt-16 grid grid-cols-2 border-t border-line md:grid-cols-4">
+        <nav aria-label="Capability groups" className="mt-16 grid grid-cols-2 border-t border-line sm:grid-cols-3 md:grid-cols-5">
           {groups.map((g) => (
             <a key={g.id} href={`#${g.id}`} className="group border-b border-line py-5 pr-4 md:border-b-0">
               <span className="t-label text-muted">{g.index}</span>
@@ -57,7 +57,7 @@ export default function ServicesPage() {
               <h2 id={`${g.id}-h`} className="t-h2 mt-4">{g.name}</h2>
               <p className="mt-5 max-w-sm text-ink-2">{g.summary}</p>
             </div>
-            <ul className={`col-span-12 grid gap-6 lg:col-span-8 ${g.services.length === 3 ? "md:grid-cols-3" : "md:grid-cols-2"}`}>
+            <ul className={`col-span-12 grid gap-6 lg:col-span-8 ${g.services.length === 3 ? "md:grid-cols-3" : g.services.length === 1 ? "md:grid-cols-1" : "md:grid-cols-2"}`}>
               {servicesInGroup(g.id).map((s, i) => (
                 <Reveal as="li" key={s.slug} delay={i * 0.06}>
                   <Link href={`/services/${s.slug}`} className="group flex h-full flex-col">

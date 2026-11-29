@@ -1,4 +1,4 @@
-export type GroupId = "communicate" | "visualise" | "engineer" | "build";
+export type GroupId = "communicate" | "visualise" | "engineer" | "build" | "construct";
 
 export type ServiceSlug =
   | "branding-print-digital-marketing"
@@ -10,7 +10,8 @@ export type ServiceSlug =
   | "digital-twin-solutions"
   | "website-development-maintenance"
   | "application-development-maintenance"
-  | "ai-agents-intelligent-automation";
+  | "ai-agents-intelligent-automation"
+  | "3d-concrete-printing";
 
 export type IndustrySlug =
   | "information-technology"
@@ -36,7 +37,8 @@ export type Visual =
   | "modules"
   | "nodes"
   | "molecule"
-  | "architecture";
+  | "architecture"
+  | "printing";
 
 export type Seo = {
   title: string;
@@ -46,6 +48,12 @@ export type Seo = {
 };
 
 export type Faq = { q: string; a: string };
+
+export type Glyph =
+  | "storyboard" | "layout" | "character" | "animation" | "vfx" | "compositing" | "post"
+  | "concept" | "design" | "engineering" | "printer" | "reinforce" | "finish";
+
+export type PipelineStep = { title: string; text: string; glyph: Glyph; items?: string[] };
 
 export type Group = {
   id: GroupId;
@@ -67,6 +75,8 @@ export type Service = {
   why: { heading: string; body: string };
   offerings: { title: string; items: string[] }[];
   value: { title: string; text: string }[];
+  /** Optional step-by-step production pipeline, shown as an animated infographic. */
+  pipeline?: { heading: string; intro: string; steps: PipelineStep[] };
   faqs: Faq[];
   related: ServiceSlug[];
   visual: Visual;

@@ -190,95 +190,99 @@ export const services: Service[] = [
   {
     slug: "2d-3d-animation-visualisation",
     group: "visualise",
-    name: "2D & 3D Animation and Visualisation",
+    name: "2D & 3D Animation, VFX and Visualisation",
     shortName: "2D & 3D Animation",
-    card: "3D modelling, product animation, simulations, industrial and engineering animation and architectural walkthroughs.",
-    h1: "2D & 3D Animation, Simulation and Visualisation",
+    card: "Full animation production: storyboard, layout, characters, 2D/3D animation, VFX, compositing and post-production, plus product and architectural visualisation.",
+    h1: "2D & 3D Animation Studio Pipeline: Storyboard to Final Delivery",
     intro:
-      "3D visualisation lets you show what cannot easily be photographed or filmed: the inside of a machine, a product that has not been manufactured yet, a building before construction, or a process that happens at microscopic scale.",
+      "We run the complete animation pipeline in-house: from the first storyboard frame, through layout, character development, animation, visual effects and compositing, to the final edit, colour and sound. The same pipeline powers product animation, industrial and engineering visualisation, and architectural walkthroughs.",
     why: {
-      heading: "See it before it exists. See inside it while it works.",
-      body: "Businesses use 2D and 3D visualisation to demonstrate products, communicate complex processes, train teams and present concepts to decision-makers. We build accurate 3D models from drawings, CAD data or reference material and animate them to explain how things are assembled, how they operate and how they compare.",
+      heading: "One pipeline, from first sketch to final frame",
+      body: "Animation is a chain of specialist stages, and quality is lost at every handover between vendors. Keeping storyboard, layout, character, animation, VFX, compositing and post-production under one roof means decisions made at the start carry through to the end. Each stage has a review point, so you approve the story before anything is animated, and the motion before anything is rendered.",
+    },
+    pipeline: {
+      heading: "The animation production pipeline",
+      intro: "Every project moves through the same seven stages, with a review and approval point at each one.",
+      steps: [
+        { title: "Storyboard", glyph: "storyboard", text: "The script becomes a sequence of drawn panels showing every shot, then a timed animatic with scratch voice and music.", items: ["Script breakdown", "Storyboard panels", "Animatic"] },
+        { title: "Layout", glyph: "layout", text: "Camera angles, framing, staging and timing are blocked out in 2D or 3D space, so every shot is planned before production.", items: ["Camera and staging", "Set and scene layout", "Shot timing"] },
+        { title: "Character", glyph: "character", text: "Characters, products and props are designed, then built for animation: modelled, textured and rigged with controls.", items: ["Character design", "3D modelling and texturing", "Rigging"] },
+        { title: "Animation", glyph: "animation", text: "Characters, mechanisms and cameras are brought to life, in 2D frame-by-frame or rigged, or in fully 3D keyframe animation.", items: ["2D animation", "3D character animation", "Product and mechanical animation"] },
+        { title: "VFX", glyph: "vfx", text: "Effects that would be impossible or impractical to capture: particles, fluids, smoke, fire, energy, holograms and simulations.", items: ["Particles and simulations", "Fluids, smoke and fire", "Motion graphics FX"] },
+        { title: "Compositing", glyph: "compositing", text: "Rendered layers, effects and live footage are combined into finished shots, with lighting, depth and colour matched.", items: ["Multi-pass compositing", "Green-screen integration", "Shot finishing"] },
+        { title: "Post-production", glyph: "post", text: "The final edit, colour grade, titles, sound design, voice-over and music mix, delivered in every format you need.", items: ["Edit and colour grade", "Sound design and mix", "Mastering and delivery"] },
+      ],
     },
     offerings: [
       {
-        title: "3D modelling & product animation",
-        items: [
-          "3D modelling and visualisation",
-          "3D animation",
-          "3D product animation",
-          "Product demonstration videos",
-        ],
+        title: "Pre-production",
+        items: ["Scriptwriting support", "Storyboarding and animatics", "Layout and previsualisation", "Art direction and style frames"],
       },
       {
-        title: "Industrial & engineering animation",
-        items: [
-          "Industrial animation",
-          "Engineering animation",
-          "3D product simulations",
-          "Technical and process visualisation",
-        ],
+        title: "Character & asset development",
+        items: ["2D and 3D character design", "3D modelling and texturing", "Character and mechanical rigging", "Environment and prop creation"],
       },
       {
-        title: "Architectural visualisation",
-        items: [
-          "3D walkthroughs",
-          "Architectural and real estate visualisation",
-          "Interior and exterior renders",
-        ],
+        title: "Animation & VFX",
+        items: ["2D animation", "3D character animation", "3D product animation and simulations", "VFX, particles and simulations", "Compositing"],
       },
       {
-        title: "2D animation",
-        items: [
-          "2D animation",
-          "Infographic and diagram animation",
-          "Character and concept animation",
-        ],
+        title: "Visualisation & post",
+        items: ["Industrial and engineering animation", "3D walkthroughs and architectural visualisation", "Technical and process visualisation", "Editing, colour, sound and delivery"],
       },
     ],
     value: [
       {
-        title: "Demonstrate products",
-        text: "Show features, assembly and operation of products that are large, expensive, hidden or not yet built.",
+        title: "Approve before you invest",
+        text: "Storyboards, animatics and layout let you approve story, pacing and camera before costly animation and rendering begin.",
       },
       {
-        title: "Explain processes",
-        text: "Make sequences such as manufacturing steps, mechanisms of action or system flows easy to follow.",
+        title: "Consistent quality",
+        text: "One team carries the visual style from character design through VFX and compositing to the final grade.",
       },
       {
-        title: "Train and present",
-        text: "Give trainees and stakeholders a shared visual reference that reduces misunderstanding.",
+        title: "Assets that keep working",
+        text: "Characters, models and rigs built once can be reused in sequels, social cuts, AR/VR experiences and digital twins.",
       },
     ],
     faqs: [
       {
+        q: "What are the stages of animation production?",
+        a: "A typical pipeline runs storyboard and animatic, layout, character and asset development (design, modelling, texturing and rigging), animation, VFX, compositing and post-production (edit, colour, sound and delivery). We review and approve each stage with you before moving to the next.",
+      },
+      {
+        q: "Do you do both 2D and 3D animation?",
+        a: "Yes. We produce 2D animation, 3D animation and hybrid work that combines both, and we recommend a style based on the audience, message and budget.",
+      },
+      {
+        q: "Can you design and animate original characters?",
+        a: "Yes. We design characters from brief to final model sheet, then build and rig them for 2D or 3D animation so they can be reused across a series or campaign.",
+      },
+      {
         q: "Can you work from our CAD files?",
-        a: "Yes. Where CAD or engineering data is available we use it as the basis for accurate models. Where it is not, we can model from drawings, photographs and reference material.",
+        a: "Yes. Where CAD or engineering data is available we use it as the basis for accurate product and industrial animation. Where it is not, we model from drawings, photographs and reference material.",
       },
       {
-        q: "What is the difference between a 3D animation and a 3D simulation?",
-        a: "An animation is choreographed to explain something clearly. A simulation represents how a product or system behaves under defined conditions. We help you choose based on what the audience needs to understand.",
-      },
-      {
-        q: "Do you produce stills as well as animation?",
-        a: "Yes. The same 3D models can be used to produce high-resolution renders for brochures, websites, exhibitions and presentations.",
+        q: "Do you add VFX to live-action footage?",
+        a: "Yes. We composite 3D elements, effects and graphics into filmed footage, including tracking, green-screen integration and colour matching.",
       },
     ],
-    related: ["ar-vr-development", "explainer-video-production", "digital-twin-solutions"],
+    related: ["explainer-video-production", "ar-vr-development", "digital-twin-solutions"],
     visual: "wireframe",
     seo: {
-      title: "3D Animation, Product Simulation & Visualisation | Manuvantar",
+      title: "2D & 3D Animation, VFX & Compositing Studio | Manuvantar",
       description:
-        "2D and 3D animation services: 3D product animation, industrial and engineering animation, 3D product simulations, 3D walkthroughs and technical visualisation.",
+        "2D and 3D animation production: storyboard, layout, character design and rigging, animation, VFX, compositing and post-production, plus 3D visualisation.",
       primaryKeyword: "3D animation services",
       secondaryKeywords: [
         "2D animation services",
+        "storyboard and animatic",
+        "character animation",
+        "VFX and compositing",
+        "animation post-production",
         "3D product animation",
         "industrial animation",
-        "engineering animation",
-        "3D product simulation",
         "3D walkthrough services",
-        "3D visualisation",
       ],
     },
   },
@@ -878,6 +882,102 @@ export const services: Service[] = [
         "AI-powered business solutions",
         "conversational AI",
         "business process automation",
+      ],
+    },
+  },
+  // ───────────────────────────── 05 CONSTRUCT
+  {
+    slug: "3d-concrete-printing",
+    group: "construct",
+    name: "3D Concrete Printing for Houses & Structures",
+    shortName: "3D Concrete Printing",
+    card: "3D concrete printed houses and structures, from concept, design and engineering through print preparation to actual printing and finishing.",
+    h1: "3D Concrete Printed Houses: From Concept to Actual Printing",
+    intro:
+      "3D concrete printing builds walls layer by layer from a digital model, using a printable concrete mix extruded by a large-format construction printer. We take a house or structure through every stage: the first concept, print-ready design, engineering and print preparation, the actual printing, and finishing.",
+    why: {
+      heading: "Designed for the printer from the first sketch",
+      body: "A printed building is not a conventional design that happens to be printed. Wall geometry, layer heights, openings, reinforcement and services all have to be planned around the print path. Designing for printing from day one avoids costly redesign later and makes the most of what printing does well, such as curved walls, integrated cavities and complex forms. Statutory approvals and local building codes are addressed for each project with the relevant consultants and authorities.",
+    },
+    pipeline: {
+      heading: "From concept to actual printing",
+      intro: "One digital model carries the project through all six stages, from the first sketch to the printed walls.",
+      steps: [
+        { title: "Concept", glyph: "concept", text: "We review the site, brief and budget, assess whether printing suits the project, and develop concept options and massing.", items: ["Site and brief review", "Feasibility for printing", "Concept options"] },
+        { title: "Design", glyph: "design", text: "The architectural design is developed for printing, then shown in 3D renders and walkthroughs so you can approve it before anything is built.", items: ["Print-ready architectural design", "3D visualisation and walkthroughs", "Design approval"] },
+        { title: "Engineering", glyph: "engineering", text: "Structural design is coordinated with engineers. Wall build-ups, reinforcement and services are detailed, and the model is sliced into print paths.", items: ["Structural coordination", "Wall and reinforcement detailing", "Slicing and print-path generation"] },
+        { title: "Printing", glyph: "printer", text: "The printer is set up and calibrated, and walls are printed layer by layer from the digital model, on site or as prefabricated elements depending on the project.", items: ["Printer setup and calibration", "Layer-by-layer printing", "In-process quality checks"] },
+        { title: "Reinforce & services", glyph: "reinforce", text: "Reinforcement, lintels and the planned cavities for electrical and plumbing are completed, and the structure is tied into foundations and roof.", items: ["Reinforcement and lintels", "Electrical and plumbing routes", "Roof and slab connections"] },
+        { title: "Finish & handover", glyph: "finish", text: "Openings, finishes and fittings are completed, and the project is documented and handed over.", items: ["Doors, windows and finishes", "Documentation", "Handover"] },
+      ],
+    },
+    offerings: [
+      {
+        title: "Concept & design",
+        items: ["Concept design for printed houses", "Print-optimised architectural design", "3D visualisation and walkthroughs"],
+      },
+      {
+        title: "Engineering & preparation",
+        items: ["Structural coordination", "Reinforcement and services detailing", "Slicing and print-path generation", "Print simulation"],
+      },
+      {
+        title: "Printing",
+        items: ["3D concrete printing of walls and structural elements", "On-site or prefabricated printing", "Print quality monitoring"],
+      },
+      {
+        title: "Completion",
+        items: ["Integration of reinforcement and services", "Finishing works", "Documentation and handover"],
+      },
+    ],
+    value: [
+      {
+        title: "Design freedom",
+        text: "Curved walls, organic forms and integrated cavities that are difficult or costly with conventional formwork.",
+      },
+      {
+        title: "Less formwork, less waste",
+        text: "Material is placed only where the design needs it, which can reduce formwork and on-site waste.",
+      },
+      {
+        title: "One digital thread",
+        text: "The same model drives visualisation, engineering and the printer, so what you approve on screen is what gets printed.",
+      },
+    ],
+    faqs: [
+      {
+        q: "What is 3D concrete printing?",
+        a: "3D concrete printing is a construction method in which a large-format printer extrudes a specially designed concrete mix layer by layer, following print paths generated from a digital 3D model, to build walls and structural elements.",
+      },
+      {
+        q: "How long does it take to print a house?",
+        a: "It depends on the size and design of the house, the printer and the site conditions. Printing the walls can be considerably quicker than conventional wall construction, but the full project also includes design, approvals, foundations, roofing and finishing. We provide a schedule for each project.",
+      },
+      {
+        q: "Are 3D printed houses structurally safe?",
+        a: "Structural design is carried out with qualified engineers, and each project follows the building regulations and approval process that apply in its location. Requirements vary by region, so we address them project by project.",
+      },
+      {
+        q: "Which parts of the house are printed?",
+        a: "Typically the walls are printed. Foundations, floor slabs and roofs are usually built with conventional methods, and reinforcement, doors, windows and services are integrated into the printed walls.",
+      },
+      {
+        q: "Can you print a custom design?",
+        a: "Yes. Custom and curved designs are possible within the printer's build envelope and the structural design. We review your design and adapt it for printing.",
+      },
+    ],
+    related: ["2d-3d-animation-visualisation", "engineering-solutions", "digital-twin-solutions"],
+    visual: "printing",
+    seo: {
+      title: "3D Concrete Printed Houses | Concept to Printing | Manuvantar",
+      description:
+        "3D concrete printed houses and structures: concept, print-ready design, engineering and print preparation, actual printing, reinforcement and finishing.",
+      primaryKeyword: "3D concrete printing",
+      secondaryKeywords: [
+        "3D printed houses",
+        "3D printed homes India",
+        "construction 3D printing",
+        "3D concrete printing company",
+        "additive construction",
       ],
     },
   },

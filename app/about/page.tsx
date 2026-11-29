@@ -65,9 +65,9 @@ export default function AboutPage() {
         <div className="shell py-24 md:py-32">
           <div className="grid-12 gap-y-6">
             <p className="t-label col-span-12 text-paper/50 md:col-span-3">Multidisciplinary capabilities</p>
-            <LineReveal as="h2" className="t-h2 col-span-12 md:col-span-9" lines={["Four capability groups.", "One connected team."]} />
+            <LineReveal as="h2" className="t-h2 col-span-12 md:col-span-9" lines={["Five capability groups.", "One connected team."]} />
           </div>
-          <ul className="mt-16 grid gap-px bg-night-line md:grid-cols-2 xl:grid-cols-4">
+          <ul className="mt-16 grid gap-px bg-night-line md:grid-cols-3 xl:grid-cols-5">
             {groups.map((g, i) => (
               <Reveal as="li" key={g.id} delay={i * 0.06} className="bg-night p-6 md:p-8">
                 <span className="t-label text-paper/50">{g.index}</span>

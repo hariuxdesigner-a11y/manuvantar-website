@@ -19,9 +19,9 @@ Phase 1 output: audit, information architecture, the service ↔ industry model,
 
 **Not carried over (please confirm):** *IT Consulting & Strategy* and *Network & Server Management* appear on the current site but not in the new brief. They are left out. They could be added under Software, AI & Automation if they are still offered.
 
-## 2. Services at the centre: four capability groups
+## 2. Services at the centre: five capability groups
 
-The ten services are grouped by what they help a client do, so they read as a connected offer rather than ten unrelated cards. The groups appear in the main navigation (mega menu), on the homepage ("What We Do"), on `/services`, in the footer and in breadcrumbs.
+The eleven services are grouped by what they help a client do, so they read as a connected offer rather than ten unrelated cards. The groups appear in the main navigation (mega menu), on the homepage ("What We Do"), on `/services`, in the footer and in breadcrumbs.
 
 | # | Group | Name | Services |
 |---|---|---|---|
@@ -29,6 +29,7 @@ The ten services are grouped by what they help a client do, so they read as a co
 | 02 | **Visualise** | Visualisation & Immersive | 2D & 3D Animation and Visualisation · AR & VR |
 | 03 | **Engineer** | Engineering & Product | Engineering Solutions · Product Development & Automation · Digital Twins |
 | 04 | **Build & Automate** | Software, AI & Automation | Website Development · Application Development · AI Agents & Intelligent Automation |
+| 05 | **Construct** | 3D Construction Printing | 3D Concrete Printing for Houses & Structures (concept → design → engineering → printing → reinforcement & services → finishing) |
 
 ## 3. Services connected to industries
 
@@ -72,6 +73,7 @@ Featured on the homepage: 3D simulation → Engineering & Manufacturing · Mecha
   /services/website-development-maintenance
   /services/application-development-maintenance
   /services/ai-agents-intelligent-automation
+  /services/3d-concrete-printing        (new vertical, Nov 2026)
 /industries                         Industries hub (+ capability map)
   /industries/information-technology
   /industries/engineering-manufacturing
@@ -140,3 +142,8 @@ Secondary keywords for each page are in `content/services.ts` and `content/indus
 7. **Phone number / street address:** optional; enables LocalBusiness schema.
 8. **Privacy policy:** the draft at `/privacy` needs legal review.
 9. **IT consulting / network and server management:** confirm whether these should be added.
+
+## 7. Update (29 Nov 2026)
+
+- **2D & 3D Animation** now covers the full production pipeline (storyboard, layout, character, animation, VFX, compositing and post-production), shown as an animated, scroll-driven pipeline infographic on the service page.
+- **New vertical: 3D Concrete Printing** (`/services/3d-concrete-printing`), group 05 "Construct". Six-stage pipeline from concept to actual printing. Connected to Real Estate & Infrastructure and Other Industrial & Commercial Sectors. **Please confirm:** printer type and build size, on-site or prefabricated capability, completed projects, and any certifications or approvals before adding specifics. None are claimed on the site.
