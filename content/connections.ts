@@ -27,13 +27,13 @@ export const connections: Connection[] = [
   { service: "explainer-video-production", industry: "aviation-aerospace", title: "Training and familiarisation videos", text: "Structured video content that supports technical and procedural training programmes." },
 
   // ── 2D & 3D Animation
-  { service: "2d-3d-animation-visualisation", industry: "engineering-manufacturing", title: "3D simulations of machines and processes", text: "Accurate 3D simulations that show how machinery operates, how assemblies fit and how production processes flow, for sales, training and design review.", featured: true, visual: "wireframe" },
-  { service: "2d-3d-animation-visualisation", industry: "pharmaceuticals", title: "Mechanism-of-action animation", text: "3D animation that shows how a drug works at molecular and cellular level, developed with your scientific team.", featured: true, visual: "molecule" },
-  { service: "2d-3d-animation-visualisation", industry: "real-estate-infrastructure", title: "3D walkthroughs before construction", text: "Architectural walkthroughs and renders that let buyers, investors and authorities see a project before it is built." },
-  { service: "2d-3d-animation-visualisation", industry: "medical-technology-healthcare", title: "Medical device visualisation", text: "3D animation of device mechanisms, placement and procedure steps that cannot be filmed." },
-  { service: "2d-3d-animation-visualisation", industry: "education-elearning", title: "Educational animation", text: "2D and 3D animations that make abstract scientific and technical concepts visible." },
-  { service: "2d-3d-animation-visualisation", industry: "research-development-laboratories", title: "Scientific visualisation", text: "Visualisation of apparatus, experiments and processes for publications, proposals and presentations." },
-  { service: "2d-3d-animation-visualisation", industry: "aviation-aerospace", title: "Component and system animation", text: "3D animation of assemblies, systems and maintenance sequences based on your technical data." },
+  { service: "3d-product-animation-simulation", industry: "engineering-manufacturing", title: "3D simulations of machines and processes", text: "Accurate 3D simulations that show how machinery operates, how assemblies fit and how production processes flow, for sales, training and design review.", featured: true, visual: "wireframe" },
+  { service: "3d-product-animation-simulation", industry: "pharmaceuticals", title: "Mechanism-of-action animation", text: "3D animation that shows how a drug works at molecular and cellular level, developed with your scientific team." },
+  { service: "3d-product-animation-simulation", industry: "real-estate-infrastructure", title: "3D walkthroughs before construction", text: "Architectural walkthroughs and renders that let buyers, investors and authorities see a project before it is built." },
+  { service: "3d-product-animation-simulation", industry: "medical-technology-healthcare", title: "Medical device visualisation", text: "3D animation of device mechanisms, placement and procedure steps that cannot be filmed." },
+  { service: "3d-product-animation-simulation", industry: "education-elearning", title: "Educational animation", text: "2D and 3D animations that make abstract scientific and technical concepts visible." },
+  { service: "3d-product-animation-simulation", industry: "research-development-laboratories", title: "Scientific visualisation", text: "Visualisation of apparatus, experiments and processes for publications, proposals and presentations." },
+  { service: "3d-product-animation-simulation", industry: "aviation-aerospace", title: "Component and system animation", text: "3D animation of assemblies, systems and maintenance sequences based on your technical data." },
 
   // ── AR & VR
   { service: "ar-vr-development", industry: "engineering-manufacturing", title: "VR operator and maintenance training", text: "Virtual environments where operators rehearse procedures on equipment before working on the real line." },
@@ -95,4 +95,12 @@ export const connections: Connection[] = [
   // ── 3D Concrete Printing
   { service: "3d-concrete-printing", industry: "real-estate-infrastructure", title: "3D printed homes", text: "Houses and residential structures taken from concept and print-ready design through engineering to actual printing, from a single digital model.", featured: true, visual: "printing" },
   { service: "3d-concrete-printing", industry: "industrial-commercial", title: "Printed site structures", text: "Utility buildings, site offices, boundary walls and other structures where the design suits printing." },
+
+  // ── Animated Series & Films
+  { service: "animated-series-films", industry: "media-entertainment", title: "Animated series, cartoons and films", text: "2D and 3D shows for TV, OTT and the big screen, produced through the full pipeline from storyboard to final delivery.", featured: true, visual: "turnaround" },
+  { service: "animated-series-films", industry: "education-elearning", title: "Educational cartoon series", text: "Animated characters and episodes that teach children through story, for channels, platforms and learning programmes." },
+
+  // ── Media & Entertainment (other services)
+  { service: "explainer-video-production", industry: "media-entertainment", title: "Promos, trailers and post-production", text: "Show promos, trailers, title sequences, editing, sound design and final mixes." },
+  { service: "branding-print-digital-marketing", industry: "media-entertainment", title: "Show branding and key art", text: "Logos, key art, posters and social campaigns for shows and films." },
 ];

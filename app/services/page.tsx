@@ -11,7 +11,7 @@ import { pageMetadata, absoluteUrl } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Services: Technology, Engineering & Digital | Manuvantar",
   description:
-    "Eleven integrated services in five groups: branding and video, 3D and AR/VR, engineering and digital twins, software and AI, and 3D concrete printing.",
+    "Twelve services in five groups: branding and video, animation and AR/VR, engineering and digital twins, software and AI, and 3D concrete printing.",
   path: "/services",
   keywords: ["integrated technology solutions", "engineering and technology services", "digital solutions company"],
 });

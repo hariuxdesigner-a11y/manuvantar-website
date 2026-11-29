@@ -28,7 +28,7 @@ export const projects: Project[] = [
     title: "Example: Industrial product animation",
     client: "Example client (replace)",
     year: "2026",
-    services: ["2d-3d-animation-visualisation"],
+    services: ["3d-product-animation-simulation"],
     industries: ["engineering-manufacturing"],
     summary: "Replace with a one-sentence description of the project.",
     challenge: "Replace with what the client needed to achieve.",

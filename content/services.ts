@@ -77,7 +77,7 @@ export const services: Service[] = [
         a: "We plan campaigns, produce social media content and advertising creatives, and can support execution across digital channels. The scope is agreed per project.",
       },
     ],
-    related: ["explainer-video-production", "website-development-maintenance", "2d-3d-animation-visualisation"],
+    related: ["explainer-video-production", "website-development-maintenance", "3d-product-animation-simulation"],
     visual: "letterforms",
     seo: {
       title: "Branding, Print & Digital Marketing Services | Manuvantar",
@@ -169,7 +169,7 @@ export const services: Service[] = [
         a: "Yes. Many technical and industrial videos combine 2D or 3D animation with live footage, motion graphics and narration.",
       },
     ],
-    related: ["2d-3d-animation-visualisation", "branding-print-digital-marketing", "ar-vr-development"],
+    related: ["3d-product-animation-simulation", "branding-print-digital-marketing", "ar-vr-development"],
     visual: "frames",
     seo: {
       title: "Explainer Video & Corporate Video Production | Manuvantar",
@@ -188,61 +188,61 @@ export const services: Service[] = [
 
   // ───────────────────────────── 02 VISUALISE
   {
-    slug: "2d-3d-animation-visualisation",
+    slug: "animated-series-films",
     group: "visualise",
-    name: "2D & 3D Animation, VFX and Visualisation",
-    shortName: "2D & 3D Animation",
-    card: "Full animation production: storyboard, layout, characters, 2D/3D animation, VFX, compositing and post-production, plus product and architectural visualisation.",
-    h1: "2D & 3D Animation Studio Pipeline: Storyboard to Final Delivery",
+    name: "2D & 3D Animated Series, Cartoons & Films",
+    shortName: "Animated Series & Films",
+    card: "Cartoon and animated shows for TV, OTT and the big screen, from storyboard, layout and characters to animation, VFX, compositing and post-production.",
+    h1: "2D & 3D Animation for TV Series, OTT and the Big Screen",
     intro:
-      "We run the complete animation pipeline in-house: from the first storyboard frame, through layout, character development, animation, visual effects and compositing, to the final edit, colour and sound. The same pipeline powers product animation, industrial and engineering visualisation, and architectural walkthroughs.",
+      "We produce 2D and 3D cartoons and animated content for television, streaming platforms and cinema. The complete studio pipeline runs in-house: storyboard, layout, character development, animation, visual effects, compositing, and the final edit, colour and sound.",
     why: {
-      heading: "One pipeline, from first sketch to final frame",
-      body: "Animation is a chain of specialist stages, and quality is lost at every handover between vendors. Keeping storyboard, layout, character, animation, VFX, compositing and post-production under one roof means decisions made at the start carry through to the end. Each stage has a review point, so you approve the story before anything is animated, and the motion before anything is rendered.",
+      heading: "A full studio pipeline for episodic and long-form animation",
+      body: "Animated shows depend on consistency: the same characters, the same look and the same quality, episode after episode and on schedule. Keeping every stage under one roof means characters, rigs, sets and style guides are built once and reused across the whole series, and decisions made in the storyboard carry through to the final frame. Each stage has a review point, so you approve the story before anything is animated and the motion before anything is rendered.",
     },
     pipeline: {
       heading: "The animation production pipeline",
-      intro: "Every project moves through the same seven stages, with a review and approval point at each one.",
+      intro: "Every episode or film moves through the same seven stages, with a review and approval point at each one.",
       steps: [
         { title: "Storyboard", glyph: "storyboard", text: "The script becomes a sequence of drawn panels showing every shot, then a timed animatic with scratch voice and music.", items: ["Script breakdown", "Storyboard panels", "Animatic"] },
-        { title: "Layout", glyph: "layout", text: "Camera angles, framing, staging and timing are blocked out in 2D or 3D space, so every shot is planned before production.", items: ["Camera and staging", "Set and scene layout", "Shot timing"] },
-        { title: "Character", glyph: "character", text: "Characters, products and props are designed, then built for animation: modelled, textured and rigged with controls.", items: ["Character design", "3D modelling and texturing", "Rigging"] },
-        { title: "Animation", glyph: "animation", text: "Characters, mechanisms and cameras are brought to life, in 2D frame-by-frame or rigged, or in fully 3D keyframe animation.", items: ["2D animation", "3D character animation", "Product and mechanical animation"] },
-        { title: "VFX", glyph: "vfx", text: "Effects that would be impossible or impractical to capture: particles, fluids, smoke, fire, energy, holograms and simulations.", items: ["Particles and simulations", "Fluids, smoke and fire", "Motion graphics FX"] },
-        { title: "Compositing", glyph: "compositing", text: "Rendered layers, effects and live footage are combined into finished shots, with lighting, depth and colour matched.", items: ["Multi-pass compositing", "Green-screen integration", "Shot finishing"] },
-        { title: "Post-production", glyph: "post", text: "The final edit, colour grade, titles, sound design, voice-over and music mix, delivered in every format you need.", items: ["Edit and colour grade", "Sound design and mix", "Mastering and delivery"] },
+        { title: "Layout", glyph: "layout", text: "Camera angles, framing, staging and timing are blocked out in 2D or 3D space, so every shot is planned before production.", items: ["Camera and staging", "Set and background layout", "Shot timing"] },
+        { title: "Character", glyph: "character", text: "Characters, props and sets are designed, then built for animation: modelled, textured and rigged, or prepared as 2D character builds.", items: ["Character and prop design", "3D modelling and texturing", "Rigging and 2D builds"] },
+        { title: "Animation", glyph: "animation", text: "Characters are brought to life with performance, timing and acting, either in 2D or as fully 3D keyframe animation.", items: ["2D character animation", "3D character animation", "Lip sync and acting"] },
+        { title: "VFX", glyph: "vfx", text: "Effects that bring the world to life: particles, water, smoke, fire, magic, energy and destruction.", items: ["Particles and simulations", "Fluids, smoke and fire", "Stylised effects"] },
+        { title: "Compositing", glyph: "compositing", text: "Rendered layers, backgrounds and effects are combined into finished shots, with lighting, depth and colour matched.", items: ["Multi-pass compositing", "Lighting and depth", "Shot finishing"] },
+        { title: "Post-production", glyph: "post", text: "The final edit, colour grade, titles, sound design, voices and music mix, delivered to each platform's specifications.", items: ["Edit and colour grade", "Sound design and mix", "Mastering and delivery"] },
       ],
     },
     offerings: [
       {
         title: "Pre-production",
-        items: ["Scriptwriting support", "Storyboarding and animatics", "Layout and previsualisation", "Art direction and style frames"],
+        items: ["Storyboarding and animatics", "Layout and previsualisation", "Character, prop and background design", "Art direction and style guides"],
       },
       {
-        title: "Character & asset development",
-        items: ["2D and 3D character design", "3D modelling and texturing", "Character and mechanical rigging", "Environment and prop creation"],
+        title: "Asset production",
+        items: ["3D modelling and texturing", "Character rigging", "2D character builds", "Environments and sets"],
       },
       {
         title: "Animation & VFX",
-        items: ["2D animation", "3D character animation", "3D product animation and simulations", "VFX, particles and simulations", "Compositing"],
+        items: ["2D animation", "3D character animation", "VFX, particles and simulations", "Lighting and rendering"],
       },
       {
-        title: "Visualisation & post",
-        items: ["Industrial and engineering animation", "3D walkthroughs and architectural visualisation", "Technical and process visualisation", "Editing, colour, sound and delivery"],
+        title: "Compositing & post",
+        items: ["Compositing", "Edit and colour grade", "Sound design, voices and music mix", "Delivery to broadcast and OTT specifications"],
       },
     ],
     value: [
       {
+        title: "Consistent across episodes",
+        text: "Characters, rigs, sets and style guides are built once and reused, so the show looks the same from the first episode to the last.",
+      },
+      {
         title: "Approve before you invest",
-        text: "Storyboards, animatics and layout let you approve story, pacing and camera before costly animation and rendering begin.",
+        text: "Storyboards, animatics and layout let you lock story, pacing and camera before costly animation and rendering begin.",
       },
       {
-        title: "Consistent quality",
-        text: "One team carries the visual style from character design through VFX and compositing to the final grade.",
-      },
-      {
-        title: "Assets that keep working",
-        text: "Characters, models and rigs built once can be reused in sequels, social cuts, AR/VR experiences and digital twins.",
+        title: "Built for every screen",
+        text: "Finished to the formats each broadcaster, streaming platform or cinema release requires.",
       },
     ],
     faqs: [
@@ -251,38 +251,129 @@ export const services: Service[] = [
         a: "A typical pipeline runs storyboard and animatic, layout, character and asset development (design, modelling, texturing and rigging), animation, VFX, compositing and post-production (edit, colour, sound and delivery). We review and approve each stage with you before moving to the next.",
       },
       {
-        q: "Do you do both 2D and 3D animation?",
-        a: "Yes. We produce 2D animation, 3D animation and hybrid work that combines both, and we recommend a style based on the audience, message and budget.",
+        q: "Do you produce 2D, 3D or both?",
+        a: "Both. We produce 2D animation, 3D animation and hybrid styles, and recommend a style based on the audience, the story and the production schedule.",
       },
       {
-        q: "Can you design and animate original characters?",
-        a: "Yes. We design characters from brief to final model sheet, then build and rig them for 2D or 3D animation so they can be reused across a series or campaign.",
+        q: "Can you work from our scripts and character designs?",
+        a: "Yes. We can produce from your scripts, designs and style guides, or develop characters and the visual style with you from the brief.",
       },
       {
-        q: "Can you work from our CAD files?",
-        a: "Yes. Where CAD or engineering data is available we use it as the basis for accurate product and industrial animation. Where it is not, we model from drawings, photographs and reference material.",
+        q: "Can you take on a full series as well as individual episodes or segments?",
+        a: "Yes. We scope each project around its episode count, running time and schedule, from short segments to full series and long-form content.",
       },
       {
-        q: "Do you add VFX to live-action footage?",
-        a: "Yes. We composite 3D elements, effects and graphics into filmed footage, including tracking, green-screen integration and colour matching.",
+        q: "Do you deliver to broadcaster and OTT specifications?",
+        a: "Yes. Final masters are delivered in the formats, resolutions and audio configurations each platform requires, which we agree with you at the start of the project.",
       },
     ],
-    related: ["explainer-video-production", "ar-vr-development", "digital-twin-solutions"],
+    related: ["3d-product-animation-simulation", "explainer-video-production", "ar-vr-development"],
+    visual: "turnaround",
+    seo: {
+      title: "2D & 3D Animated Series, Cartoons & Films | Manuvantar",
+      description:
+        "2D and 3D cartoon and animated series for TV, OTT and the big screen: storyboard, layout, characters, animation, VFX, compositing and post-production.",
+      primaryKeyword: "2D 3D animation studio",
+      secondaryKeywords: [
+        "cartoon animation series",
+        "animated series production",
+        "animation for OTT and TV",
+        "character animation studio",
+        "VFX and compositing",
+        "storyboard and animatic",
+        "animation studio India",
+      ],
+    },
+  },
+  {
+    slug: "3d-product-animation-simulation",
+    group: "visualise",
+    name: "Product Animation, Simulation & 3D Visualisation",
+    shortName: "Product Animation & Simulation",
+    card: "3D product animation and simulations, industrial and engineering animation, technical visualisation and architectural walkthroughs.",
+    h1: "3D Product Animation, Simulation and Technical Visualisation",
+    intro:
+      "3D animation lets you show what cannot easily be photographed or filmed: the inside of a machine, a product that has not been manufactured yet, a building before construction, or a process that happens at microscopic scale.",
+    why: {
+      heading: "See it before it exists. See inside it while it works.",
+      body: "Businesses use product animation and simulation to demonstrate products, explain complex processes, train teams and present concepts to decision-makers. We build accurate 3D models from CAD data, drawings or reference material, and animate them to show how things are assembled, how they operate and how they compare.",
+    },
+    pipeline: {
+      heading: "From CAD data to finished animation",
+      intro: "Product and technical animation follows six stages, each reviewed with your engineering or product team for accuracy.",
+      steps: [
+        { title: "Brief & data", glyph: "concept", text: "We agree the audience, the message and the key moments, and collect CAD files, drawings, photographs and specifications.", items: ["Objectives and audience", "CAD and data intake", "Script and shot list"] },
+        { title: "3D modelling", glyph: "cad", text: "Accurate 3D models are built or optimised from CAD data, including internal parts, cutaways and exploded views.", items: ["CAD conversion and optimisation", "Detailed modelling", "Cutaways and exploded views"] },
+        { title: "Materials & lighting", glyph: "material", text: "Realistic materials, finishes and lighting make the product look the way it does in reality, or better.", items: ["Materials and textures", "Lighting setups", "Style frames for approval"] },
+        { title: "Animation & simulation", glyph: "simulate", text: "Mechanisms, assembly sequences, flows and processes are animated or simulated to show how the product works.", items: ["Mechanical animation", "Assembly and disassembly", "Process and flow simulation"] },
+        { title: "Render & composite", glyph: "compositing", text: "Shots are rendered and composited with labels, callouts, graphics and, where needed, live footage.", items: ["Rendering", "Callouts and motion graphics", "Compositing"] },
+        { title: "Delivery & reuse", glyph: "post", text: "Final films, stills and loops are delivered, and the 3D models are ready to reuse in AR/VR, configurators and digital twins.", items: ["Films, stills and loops", "Sound and voice-over", "Reusable 3D assets"] },
+      ],
+    },
+    offerings: [
+      {
+        title: "Product animation",
+        items: ["3D product animation", "Product demonstration videos", "Cutaways and exploded views", "Product stills and renders"],
+      },
+      {
+        title: "Simulation & technical",
+        items: ["3D product simulations", "Industrial animation", "Engineering animation", "Technical and process visualisation"],
+      },
+      {
+        title: "Architectural",
+        items: ["3D walkthroughs", "Architectural and real estate visualisation", "Interior and exterior renders"],
+      },
+      {
+        title: "2D & motion graphics",
+        items: ["2D technical animation", "Infographic and diagram animation", "Motion graphics callouts"],
+      },
+    ],
+    value: [
+      {
+        title: "Demonstrate products",
+        text: "Show features, assembly and operation of products that are large, expensive, hidden or not yet built.",
+      },
+      {
+        title: "Explain processes",
+        text: "Make sequences such as manufacturing steps, mechanisms of action or system flows easy to follow.",
+      },
+      {
+        title: "Train and present",
+        text: "Give trainees and stakeholders a shared visual reference that reduces misunderstanding.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Can you work from our CAD files?",
+        a: "Yes. Where CAD or engineering data is available we use it as the basis for accurate models. Where it is not, we model from drawings, photographs and reference material.",
+      },
+      {
+        q: "What is the difference between a 3D animation and a 3D simulation?",
+        a: "An animation is choreographed to explain something clearly. A simulation represents how a product or system behaves under defined conditions. We help you choose based on what the audience needs to understand.",
+      },
+      {
+        q: "Do you produce stills as well as animation?",
+        a: "Yes. The same 3D models can be used to produce high-resolution renders for brochures, websites, exhibitions and presentations.",
+      },
+      {
+        q: "Can the 3D models be reused later?",
+        a: "Yes. Models built for animation can be optimised for AR and VR experiences, web 3D viewers, configurators and digital twins.",
+      },
+    ],
+    related: ["animated-series-films", "ar-vr-development", "digital-twin-solutions"],
     visual: "wireframe",
     seo: {
-      title: "2D & 3D Animation, VFX & Compositing Studio | Manuvantar",
+      title: "3D Product Animation & Simulation Services | Manuvantar",
       description:
-        "2D and 3D animation production: storyboard, layout, character design and rigging, animation, VFX, compositing and post-production, plus 3D visualisation.",
-      primaryKeyword: "3D animation services",
+        "3D product animation and simulation, industrial and engineering animation, technical visualisation and 3D architectural walkthroughs, built from your CAD data.",
+      primaryKeyword: "3D product animation",
       secondaryKeywords: [
-        "2D animation services",
-        "storyboard and animatic",
-        "character animation",
-        "VFX and compositing",
-        "animation post-production",
-        "3D product animation",
+        "3D product simulation",
         "industrial animation",
+        "engineering animation",
+        "technical animation",
         "3D walkthrough services",
+        "3D visualisation",
       ],
     },
   },
@@ -361,7 +452,7 @@ export const services: Service[] = [
         a: "It is usually a complement. VR is well suited to familiarisation, procedure rehearsal and situations that are difficult to recreate, while hands-on training remains important.",
       },
     ],
-    related: ["2d-3d-animation-visualisation", "digital-twin-solutions", "application-development-maintenance"],
+    related: ["3d-product-animation-simulation", "digital-twin-solutions", "application-development-maintenance"],
     visual: "stereo",
     seo: {
       title: "AR & VR Development and VR Training Solutions | Manuvantar",
@@ -451,7 +542,7 @@ export const services: Service[] = [
         a: "Yes. We convert drawings and CAD data into illustrated procedures, animations and interactive content for operators, technicians and customers.",
       },
     ],
-    related: ["product-development-automation", "digital-twin-solutions", "2d-3d-animation-visualisation"],
+    related: ["product-development-automation", "digital-twin-solutions", "3d-product-animation-simulation"],
     visual: "blueprint",
     seo: {
       title: "Engineering Solutions & Technical Documentation | Manuvantar",
@@ -619,7 +710,7 @@ export const services: Service[] = [
         a: "Usually with one high-value asset, line or area and a clearly defined question the twin should help answer. That keeps the first phase focused and shows whether to extend it.",
       },
     ],
-    related: ["engineering-solutions", "2d-3d-animation-visualisation", "application-development-maintenance"],
+    related: ["engineering-solutions", "3d-product-animation-simulation", "application-development-maintenance"],
     visual: "contour",
     seo: {
       title: "Digital Twin Solutions & Development | Manuvantar",
@@ -965,7 +1056,7 @@ export const services: Service[] = [
         a: "Yes. Custom and curved designs are possible within the printer's build envelope and the structural design. We review your design and adapt it for printing.",
       },
     ],
-    related: ["2d-3d-animation-visualisation", "engineering-solutions", "digital-twin-solutions"],
+    related: ["3d-product-animation-simulation", "engineering-solutions", "digital-twin-solutions"],
     visual: "printing",
     seo: {
       title: "3D Concrete Printed Houses | Concept to Printing | Manuvantar",

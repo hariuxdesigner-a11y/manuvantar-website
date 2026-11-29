@@ -22,6 +22,7 @@ const nextConfig: NextConfig = isPreview
   async redirects() {
     return [
       { source: "/about-2", destination: "/about", permanent: true },
+      { source: "/services/2d-3d-animation-visualisation", destination: "/services/3d-product-animation-simulation", permanent: true },
       { source: "/about-2/", destination: "/about", permanent: true },
     ];
   },

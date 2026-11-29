@@ -455,7 +455,53 @@ function Printing() {
   );
 }
 
+function Turnaround() {
+  // Character model sheet: an original character shown front, three-quarter and side, on height guides.
+  const guides = [62, 112, 172, 236];
+  const Char = ({ x, view }: { x: number; view: "front" | "three" | "side" }) => {
+    const eyeDx = view === "front" ? [-8, 8] : view === "three" ? [0, 13] : [12];
+    const bodyW = view === "side" ? 26 : 36;
+    return (
+      <g stroke="var(--plate-ink)" strokeWidth={2} strokeLinejoin="round" strokeLinecap="round">
+        <circle cx={x} cy={88} r={26} fill="var(--plate-bg)" />
+        {view !== "front" && <path d={`M${x - 6} 63 q8 -14 20 -4`} />}
+        {view === "front" && <path d={`M${x - 10} 64 q10 -14 20 0`} />}
+        {eyeDx.map((d) => (
+          <circle key={d} cx={x + d} cy={86} r={3.4} fill="var(--plate-ink)" stroke="none" />
+        ))}
+        <path d={view === "side" ? `M${x + 12} 98 q8 2 12 -2` : `M${x - 6 + (view === "three" ? 6 : 0)} 99 q6 5 12 0`} />
+        <path d={`M${x - bodyW / 2} 120 q${bodyW / 2} -10 ${bodyW} 0 l4 50 h${-bodyW - 8} z`} fill="var(--plate-bg)" />
+        {view !== "side" && <path d={`M${x - bodyW / 2} 126 l-14 30 M${x + bodyW / 2} 126 l14 30`} />}
+        {view === "side" && <path d={`M${x} 126 l10 32`} />}
+        <path d={view === "side" ? `M${x - 6} 170 v62 h12 M${x + 6} 170 v62 h12` : `M${x - 10} 170 v62 h-8 M${x + 10} 170 v62 h8`} />
+      </g>
+    );
+  };
+  return (
+    <g fill="none" strokeWidth={1}>
+      <GridBg step={20} />
+      <g transform="translate(56 43) scale(0.72)">
+      <g stroke={L} strokeDasharray="3 5">
+        {guides.map((y) => <line key={y} x1={20} y1={y} x2={380} y2={y} />)}
+      </g>
+      <g stroke={A} strokeWidth={1}>
+        <line x1={30} y1={guides[0]} x2={30} y2={guides[3]} />
+        <line x1={24} y1={guides[0]} x2={36} y2={guides[0]} />
+        <line x1={24} y1={guides[3]} x2={36} y2={guides[3]} />
+      </g>
+      <Char x={110} view="front" />
+      <Char x={210} view="three" />
+      <Char x={310} view="side" />
+      {[["front", 110], ["3/4", 210], ["side", 310]].map(([t, x]) => (
+        <text key={t} x={x} y={262} textAnchor="middle" fill={A} style={{ font: "10px var(--font-mono)", letterSpacing: "0.12em", textTransform: "uppercase" }}>{t}</text>
+      ))}
+      </g>
+    </g>
+  );
+}
+
 const MAP: Record<Visual, () => ReactNode> = {
+  turnaround: Turnaround,
   printing: Printing,
   molecule: Molecule,
   architecture: Architecture,

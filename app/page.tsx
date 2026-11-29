@@ -206,7 +206,7 @@ export default function Home() {
               <LineReveal as="h2" className="t-h1" lines={["Where services", "meet industries."]} />
               <Reveal delay={0.1}>
                 <p className="t-lead mt-6 max-w-2xl text-paper/70">
-                  Five capability groups, eleven services and ten industries, connected only where there is a practical use case.
+                  Five capability groups, twelve services and eleven industries, connected only where there is a practical use case.
                 </p>
               </Reveal>
             </div>
@@ -244,7 +244,7 @@ export default function Home() {
         <div className="mt-16">
           <CapabilityExplorer />
         </div>
-        <ul className="mt-20 grid grid-cols-2 gap-px border border-line bg-line lg:grid-cols-5">
+        <ul className="mt-20 grid grid-cols-2 gap-px border border-line bg-line md:grid-cols-3 lg:grid-cols-4">
           {industries.map((ind, i) => (
             <li key={ind.slug} className="bg-paper">
               <Link href={`/industries/${ind.slug}`} className="group flex h-full flex-col justify-between gap-10 p-5 transition-colors duration-300 hover:bg-accent hover:text-paper">

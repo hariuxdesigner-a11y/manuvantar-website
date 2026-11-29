@@ -27,7 +27,7 @@ export const articles: Article[] = [
     category: "Technology updates",
     date: "2026-11-20",
     readingMinutes: 6,
-    services: ["digital-twin-solutions", "engineering-solutions", "2d-3d-animation-visualisation"],
+    services: ["digital-twin-solutions", "engineering-solutions", "3d-product-animation-simulation"],
     industries: ["engineering-manufacturing", "real-estate-infrastructure", "hospitals-healthcare-institutions"],
     body: [
       { type: "p", text: "The term digital twin is used for many different things, from a detailed 3D model to a live, data-connected representation of an entire plant. That breadth makes the idea sound bigger and vaguer than it needs to be. At its core, a digital twin is a digital representation of a physical thing, linked to information about that thing." },
@@ -62,7 +62,7 @@ export const articles: Article[] = [
     category: "Articles",
     date: "2026-11-12",
     readingMinutes: 5,
-    services: ["2d-3d-animation-visualisation", "explainer-video-production"],
+    services: ["3d-product-animation-simulation", "explainer-video-production"],
     industries: ["engineering-manufacturing", "medical-technology-healthcare", "aviation-aerospace"],
     body: [
       { type: "p", text: "Both 3D animation and filmed video can explain a product well. The right choice depends less on budget than on what the viewer needs to see." },

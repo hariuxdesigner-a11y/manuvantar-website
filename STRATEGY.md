@@ -21,12 +21,12 @@ Phase 1 output: audit, information architecture, the service ↔ industry model,
 
 ## 2. Services at the centre: five capability groups
 
-The eleven services are grouped by what they help a client do, so they read as a connected offer rather than ten unrelated cards. The groups appear in the main navigation (mega menu), on the homepage ("What We Do"), on `/services`, in the footer and in breadcrumbs.
+The twelve services are grouped by what they help a client do, so they read as a connected offer rather than ten unrelated cards. The groups appear in the main navigation (mega menu), on the homepage ("What We Do"), on `/services`, in the footer and in breadcrumbs.
 
 | # | Group | Name | Services |
 |---|---|---|---|
 | 01 | **Communicate** | Brand & Communication | Branding, Print & Digital Marketing · Explainer Videos & AV Production |
-| 02 | **Visualise** | Visualisation & Immersive | 2D & 3D Animation and Visualisation · AR & VR |
+| 02 | **Visualise** | Animation & Immersive | 2D & 3D Animation and Visualisation · AR & VR |
 | 03 | **Engineer** | Engineering & Product | Engineering Solutions · Product Development & Automation · Digital Twins |
 | 04 | **Build & Automate** | Software, AI & Automation | Website Development · Application Development · AI Agents & Intelligent Automation |
 | 05 | **Construct** | 3D Construction Printing | 3D Concrete Printing for Houses & Structures (concept → design → engineering → printing → reinforcement & services → finishing) |
@@ -65,7 +65,8 @@ Featured on the homepage: 3D simulation → Engineering & Manufacturing · Mecha
 /services                           Services hub (4 groups + capability map)
   /services/branding-print-digital-marketing
   /services/explainer-video-production
-  /services/2d-3d-animation-visualisation
+  /services/animated-series-films       (cartoons and animated shows for TV/OTT/big screen)
+  /services/3d-product-animation-simulation   (product animation and simulation; old URL redirects here)
   /services/ar-vr-development
   /services/engineering-solutions
   /services/product-development-automation
@@ -84,6 +85,7 @@ Featured on the homepage: 3D simulation → Engineering & Manufacturing · Mecha
   /industries/education-elearning
   /industries/research-development-laboratories
   /industries/aviation-aerospace
+  /industries/media-entertainment       (new)
   /industries/industrial-commercial
 /work, /work/[slug]                 Portfolio (renders only approved projects)
 /insights, /insights/[slug]         Articles
@@ -147,3 +149,9 @@ Secondary keywords for each page are in `content/services.ts` and `content/indus
 
 - **2D & 3D Animation** now covers the full production pipeline (storyboard, layout, character, animation, VFX, compositing and post-production), shown as an animated, scroll-driven pipeline infographic on the service page.
 - **New vertical: 3D Concrete Printing** (`/services/3d-concrete-printing`), group 05 "Construct". Six-stage pipeline from concept to actual printing. Connected to Real Estate & Infrastructure and Other Industrial & Commercial Sectors. **Please confirm:** printer type and build size, on-site or prefabricated capability, completed projects, and any certifications or approvals before adding specifics. None are claimed on the site.
+
+## 8. Update (29 Nov 2026): animation split into two services
+
+- **Animated Series & Films** (`/services/animated-series-films`): 2D and 3D cartoons and animated shows for TV, OTT and the big screen, with the seven-stage pipeline (storyboard, layout, character, animation, VFX, compositing, post-production). Connected to the new **Media & Entertainment** industry and to Education ("Educational cartoon series").
+- **Product Animation & Simulation** (`/services/3d-product-animation-simulation`): product animation, simulations, industrial and engineering animation, technical visualisation and walkthroughs, with a six-stage pipeline from CAD data to delivery. It keeps all the existing industry connections. The old URL `/services/2d-3d-animation-visualisation` redirects here (308).
+- New industry: **Media & Entertainment** (`/industries/media-entertainment`), covering broadcasters, OTT platforms, studios and production houses.

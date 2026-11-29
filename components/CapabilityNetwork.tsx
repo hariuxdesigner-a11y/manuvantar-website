@@ -59,7 +59,7 @@ export function CapabilityNetwork() {
     <figure className="relative">
       <svg
         ref={ref}
-        viewBox="-210 -50 1420 1080"
+        viewBox="-270 -50 1540 1080"
         className="h-auto w-full select-none"
         role="img"
         aria-label="Diagram connecting Manuvantar's capability groups and services to the industries they serve"
@@ -145,7 +145,7 @@ export function CapabilityNetwork() {
                   fill={on ? "#9cc2ff" : "rgb(156 194 255 / .3)"}
                   style={{ font: "500 16px var(--font-sans)", paintOrder: "stroke", stroke: "#031634", strokeWidth: 6, strokeLinejoin: "round", transition: "fill .3s" }}
                 >
-                  {svc.shortName}
+                  {svc.shortName.replace(" & Simulation", "")}
                 </text>
               </Link>
             </motion.g>

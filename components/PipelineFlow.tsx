@@ -80,6 +80,24 @@ const G: Record<Glyph, ReactNode> = {
       <circle cx="17" cy="24" r="2" className="fillc" /><circle cx="31" cy="24" r="2" className="fillc" />
     </>
   ),
+  cad: (
+    <>
+      <path d="M24 6l16 9v18l-16 9-16-9V15z" /><path d="M8 15l16 9 16-9M24 24v18" /><path d="M16 10.5l16 9M32 10.5l-16 9" strokeDasharray="2 3" />
+    </>
+  ),
+  material: (
+    <>
+      <circle cx="24" cy="24" r="16" /><path d="M14 18a12 12 0 0 1 10-6" /><circle cx="18" cy="17" r="2.5" className="fillc" />
+      <path d="M8 26c6 6 26 6 32 0" strokeDasharray="2 3" />
+    </>
+  ),
+  simulate: (
+    <>
+      <circle cx="20" cy="26" r="9" /><circle cx="20" cy="26" r="3" className="fillc" />
+      <path d="M20 13v4M20 35v4M7 26h4M29 26h4M11 17l3 3M26 32l3 3M29 17l-3 3M14 32l-3 3" />
+      <path d="M34 8a10 10 0 0 1 6 10" /><path d="M40 18l-3-2M40 18l1-3" />
+    </>
+  ),
   finish: (
     <>
       <path d="M6 22L24 7l18 15" /><path d="M10 19v23h28V19" /><path d="M17 29l5 5 9-10" />

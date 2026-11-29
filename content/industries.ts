@@ -237,6 +237,32 @@ export const industries: Industry[] = [
     },
   },
   {
+    slug: "media-entertainment",
+    name: "Media & Entertainment",
+    shortName: "Media & Entertainment",
+    card: "2D and 3D animated series, cartoons and films for TV channels, OTT platforms, studios and production houses.",
+    h1: "2D & 3D Animation Production for TV, OTT and Film",
+    intro:
+      "Broadcasters, streaming platforms, studios and production houses need animation partners who can deliver on schedule, keep characters consistent across episodes and finish to platform specifications. We produce 2D and 3D animated content through a complete in-house studio pipeline.",
+    challenges: [
+      { title: "Episodic schedules", text: "Series production needs reliable capacity to deliver episode after episode without the quality dropping." },
+      { title: "Consistency at scale", text: "Characters, sets and style must stay the same across many episodes, artists and seasons." },
+      { title: "Platform delivery", text: "Each broadcaster, OTT platform and cinema release has its own technical delivery requirements." },
+    ],
+    cta: { heading: "Developing an animated series or film?", text: "Tell us about the format, the episode count and the schedule." },
+    faqs: [
+      { q: "Do you produce complete animated episodes?", a: "Yes. We run the full pipeline from storyboard and layout through character development, animation, VFX and compositing to the final edit, sound and delivery." },
+      { q: "Can you work on our existing IP and characters?", a: "Yes. We work from your scripts, character designs and style guides, and build production-ready assets that stay on-model across episodes." },
+    ],
+    visual: "turnaround",
+    seo: {
+      title: "Animation Production for TV, OTT & Film Studios | Manuvantar",
+      description: "2D and 3D animated series, cartoons and films for broadcasters, OTT platforms, studios and production houses, from storyboard to final delivery.",
+      primaryKeyword: "animation production company",
+      secondaryKeywords: ["animated series for OTT", "cartoon series production", "2D 3D animation for TV", "animation outsourcing studio"],
+    },
+  },
+  {
     slug: "industrial-commercial",
     name: "Other Industrial & Commercial Sectors",
     shortName: "Other Industries",

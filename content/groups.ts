@@ -15,10 +15,10 @@ export const groups: Group[] = [
     id: "visualise",
     index: "02",
     verb: "Visualise",
-    name: "Visualisation & Immersive",
+    name: "Animation & Immersive",
     summary:
-      "2D and 3D animation, walkthroughs and AR/VR experiences that show how products, spaces and processes work.",
-    services: ["2d-3d-animation-visualisation", "ar-vr-development"],
+      "Animated series and films for TV, OTT and the big screen, product animation and simulation, and AR/VR experiences.",
+    services: ["animated-series-films", "3d-product-animation-simulation", "ar-vr-development"],
   },
   {
     id: "engineer",

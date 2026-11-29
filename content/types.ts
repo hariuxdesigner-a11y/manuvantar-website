@@ -3,7 +3,8 @@ export type GroupId = "communicate" | "visualise" | "engineer" | "build" | "cons
 export type ServiceSlug =
   | "branding-print-digital-marketing"
   | "explainer-video-production"
-  | "2d-3d-animation-visualisation"
+  | "3d-product-animation-simulation"
+  | "animated-series-films"
   | "ar-vr-development"
   | "engineering-solutions"
   | "product-development-automation"
@@ -23,6 +24,7 @@ export type IndustrySlug =
   | "education-elearning"
   | "research-development-laboratories"
   | "aviation-aerospace"
+  | "media-entertainment"
   | "industrial-commercial";
 
 export type Visual =
@@ -38,7 +40,8 @@ export type Visual =
   | "nodes"
   | "molecule"
   | "architecture"
-  | "printing";
+  | "printing"
+  | "turnaround";
 
 export type Seo = {
   title: string;
@@ -51,7 +54,8 @@ export type Faq = { q: string; a: string };
 
 export type Glyph =
   | "storyboard" | "layout" | "character" | "animation" | "vfx" | "compositing" | "post"
-  | "concept" | "design" | "engineering" | "printer" | "reinforce" | "finish";
+  | "concept" | "design" | "engineering" | "printer" | "reinforce" | "finish"
+  | "cad" | "material" | "simulate";
 
 export type PipelineStep = { title: string; text: string; glyph: Glyph; items?: string[] };
 

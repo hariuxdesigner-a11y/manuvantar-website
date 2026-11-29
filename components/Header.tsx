@@ -218,7 +218,7 @@ function ServicesMenu() {
         </div>
       ))}
       <div className="col-span-5 flex items-center justify-between border-t border-line pt-5">
-        <p className="text-sm text-muted">Eleven services in five capability groups, each linked to the industries it serves.</p>
+        <p className="text-sm text-muted">Twelve services in five capability groups, each linked to the industries it serves.</p>
         <div className="flex gap-6 text-sm">
           <Link href="/services#capability-map" className="ulink">Service × industry map</Link>
           <Link href="/services" className="ulink">All services →</Link>
