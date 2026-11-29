@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Geist"; src: url("Geist-Variable.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "GeistMono"; src: url("GeistMono-Variable.woff2") format("woff2"); font-weight: 100 900; }
+:root { --paper:#f5f3ef; --paper2:#e9edf3; --ink:#0b1220; --ink2:#2e3646; --muted:#667085; --navy:#003b89; --night:#031634; --sky:#9cc2ff; --soft:#dbe6f6; --signal:#ff7a33; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--paper); }
+body { font-family: "Geist", sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+#stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+.abs { position: absolute; }
+.label { font-family: "GeistMono", monospace; font-size: 22px; letter-spacing: 0.14em; text-transform: uppercase; }
+.grid { position:absolute; inset:0; background-image: linear-gradient(rgba(11,18,32,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(11,18,32,.05) 1px, transparent 1px); background-size: 48px 48px; }
+svg { overflow: visible; }
+</style>
+<script src="logo.js"></script>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+const W = 1920, H = 1080;
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const eo = (x) => 1 - Math.pow(1 - clamp(x), 3);           // ease out cubic
+const eio = (x) => { x = clamp(x); return x < .5 ? 4*x*x*x : 1 - Math.pow(-2*x + 2, 3) / 2; };
+const P = (t, s, d) => eo((t - s) / d);                      // eased progress
+const L = (t, s, d) => clamp((t - s) / d);                   // linear progress
+const lerp = (a, b, k) => a + (b - a) * k;
+
+const mark = (fill, size) => `<svg width="${size}" height="${size}" viewBox="${LOGO.LOGO_MARK.vb}"><path d="${LOGO.LOGO_MARK.d}" fill="${fill}" fill-rule="evenodd"/></svg>`;
+const word = (fill, w) => `<svg width="${w}" viewBox="${LOGO.LOGO_WORDMARK.vb}"><path d="${LOGO.LOGO_WORDMARK.d}" fill="${fill}" fill-rule="evenodd"/></svg>`;
+const stacked = (fill, w) => `<svg width="${w}" viewBox="${LOGO.LOGO_STACKED.vb}"><path d="${LOGO.LOGO_STACKED.d}" fill="${fill}" fill-rule="evenodd"/></svg>`;
+
+// Stroke drawing helper: pathLength=1 with dashoffset
+const draw = (k) => `pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="${(1 - clamp(k)).toFixed(4)}"`;
+

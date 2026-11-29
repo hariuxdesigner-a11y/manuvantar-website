@@ -1,0 +1,1412 @@
+{
+ "services": [
+  {
+   "slug": "branding-print-digital-marketing",
+   "name": "Branding, Print & Digital Marketing",
+   "shortName": "Branding & Marketing",
+   "group": {
+    "id": "communicate",
+    "index": "01",
+    "verb": "Communicate",
+    "name": "Brand & Communication",
+    "summary": "Identity, marketing and video that make an organisation, its products and its ideas easy to understand.",
+    "services": [
+     "branding-print-digital-marketing",
+     "explainer-video-production"
+    ]
+   },
+   "card": "Corporate identity, brand guidelines, print collateral, digital campaigns and business presentations.",
+   "h1": "Branding, Print & Digital Marketing Services",
+   "why": {
+    "heading": "Consistency across every touchpoint",
+    "body": "Most organisations communicate through dozens of channels: brochures, product literature, proposals, social media, advertising, exhibitions and presentations. When each is produced separately, the brand fragments. We define the identity first, document it in usable guidelines, and then apply it across the material your teams actually use."
+   },
+   "offerings": [
+    {
+     "title": "Brand identity",
+     "items": [
+      "Corporate branding and brand identity",
+      "Logo design",
+      "Brand guidelines and usage systems"
+     ]
+    },
+    {
+     "title": "Print & product literature",
+     "items": [
+      "Brochures, catalogues and product literature",
+      "Marketing collateral and corporate communication",
+      "Print design and production support"
+     ]
+    },
+    {
+     "title": "Digital marketing",
+     "items": [
+      "Digital marketing planning and execution",
+      "Social media content and campaigns",
+      "Digital advertising creatives"
+     ]
+    },
+    {
+     "title": "Business communication",
+     "items": [
+      "Corporate presentations",
+      "Sales and proposal documents",
+      "Internal communication material"
+     ]
+    }
+   ],
+   "value": [
+    {
+     "title": "Recognisable",
+     "text": "A defined identity makes your organisation easier to recognise and remember across markets and channels."
+    },
+    {
+     "title": "Reusable",
+     "text": "Guidelines and templates let internal teams and partners produce consistent material without starting from scratch."
+    },
+    {
+     "title": "Technically literate",
+     "text": "Because we also work in engineering, software and visualisation, technical products are communicated accurately, not simplified until they are wrong."
+    }
+   ],
+   "pipeline": null,
+   "visual": "letterforms",
+   "industries": [
+    {
+     "name": "IT",
+     "title": "Positioning technical products"
+    },
+    {
+     "name": "Engineering & Manufacturing",
+     "title": "Catalogues and exhibition material"
+    },
+    {
+     "name": "Pharma",
+     "title": "Product and corporate literature"
+    },
+    {
+     "name": "Real Estate & Infrastructure",
+     "title": "Project branding and launch campaigns"
+    },
+    {
+     "name": "Hospitals",
+     "title": "Patient-facing communication"
+    },
+    {
+     "name": "Education",
+     "title": "Institution and programme marketing"
+    },
+    {
+     "name": "Other Industries",
+     "title": "A coherent brand"
+    },
+    {
+     "name": "Media & Entertainment",
+     "title": "Show branding and key art"
+    }
+   ]
+  },
+  {
+   "slug": "explainer-video-production",
+   "name": "Explainer Videos & Audio-Video Production",
+   "shortName": "Explainer Videos & AV",
+   "group": {
+    "id": "communicate",
+    "index": "01",
+    "verb": "Communicate",
+    "name": "Brand & Communication",
+    "summary": "Identity, marketing and video that make an organisation, its products and its ideas easy to understand.",
+    "services": [
+     "branding-print-digital-marketing",
+     "explainer-video-production"
+    ]
+   },
+   "card": "Corporate, product, technical and training videos, from script and motion graphics to edit and sound.",
+   "h1": "Explainer Video & Audio-Video Production",
+   "why": {
+    "heading": "Complex subjects, explained clearly",
+    "body": "Our video work focuses on explanation: what a product does, how a process runs, why a technology matters. We work from the subject matter outwards, developing a script that is technically accurate, then choosing the right mix of animation, motion graphics, live footage and sound to carry it."
+   },
+   "offerings": [
+    {
+     "title": "Explainer videos",
+     "items": [
+      "Corporate explainer videos",
+      "Product explainer videos",
+      "Technical explainer videos"
+     ]
+    },
+    {
+     "title": "Industrial & training",
+     "items": [
+      "Industrial process videos",
+      "Training and educational videos",
+      "Product demonstrations"
+     ]
+    },
+    {
+     "title": "Corporate film",
+     "items": [
+      "Corporate films",
+      "Motion graphics and visual storytelling",
+      "Event and presentation videos"
+     ]
+    },
+    {
+     "title": "Post-production & audio",
+     "items": [
+      "Video editing and post-production",
+      "Audio production and sound design",
+      "Voice-over coordination and mixing"
+     ]
+    }
+   ],
+   "value": [
+    {
+     "title": "Faster understanding",
+     "text": "A short, well-structured video can replace a long explanation in sales meetings, onboarding and support."
+    },
+    {
+     "title": "Consistent message",
+     "text": "Every viewer receives the same accurate explanation, whether it is a customer, a trainee or an investor."
+    },
+    {
+     "title": "Reusable assets",
+     "text": "Animation and footage produced for one video can be repurposed for social media, presentations, websites and exhibitions."
+    }
+   ],
+   "pipeline": null,
+   "visual": "frames",
+   "industries": [
+    {
+     "name": "IT",
+     "title": "Software explainer videos"
+    },
+    {
+     "name": "Engineering & Manufacturing",
+     "title": "Industrial process videos"
+    },
+    {
+     "name": "Pharma",
+     "title": "Process and GMP training videos"
+    },
+    {
+     "name": "MedTech",
+     "title": "Product and procedure explainers"
+    },
+    {
+     "name": "Hospitals",
+     "title": "Patient information and staff onboarding"
+    },
+    {
+     "name": "Education",
+     "title": "E-learning video modules"
+    },
+    {
+     "name": "R&D Labs",
+     "title": "Research explainers"
+    },
+    {
+     "name": "Aviation & Aerospace",
+     "title": "Training and familiarisation videos"
+    },
+    {
+     "name": "Media & Entertainment",
+     "title": "Promos, trailers and post-production"
+    }
+   ]
+  },
+  {
+   "slug": "animated-series-films",
+   "name": "2D & 3D Animated Series, Cartoons & Films",
+   "shortName": "Animated Series & Films",
+   "group": {
+    "id": "visualise",
+    "index": "02",
+    "verb": "Visualise",
+    "name": "Animation & Immersive",
+    "summary": "Animated series and films for TV, OTT and the big screen, product animation and simulation, and AR/VR experiences.",
+    "services": [
+     "animated-series-films",
+     "3d-product-animation-simulation",
+     "ar-vr-development"
+    ]
+   },
+   "card": "Cartoon and animated shows for TV, OTT and the big screen, from storyboard, layout and characters to animation, VFX, compositing and post-production.",
+   "h1": "2D & 3D Animation for TV Series, OTT and the Big Screen",
+   "why": {
+    "heading": "A full studio pipeline for episodic and long-form animation",
+    "body": "Animated shows depend on consistency: the same characters, the same look and the same quality, episode after episode and on schedule. Keeping every stage under one roof means characters, rigs, sets and style guides are built once and reused across the whole series, and decisions made in the storyboard carry through to the final frame. Each stage has a review point, so you approve the story before anything is animated and the motion before anything is rendered."
+   },
+   "offerings": [
+    {
+     "title": "Pre-production",
+     "items": [
+      "Storyboarding and animatics",
+      "Layout and previsualisation",
+      "Character, prop and background design",
+      "Art direction and style guides"
+     ]
+    },
+    {
+     "title": "Asset production",
+     "items": [
+      "3D modelling and texturing",
+      "Character rigging",
+      "2D character builds",
+      "Environments and sets"
+     ]
+    },
+    {
+     "title": "Animation & VFX",
+     "items": [
+      "2D animation",
+      "3D character animation",
+      "VFX, particles and simulations",
+      "Lighting and rendering"
+     ]
+    },
+    {
+     "title": "Compositing & post",
+     "items": [
+      "Compositing",
+      "Edit and colour grade",
+      "Sound design, voices and music mix",
+      "Delivery to broadcast and OTT specifications"
+     ]
+    }
+   ],
+   "value": [
+    {
+     "title": "Consistent across episodes",
+     "text": "Characters, rigs, sets and style guides are built once and reused, so the show looks the same from the first episode to the last."
+    },
+    {
+     "title": "Approve before you invest",
+     "text": "Storyboards, animatics and layout let you lock story, pacing and camera before costly animation and rendering begin."
+    },
+    {
+     "title": "Built for every screen",
+     "text": "Finished to the formats each broadcaster, streaming platform or cinema release requires."
+    }
+   ],
+   "pipeline": {
+    "heading": "The animation production pipeline",
+    "intro": "Every episode or film moves through the same seven stages, with a review and approval point at each one.",
+    "steps": [
+     {
+      "title": "Storyboard",
+      "glyph": "storyboard",
+      "text": "The script becomes a sequence of drawn panels showing every shot, then a timed animatic with scratch voice and music.",
+      "items": [
+       "Script breakdown",
+       "Storyboard panels",
+       "Animatic"
+      ]
+     },
+     {
+      "title": "Layout",
+      "glyph": "layout",
+      "text": "Camera angles, framing, staging and timing are blocked out in 2D or 3D space, so every shot is planned before production.",
+      "items": [
+       "Camera and staging",
+       "Set and background layout",
+       "Shot timing"
+      ]
+     },
+     {
+      "title": "Character",
+      "glyph": "character",
+      "text": "Characters, props and sets are designed, then built for animation: modelled, textured and rigged, or prepared as 2D character builds.",
+      "items": [
+       "Character and prop design",
+       "3D modelling and texturing",
+       "Rigging and 2D builds"
+      ]
+     },
+     {
+      "title": "Animation",
+      "glyph": "animation",
+      "text": "Characters are brought to life with performance, timing and acting, either in 2D or as fully 3D keyframe animation.",
+      "items": [
+       "2D character animation",
+       "3D character animation",
+       "Lip sync and acting"
+      ]
+     },
+     {
+      "title": "VFX",
+      "glyph": "vfx",
+      "text": "Effects that bring the world to life: particles, water, smoke, fire, magic, energy and destruction.",
+      "items": [
+       "Particles and simulations",
+       "Fluids, smoke and fire",
+       "Stylised effects"
+      ]
+     },
+     {
+      "title": "Compositing",
+      "glyph": "compositing",
+      "text": "Rendered layers, backgrounds and effects are combined into finished shots, with lighting, depth and colour matched.",
+      "items": [
+       "Multi-pass compositing",
+       "Lighting and depth",
+       "Shot finishing"
+      ]
+     },
+     {
+      "title": "Post-production",
+      "glyph": "post",
+      "text": "The final edit, colour grade, titles, sound design, voices and music mix, delivered to each platform's specifications.",
+      "items": [
+       "Edit and colour grade",
+       "Sound design and mix",
+       "Mastering and delivery"
+      ]
+     }
+    ]
+   },
+   "visual": "turnaround",
+   "industries": [
+    {
+     "name": "Media & Entertainment",
+     "title": "Animated series, cartoons and films"
+    },
+    {
+     "name": "Education",
+     "title": "Educational cartoon series"
+    }
+   ]
+  },
+  {
+   "slug": "3d-product-animation-simulation",
+   "name": "Product Animation, Simulation & 3D Visualisation",
+   "shortName": "Product Animation & Simulation",
+   "group": {
+    "id": "visualise",
+    "index": "02",
+    "verb": "Visualise",
+    "name": "Animation & Immersive",
+    "summary": "Animated series and films for TV, OTT and the big screen, product animation and simulation, and AR/VR experiences.",
+    "services": [
+     "animated-series-films",
+     "3d-product-animation-simulation",
+     "ar-vr-development"
+    ]
+   },
+   "card": "3D product animation and simulations, industrial and engineering animation, technical visualisation and architectural walkthroughs.",
+   "h1": "3D Product Animation, Simulation and Technical Visualisation",
+   "why": {
+    "heading": "See it before it exists. See inside it while it works.",
+    "body": "Businesses use product animation and simulation to demonstrate products, explain complex processes, train teams and present concepts to decision-makers. We build accurate 3D models from CAD data, drawings or reference material, and animate them to show how things are assembled, how they operate and how they compare."
+   },
+   "offerings": [
+    {
+     "title": "Product animation",
+     "items": [
+      "3D product animation",
+      "Product demonstration videos",
+      "Cutaways and exploded views",
+      "Product stills and renders"
+     ]
+    },
+    {
+     "title": "Simulation & technical",
+     "items": [
+      "3D product simulations",
+      "Industrial animation",
+      "Engineering animation",
+      "Technical and process visualisation"
+     ]
+    },
+    {
+     "title": "Architectural",
+     "items": [
+      "3D walkthroughs",
+      "Architectural and real estate visualisation",
+      "Interior and exterior renders"
+     ]
+    },
+    {
+     "title": "2D & motion graphics",
+     "items": [
+      "2D technical animation",
+      "Infographic and diagram animation",
+      "Motion graphics callouts"
+     ]
+    }
+   ],
+   "value": [
+    {
+     "title": "Demonstrate products",
+     "text": "Show features, assembly and operation of products that are large, expensive, hidden or not yet built."
+    },
+    {
+     "title": "Explain processes",
+     "text": "Make sequences such as manufacturing steps, mechanisms of action or system flows easy to follow."
+    },
+    {
+     "title": "Train and present",
+     "text": "Give trainees and stakeholders a shared visual reference that reduces misunderstanding."
+    }
+   ],
+   "pipeline": {
+    "heading": "From CAD data to finished animation",
+    "intro": "Product and technical animation follows six stages, each reviewed with your engineering or product team for accuracy.",
+    "steps": [
+     {
+      "title": "Brief & data",
+      "glyph": "concept",
+      "text": "We agree the audience, the message and the key moments, and collect CAD files, drawings, photographs and specifications.",
+      "items": [
+       "Objectives and audience",
+       "CAD and data intake",
+       "Script and shot list"
+      ]
+     },
+     {
+      "title": "3D modelling",
+      "glyph": "cad",
+      "text": "Accurate 3D models are built or optimised from CAD data, including internal parts, cutaways and exploded views.",
+      "items": [
+       "CAD conversion and optimisation",
+       "Detailed modelling",
+       "Cutaways and exploded views"
+      ]
+     },
+     {
+      "title": "Materials & lighting",
+      "glyph": "material",
+      "text": "Realistic materials, finishes and lighting make the product look the way it does in reality, or better.",
+      "items": [
+       "Materials and textures",
+       "Lighting setups",
+       "Style frames for approval"
+      ]
+     },
+     {
+      "title": "Animation & simulation",
+      "glyph": "simulate",
+      "text": "Mechanisms, assembly sequences, flows and processes are animated or simulated to show how the product works.",
+      "items": [
+       "Mechanical animation",
+       "Assembly and disassembly",
+       "Process and flow simulation"
+      ]
+     },
+     {
+      "title": "Render & composite",
+      "glyph": "compositing",
+      "text": "Shots are rendered and composited with labels, callouts, graphics and, where needed, live footage.",
+      "items": [
+       "Rendering",
+       "Callouts and motion graphics",
+       "Compositing"
+      ]
+     },
+     {
+      "title": "Delivery & reuse",
+      "glyph": "post",
+      "text": "Final films, stills and loops are delivered, and the 3D models are ready to reuse in AR/VR, configurators and digital twins.",
+      "items": [
+       "Films, stills and loops",
+       "Sound and voice-over",
+       "Reusable 3D assets"
+      ]
+     }
+    ]
+   },
+   "visual": "wireframe",
+   "industries": [
+    {
+     "name": "Engineering & Manufacturing",
+     "title": "3D simulations of machines and processes"
+    },
+    {
+     "name": "Pharma",
+     "title": "Mechanism-of-action animation"
+    },
+    {
+     "name": "Real Estate & Infrastructure",
+     "title": "3D walkthroughs before construction"
+    },
+    {
+     "name": "MedTech",
+     "title": "Medical device visualisation"
+    },
+    {
+     "name": "Education",
+     "title": "Educational animation"
+    },
+    {
+     "name": "R&D Labs",
+     "title": "Scientific visualisation"
+    },
+    {
+     "name": "Aviation & Aerospace",
+     "title": "Component and system animation"
+    }
+   ]
+  },
+  {
+   "slug": "ar-vr-development",
+   "name": "Augmented Reality & Virtual Reality",
+   "shortName": "AR & VR",
+   "group": {
+    "id": "visualise",
+    "index": "02",
+    "verb": "Visualise",
+    "name": "Animation & Immersive",
+    "summary": "Animated series and films for TV, OTT and the big screen, product animation and simulation, and AR/VR experiences.",
+    "services": [
+     "animated-series-films",
+     "3d-product-animation-simulation",
+     "ar-vr-development"
+    ]
+   },
+   "card": "AR applications, VR training environments, interactive 3D and immersive product demonstrations.",
+   "h1": "AR & VR Development and Immersive Experiences",
+   "why": {
+    "heading": "From watching to doing",
+    "body": "Immersive technology is most useful where hands-on access is expensive, risky, distant or impossible. We design AR and VR experiences around a specific learning, sales or demonstration objective, and choose the device and platform to suit who will use it and where."
+   },
+   "offerings": [
+    {
+     "title": "Augmented Reality",
+     "items": [
+      "Augmented Reality applications",
+      "AR-based product visualisation",
+      "Interactive product overlays and guides"
+     ]
+    },
+    {
+     "title": "Virtual Reality",
+     "items": [
+      "Virtual Reality experiences",
+      "Virtual training environments",
+      "VR-based learning and training"
+     ]
+    },
+    {
+     "title": "Interactive 3D",
+     "items": [
+      "Interactive 3D experiences",
+      "Interactive simulations",
+      "Web-based 3D product viewers"
+     ]
+    },
+    {
+     "title": "Immersive demonstrations",
+     "items": [
+      "Immersive product demonstrations",
+      "Virtual product presentations",
+      "Exhibition and showroom experiences"
+     ]
+    }
+   ],
+   "value": [
+    {
+     "title": "Safe practice",
+     "text": "Trainees can repeat procedures in a virtual environment before working with real equipment."
+    },
+    {
+     "title": "Products anywhere",
+     "text": "Show large or complex products at true scale without shipping them to a customer or exhibition."
+    },
+    {
+     "title": "Better retention",
+     "text": "Interactive, spatial learning gives people a more concrete understanding of how things fit and work."
+    }
+   ],
+   "pipeline": null,
+   "visual": "stereo",
+   "industries": [
+    {
+     "name": "Engineering & Manufacturing",
+     "title": "VR operator and maintenance training"
+    },
+    {
+     "name": "Real Estate & Infrastructure",
+     "title": "VR property tours"
+    },
+    {
+     "name": "MedTech",
+     "title": "Immersive device training"
+    },
+    {
+     "name": "Hospitals",
+     "title": "Staff training environments"
+    },
+    {
+     "name": "Education",
+     "title": "AR and VR for learning and training"
+    },
+    {
+     "name": "Aviation & Aerospace",
+     "title": "VR familiarisation"
+    }
+   ]
+  },
+  {
+   "slug": "engineering-solutions",
+   "name": "Engineering Solutions",
+   "shortName": "Engineering Solutions",
+   "group": {
+    "id": "engineer",
+    "index": "03",
+    "verb": "Engineer",
+    "name": "Engineering & Product",
+    "summary": "Engineering support, product development and digital twins for physical products, assets and operations.",
+    "services": [
+     "engineering-solutions",
+     "product-development-automation",
+     "digital-twin-solutions"
+    ]
+   },
+   "card": "Engineering design support, technical documentation, engineering visualisation and simulations.",
+   "h1": "Engineering Solutions: Design Support, Visualisation & Documentation",
+   "why": {
+    "heading": "Engineering knowledge, made usable",
+    "body": "We provide engineering design support alongside the visualisation, documentation and digital tools that let designs be reviewed, manufactured, sold, installed and maintained. Scope is defined with your engineering team for each project."
+   },
+   "offerings": [
+    {
+     "title": "Design support",
+     "items": [
+      "Engineering design support",
+      "Product design and development support",
+      "Design review visualisation"
+     ]
+    },
+    {
+     "title": "Visualisation & simulation",
+     "items": [
+      "Engineering visualisation",
+      "Engineering simulations and demonstrations",
+      "Technical and industrial process visualisation"
+     ]
+    },
+    {
+     "title": "Technical documentation",
+     "items": [
+      "Technical documentation and communication",
+      "Illustrated assembly and maintenance content",
+      "Operating and training material"
+     ]
+    },
+    {
+     "title": "Engineering-focused digital solutions",
+     "items": [
+      "Configurators and technical tools",
+      "Digital product information",
+      "Integration with visualisation and training"
+     ]
+    }
+   ],
+   "value": [
+    {
+     "title": "Shared understanding",
+     "text": "Visual and well-structured documentation helps engineering, manufacturing, sales and service teams work from the same information."
+    },
+    {
+     "title": "Fewer interpretation errors",
+     "text": "Clear illustrated procedures and visual design reviews reduce the room for misunderstanding drawings."
+    },
+    {
+     "title": "Connected to the rest",
+     "text": "Engineering output can flow directly into animation, AR/VR training, digital twins and software."
+    }
+   ],
+   "pipeline": null,
+   "visual": "blueprint",
+   "industries": [
+    {
+     "name": "Engineering & Manufacturing",
+     "title": "Design support and documentation"
+    },
+    {
+     "name": "MedTech",
+     "title": "Technical communication for devices"
+    },
+    {
+     "name": "R&D Labs",
+     "title": "Apparatus and test-rig support"
+    },
+    {
+     "name": "Aviation & Aerospace",
+     "title": "Engineering communication"
+    },
+    {
+     "name": "Other Industries",
+     "title": "Engineering support for products"
+    }
+   ]
+  },
+  {
+   "slug": "product-development-automation",
+   "name": "Product Development & Product Automation",
+   "shortName": "Product Development",
+   "group": {
+    "id": "engineer",
+    "index": "03",
+    "verb": "Engineer",
+    "name": "Engineering & Product",
+    "summary": "Engineering support, product development and digital twins for physical products, assets and operations.",
+    "services": [
+     "engineering-solutions",
+     "product-development-automation",
+     "digital-twin-solutions"
+    ]
+   },
+   "card": "Digital and physical product development support, prototyping, simulation and workflow automation.",
+   "h1": "Product Development, Prototyping & Product Automation",
+   "why": {
+    "heading": "Develop, demonstrate, improve",
+    "body": "We support digital product development and the engineering, prototyping and visualisation around physical products. Where repetitive steps slow a product or the processes around it, we automate them. After launch, we maintain and enhance what we have built."
+   },
+   "offerings": [
+    {
+     "title": "Product development",
+     "items": [
+      "Digital product development",
+      "Product design and development",
+      "Product engineering support"
+     ]
+    },
+    {
+     "title": "Prototyping & simulation",
+     "items": [
+      "Product prototyping and visualisation",
+      "Product simulations",
+      "Product demonstration systems"
+     ]
+    },
+    {
+     "title": "Automation",
+     "items": [
+      "Product automation",
+      "Workflow automation",
+      "Automated testing and reporting support"
+     ]
+    },
+    {
+     "title": "Ongoing improvement",
+     "items": [
+      "Digital product enhancements",
+      "Ongoing product maintenance and support",
+      "Feature roadmaps"
+     ]
+    }
+   ],
+   "value": [
+    {
+     "title": "Earlier feedback",
+     "text": "Visual prototypes and simulations let stakeholders and customers respond to a product before major investment."
+    },
+    {
+     "title": "Less manual work",
+     "text": "Automating repetitive product and workflow tasks frees teams for work that needs judgement."
+    },
+    {
+     "title": "One partner, full lifecycle",
+     "text": "The same team can design, visualise, build, demonstrate and support the product."
+    }
+   ],
+   "pipeline": null,
+   "visual": "layers",
+   "industries": [
+    {
+     "name": "IT",
+     "title": "Digital product development"
+    },
+    {
+     "name": "Engineering & Manufacturing",
+     "title": "Prototyping and product automation"
+    },
+    {
+     "name": "MedTech",
+     "title": "Product demonstration systems"
+    },
+    {
+     "name": "R&D Labs",
+     "title": "From research to prototype"
+    },
+    {
+     "name": "Other Industries",
+     "title": "Workflow automation"
+    }
+   ]
+  },
+  {
+   "slug": "digital-twin-solutions",
+   "name": "Digital Twin Solutions",
+   "shortName": "Digital Twins",
+   "group": {
+    "id": "engineer",
+    "index": "03",
+    "verb": "Engineer",
+    "name": "Engineering & Product",
+    "summary": "Engineering support, product development and digital twins for physical products, assets and operations.",
+    "services": [
+     "engineering-solutions",
+     "product-development-automation",
+     "digital-twin-solutions"
+    ]
+   },
+   "card": "Asset, component, facility, process and enterprise digital twins with connected operational visualisation.",
+   "h1": "Digital Twin Solutions for Assets, Facilities and Operations",
+   "why": {
+    "heading": "Physical assets, made visible",
+    "body": "Information about equipment and facilities is usually scattered across drawings, manuals, spreadsheets and operational systems. A digital twin brings it together around an accurate 3D representation. We define the scope of each twin with you, from a single component to an entire facility, and connect the operational data that is available and appropriate for the purpose."
+   },
+   "offerings": [
+    {
+     "title": "Asset & component twins",
+     "items": [
+      "Asset digital twins",
+      "Component digital twins",
+      "3D digital representations"
+     ]
+    },
+    {
+     "title": "Facility twins",
+     "items": [
+      "Facility digital twins",
+      "Spatial navigation and asset location",
+      "Facility information models"
+     ]
+    },
+    {
+     "title": "System & process twins",
+     "items": [
+      "System and process digital twins",
+      "Process flow visualisation",
+      "Enterprise digital twins"
+     ]
+    },
+    {
+     "title": "Operational visualisation",
+     "items": [
+      "Connected operational visualisation",
+      "Digital twin-based monitoring concepts",
+      "Simulation concepts for planning and training"
+     ]
+    }
+   ],
+   "value": [
+    {
+     "title": "One source of context",
+     "text": "Teams see equipment, documentation and available data together, in their physical context."
+    },
+    {
+     "title": "Plan with confidence",
+     "text": "Changes to layouts, processes or equipment can be explored digitally before they are made physically."
+    },
+    {
+     "title": "Train and communicate",
+     "text": "The same twin supports onboarding, maintenance planning and stakeholder communication."
+    }
+   ],
+   "pipeline": null,
+   "visual": "contour",
+   "industries": [
+    {
+     "name": "Engineering & Manufacturing",
+     "title": "Digital twins for industrial operations"
+    },
+    {
+     "name": "Real Estate & Infrastructure",
+     "title": "Facility and infrastructure twins"
+    },
+    {
+     "name": "Hospitals",
+     "title": "Hospital facility twins"
+    },
+    {
+     "name": "R&D Labs",
+     "title": "Lab and process twins"
+    },
+    {
+     "name": "Aviation & Aerospace",
+     "title": "Component and asset twins"
+    },
+    {
+     "name": "Other Industries",
+     "title": "Asset digital twins"
+    }
+   ]
+  },
+  {
+   "slug": "website-development-maintenance",
+   "name": "Website Development & Maintenance",
+   "shortName": "Websites",
+   "group": {
+    "id": "build",
+    "index": "04",
+    "verb": "Build & Automate",
+    "name": "Software, AI & Automation",
+    "summary": "Websites, business applications and AI agents that run, connect and automate the way an organisation works.",
+    "services": [
+     "website-development-maintenance",
+     "application-development-maintenance",
+     "ai-agents-intelligent-automation"
+    ]
+   },
+   "card": "Corporate, enterprise and e-commerce websites: responsive, fast, secure and maintained over time.",
+   "h1": "Website Design, Development & Maintenance",
+   "why": {
+    "heading": "Built to be used and maintained",
+    "body": "A good website is structured around what visitors need to find and do. We plan information architecture and SEO-friendly structure first, design responsive layouts that work on every screen, and build on maintainable technology so content can be updated without rebuilding the site."
+   },
+   "offerings": [
+    {
+     "title": "Website development",
+     "items": [
+      "Corporate website development",
+      "Business and enterprise websites",
+      "Responsive website design and development"
+     ]
+    },
+    {
+     "title": "Redesign & e-commerce",
+     "items": [
+      "Website redesign",
+      "E-commerce website development",
+      "Content migration"
+     ]
+    },
+    {
+     "title": "Performance & SEO",
+     "items": [
+      "Website performance optimisation",
+      "SEO-friendly website architecture",
+      "Accessibility improvements"
+     ]
+    },
+    {
+     "title": "Security & maintenance",
+     "items": [
+      "Website security and maintenance",
+      "Website updates and ongoing support",
+      "Hosting and deployment support"
+     ]
+    }
+   ],
+   "value": [
+    {
+     "title": "Responsive",
+     "text": "Layouts are designed for phones, tablets, laptops and large displays, not just shrunk to fit."
+    },
+    {
+     "title": "Findable",
+     "text": "Semantic structure, metadata and internal linking support search visibility from launch."
+    },
+    {
+     "title": "Maintainable",
+     "text": "Clean, documented code and editable content keep the site useful long after launch."
+    }
+   ],
+   "pipeline": null,
+   "visual": "grid",
+   "industries": [
+    {
+     "name": "IT",
+     "title": "Product and company websites"
+    },
+    {
+     "name": "Pharma",
+     "title": "Corporate and product websites"
+    },
+    {
+     "name": "Real Estate & Infrastructure",
+     "title": "Project websites"
+    },
+    {
+     "name": "MedTech",
+     "title": "Product information websites"
+    },
+    {
+     "name": "Hospitals",
+     "title": "Hospital websites"
+    },
+    {
+     "name": "Education",
+     "title": "Institution websites"
+    },
+    {
+     "name": "Other Industries",
+     "title": "Business websites"
+    }
+   ]
+  },
+  {
+   "slug": "application-development-maintenance",
+   "name": "Application Development & Maintenance",
+   "shortName": "Applications",
+   "group": {
+    "id": "build",
+    "index": "04",
+    "verb": "Build & Automate",
+    "name": "Software, AI & Automation",
+    "summary": "Websites, business applications and AI agents that run, connect and automate the way an organisation works.",
+    "services": [
+     "website-development-maintenance",
+     "application-development-maintenance",
+     "ai-agents-intelligent-automation"
+    ]
+   },
+   "card": "Custom web and business applications, integrations, UI/UX, upgrades and long-term support.",
+   "h1": "Custom Application Development & Maintenance",
+   "why": {
+    "heading": "Software shaped around your operations",
+    "body": "We start with the process the application must support: who uses it, what information moves, and where time is lost. From there we design the interface, build the application, integrate it with existing systems and support it as requirements change."
+   },
+   "offerings": [
+    {
+     "title": "Custom development",
+     "items": [
+      "Custom application development",
+      "Web application development",
+      "Business and enterprise applications"
+     ]
+    },
+    {
+     "title": "Design",
+     "items": [
+      "Application UI and UX",
+      "Workflow and data modelling",
+      "Prototyping and user testing"
+     ]
+    },
+    {
+     "title": "Integration",
+     "items": [
+      "Application integration",
+      "API development",
+      "Data migration from legacy tools"
+     ]
+    },
+    {
+     "title": "Maintenance",
+     "items": [
+      "Application maintenance and support",
+      "Application upgrades and optimisation",
+      "Security updates"
+     ]
+    }
+   ],
+   "value": [
+    {
+     "title": "Streamlined operations",
+     "text": "Replace manual steps and disconnected tools with one application designed for the job."
+    },
+    {
+     "title": "Productive teams",
+     "text": "Interfaces designed around real tasks reduce training time and errors."
+    },
+    {
+     "title": "Room to grow",
+     "text": "Scalable architecture and ongoing support let the application evolve with the organisation."
+    }
+   ],
+   "pipeline": null,
+   "visual": "modules",
+   "industries": [
+    {
+     "name": "IT",
+     "title": "Development capacity"
+    },
+    {
+     "name": "Engineering & Manufacturing",
+     "title": "Operational applications"
+    },
+    {
+     "name": "Pharma",
+     "title": "Business applications"
+    },
+    {
+     "name": "Real Estate & Infrastructure",
+     "title": "Sales and project applications"
+    },
+    {
+     "name": "Hospitals",
+     "title": "Digital platforms"
+    },
+    {
+     "name": "Education",
+     "title": "Learning applications"
+    },
+    {
+     "name": "R&D Labs",
+     "title": "Lab workflow software"
+    }
+   ]
+  },
+  {
+   "slug": "ai-agents-intelligent-automation",
+   "name": "AI Agents & Intelligent Automation",
+   "shortName": "AI Agents & Automation",
+   "group": {
+    "id": "build",
+    "index": "04",
+    "verb": "Build & Automate",
+    "name": "Software, AI & Automation",
+    "summary": "Websites, business applications and AI agents that run, connect and automate the way an organisation works.",
+    "services": [
+     "website-development-maintenance",
+     "application-development-maintenance",
+     "ai-agents-intelligent-automation"
+    ]
+   },
+   "card": "Business-specific AI agents, conversational AI, AI-powered workflows and process automation.",
+   "h1": "AI Agent Development & Intelligent Automation",
+   "why": {
+    "heading": "Practical AI, scoped to real work",
+    "body": "We design AI agents and automations around specific, well-understood tasks: answering questions from approved documentation, routing requests, preparing drafts, or moving information between systems. Each solution is scoped with clear boundaries, human oversight where it matters, and integrations confirmed during the project."
+   },
+   "offerings": [
+    {
+     "title": "AI agents",
+     "items": [
+      "AI agent development",
+      "Business-specific AI agents",
+      "Conversational AI solutions"
+     ]
+    },
+    {
+     "title": "Intelligent automation",
+     "items": [
+      "AI-powered workflows",
+      "Intelligent automation",
+      "Process automation"
+     ]
+    },
+    {
+     "title": "Operations",
+     "items": [
+      "AI-assisted business operations",
+      "Automated customer and employee interactions",
+      "Information retrieval from internal knowledge"
+     ]
+    },
+    {
+     "title": "Integration",
+     "items": [
+      "AI integrations with existing systems",
+      "Evaluation and monitoring",
+      "Ongoing tuning and support"
+     ]
+    }
+   ],
+   "value": [
+    {
+     "title": "Customer and employee support",
+     "text": "Answer common questions consistently, from approved information, at any hour."
+    },
+    {
+     "title": "Information retrieval",
+     "text": "Help staff find answers across documents, policies and systems without searching manually."
+    },
+    {
+     "title": "Operational workflows",
+     "text": "Automate repetitive steps such as classification, data entry, routing and first drafts."
+    }
+   ],
+   "pipeline": null,
+   "visual": "nodes",
+   "industries": [
+    {
+     "name": "IT",
+     "title": "Support and operations agents"
+    },
+    {
+     "name": "Engineering & Manufacturing",
+     "title": "Technical knowledge assistants"
+    },
+    {
+     "name": "Pharma",
+     "title": "Internal information retrieval"
+    },
+    {
+     "name": "Real Estate & Infrastructure",
+     "title": "Enquiry handling"
+    },
+    {
+     "name": "Hospitals",
+     "title": "Patient enquiry assistants"
+    },
+    {
+     "name": "Education",
+     "title": "Learner and admissions support"
+    },
+    {
+     "name": "Other Industries",
+     "title": "Business process automation"
+    }
+   ]
+  },
+  {
+   "slug": "3d-concrete-printing",
+   "name": "3D Concrete Printing for Houses & Structures",
+   "shortName": "3D Concrete Printing",
+   "group": {
+    "id": "construct",
+    "index": "05",
+    "verb": "Construct",
+    "name": "3D Construction Printing",
+    "summary": "3D concrete printed houses and structures, taken from the first concept through design and engineering to the actual print.",
+    "services": [
+     "3d-concrete-printing"
+    ]
+   },
+   "card": "3D concrete printed houses and structures, from concept, design and engineering through print preparation to actual printing and finishing.",
+   "h1": "3D Concrete Printed Houses: From Concept to Actual Printing",
+   "why": {
+    "heading": "Designed for the printer from the first sketch",
+    "body": "A printed building is not a conventional design that happens to be printed. Wall geometry, layer heights, openings, reinforcement and services all have to be planned around the print path. Designing for printing from day one avoids costly redesign later and makes the most of what printing does well, such as curved walls, integrated cavities and complex forms. Statutory approvals and local building codes are addressed for each project with the relevant consultants and authorities."
+   },
+   "offerings": [
+    {
+     "title": "Concept & design",
+     "items": [
+      "Concept design for printed houses",
+      "Print-optimised architectural design",
+      "3D visualisation and walkthroughs"
+     ]
+    },
+    {
+     "title": "Engineering & preparation",
+     "items": [
+      "Structural coordination",
+      "Reinforcement and services detailing",
+      "Slicing and print-path generation",
+      "Print simulation"
+     ]
+    },
+    {
+     "title": "Printing",
+     "items": [
+      "3D concrete printing of walls and structural elements",
+      "On-site or prefabricated printing",
+      "Print quality monitoring"
+     ]
+    },
+    {
+     "title": "Completion",
+     "items": [
+      "Integration of reinforcement and services",
+      "Finishing works",
+      "Documentation and handover"
+     ]
+    }
+   ],
+   "value": [
+    {
+     "title": "Design freedom",
+     "text": "Curved walls, organic forms and integrated cavities that are difficult or costly with conventional formwork."
+    },
+    {
+     "title": "Less formwork, less waste",
+     "text": "Material is placed only where the design needs it, which can reduce formwork and on-site waste."
+    },
+    {
+     "title": "One digital thread",
+     "text": "The same model drives visualisation, engineering and the printer, so what you approve on screen is what gets printed."
+    }
+   ],
+   "pipeline": {
+    "heading": "From concept to actual printing",
+    "intro": "One digital model carries the project through all six stages, from the first sketch to the printed walls.",
+    "steps": [
+     {
+      "title": "Concept",
+      "glyph": "concept",
+      "text": "We review the site, brief and budget, assess whether printing suits the project, and develop concept options and massing.",
+      "items": [
+       "Site and brief review",
+       "Feasibility for printing",
+       "Concept options"
+      ]
+     },
+     {
+      "title": "Design",
+      "glyph": "design",
+      "text": "The architectural design is developed for printing, then shown in 3D renders and walkthroughs so you can approve it before anything is built.",
+      "items": [
+       "Print-ready architectural design",
+       "3D visualisation and walkthroughs",
+       "Design approval"
+      ]
+     },
+     {
+      "title": "Engineering",
+      "glyph": "engineering",
+      "text": "Structural design is coordinated with engineers. Wall build-ups, reinforcement and services are detailed, and the model is sliced into print paths.",
+      "items": [
+       "Structural coordination",
+       "Wall and reinforcement detailing",
+       "Slicing and print-path generation"
+      ]
+     },
+     {
+      "title": "Printing",
+      "glyph": "printer",
+      "text": "The printer is set up and calibrated, and walls are printed layer by layer from the digital model, on site or as prefabricated elements depending on the project.",
+      "items": [
+       "Printer setup and calibration",
+       "Layer-by-layer printing",
+       "In-process quality checks"
+      ]
+     },
+     {
+      "title": "Reinforce & services",
+      "glyph": "reinforce",
+      "text": "Reinforcement, lintels and the planned cavities for electrical and plumbing are completed, and the structure is tied into foundations and roof.",
+      "items": [
+       "Reinforcement and lintels",
+       "Electrical and plumbing routes",
+       "Roof and slab connections"
+      ]
+     },
+     {
+      "title": "Finish & handover",
+      "glyph": "finish",
+      "text": "Openings, finishes and fittings are completed, and the project is documented and handed over.",
+      "items": [
+       "Doors, windows and finishes",
+       "Documentation",
+       "Handover"
+      ]
+     }
+    ]
+   },
+   "visual": "printing",
+   "industries": [
+    {
+     "name": "Real Estate & Infrastructure",
+     "title": "3D printed homes"
+    },
+    {
+     "name": "Other Industries",
+     "title": "Printed site structures"
+    }
+   ]
+  }
+ ],
+ "plates": {
+  "letterforms": "<div class=\"relative overflow-hidden plate\" style=\"--plate-bg:var(--color-paper);--plate-line:rgb(11 18 32 / .38);--plate-line-soft:rgb(11 18 32 / .09);--plate-ink:#0b1220;--plate-accent:#003b89;--plate-accent-soft:#dbe6f6;background:var(--plate-bg)\"><div class=\"absolute inset-0\"><svg viewBox=\"0 0 400 300\" preserveAspectRatio=\"xMidYMid slice\" class=\"absolute inset-0 h-full w-full\" role=\"img\" aria-label=\"Abstract technical line drawing\"><g fill=\"none\" stroke-width=\"1\"><g stroke=\"var(--plate-line-soft)\" stroke-width=\"0.5\"><line x1=\"25\" y1=\"0\" x2=\"25\" y2=\"300\"></line><line x1=\"50\" y1=\"0\" x2=\"50\" y2=\"300\"></line><line x1=\"75\" y1=\"0\" x2=\"75\" y2=\"300\"></line><line x1=\"100\" y1=\"0\" x2=\"100\" y2=\"300\"></line><line x1=\"125\" y1=\"0\" x2=\"125\" y2=\"300\"></line><line x1=\"150\" y1=\"0\" x2=\"150\" y2=\"300\"></line><line x1=\"175\" y1=\"0\" x2=\"175\" y2=\"300\"></line><line x1=\"200\" y1=\"0\" x2=\"200\" y2=\"300\"></line><line x1=\"225\" y1=\"0\" x2=\"225\" y2=\"300\"></line><line x1=\"250\" y1=\"0\" x2=\"250\" y2=\"300\"></line><line x1=\"275\" y1=\"0\" x2=\"275\" y2=\"300\"></line><line x1=\"300\" y1=\"0\" x2=\"300\" y2=\"300\"></line><line x1=\"325\" y1=\"0\" x2=\"325\" y2=\"300\"></line><line x1=\"350\" y1=\"0\" x2=\"350\" y2=\"300\"></line><line x1=\"375\" y1=\"0\" x2=\"375\" y2=\"300\"></line><line x1=\"0\" y1=\"25\" x2=\"400\" y2=\"25\"></line><line x1=\"0\" y1=\"50\" x2=\"400\" y2=\"50\"></line><line x1=\"0\" y1=\"75\" x2=\"400\" y2=\"75\"></line><line x1=\"0\" y1=\"100\" x2=\"400\" y2=\"100\"></line><line x1=\"0\" y1=\"125\" x2=\"400\" y2=\"125\"></line><line x1=\"0\" y1=\"150\" x2=\"400\" y2=\"150\"></line><line x1=\"0\" y1=\"175\" x2=\"400\" y2=\"175\"></line><line x1=\"0\" y1=\"200\" x2=\"400\" y2=\"200\"></line><line x1=\"0\" y1=\"225\" x2=\"400\" y2=\"225\"></line><line x1=\"0\" y1=\"250\" x2=\"400\" y2=\"250\"></line><line x1=\"0\" y1=\"275\" x2=\"400\" y2=\"275\"></line></g><g stroke=\"var(--plate-line)\" stroke-dasharray=\"2 4\"><circle cx=\"185\" cy=\"150\" r=\"100\"></circle><line x1=\"20\" y1=\"75\" x2=\"380\" y2=\"75\"></line><line x1=\"20\" y1=\"225\" x2=\"380\" y2=\"225\"></line><line x1=\"110\" y1=\"20\" x2=\"110\" y2=\"280\"></line><line x1=\"260\" y1=\"20\" x2=\"260\" y2=\"280\"></line><line x1=\"80\" y1=\"255\" x2=\"300\" y2=\"35\"></line></g><g stroke=\"var(--plate-accent)\"><circle cx=\"155\" cy=\"120\" r=\"37.5\"></circle><line x1=\"155\" y1=\"120\" x2=\"128.5\" y2=\"93.5\"></line><circle cx=\"155\" cy=\"120\" r=\"2.5\" fill=\"var(--plate-accent)\"></circle></g><svg x=\"110\" y=\"75\" width=\"150\" height=\"150\" viewBox=\"0 0 101.06 101.06\"><path d=\"M69.74,100.41C75.04,99.94 81.03,97.77 85.72,94.62C91.63,90.65 96.42,84.30 98.76,77.35C99.50,75.14 100.24,71.71 100.41,69.68C100.56,67.76 100.56,33.32 100.41,31.40C100.34,30.60 100.08,28.97 99.84,27.78C98.23,20.00 93.91,12.87 87.93,8.12C85.50,6.19 83.90,5.19 81.09,3.84C80.06,3.35 78.37,2.66 77.34,2.31C75.17,1.58 71.76,0.84 69.74,0.67C67.86,0.50 33.20,0.50 31.32,0.67C26.02,1.14 20.03,3.31 15.34,6.46C9.43,10.43 4.64,16.78 2.30,23.73C1.56,25.94 0.82,29.37 0.65,31.40C0.50,33.32 0.50,67.76 0.65,69.68C0.72,70.48 0.98,72.11 1.22,73.30C2.83,81.08 7.15,88.21 13.13,92.96C15.56,94.89 17.16,95.89 19.97,97.24C21.00,97.73 22.69,98.42 23.72,98.77C25.75,99.45 29.37,100.25 31.12,100.41C32.78,100.56 68.08,100.56 69.74,100.41ZM32.65,94.46C30.92,94.36 26.80,93.51 25.57,93.00C25.17,92.83 24.62,92.63 24.34,92.54C22.98,92.10 20.14,90.54 18.00,89.04C16.46,87.97 13.10,84.61 12.03,83.07C9.61,79.62 8.07,76.24 7.30,72.66C6.55,69.22 6.59,70.63 6.59,50.54C6.59,30.45 6.55,31.86 7.30,28.42C8.07,24.84 9.61,21.46 12.03,18.01C13.10,16.47 16.46,13.11 18.00,12.04C20.14,10.54 22.98,8.98 24.34,8.54C24.62,8.45 25.17,8.25 25.57,8.08C26.26,7.80 29.03,7.13 31.03,6.77C32.41,6.52 68.65,6.52 70.03,6.77C72.03,7.13 74.80,7.80 75.49,8.08C75.89,8.25 76.44,8.45 76.72,8.54C77.43,8.77 78.87,9.50 79.16,9.79C79.30,9.93 79.41,10.21 79.41,10.44C79.40,10.86 78.69,11.89 74.16,18.04C72.96,19.66 71.64,21.46 71.22,22.04C70.79,22.62 69.72,24.09 68.84,25.29C67.96,26.49 66.72,28.18 66.09,29.04C65.46,29.90 64.14,31.70 63.15,33.04C62.17,34.38 60.85,36.18 60.22,37.04C59.59,37.90 58.44,39.47 57.66,40.54C56.87,41.61 55.73,43.18 55.10,44.04C53.11,46.79 52.22,47.46 50.53,47.47C49.72,47.47 49.50,47.42 48.92,47.10C48.13,46.67 47.42,46.01 46.70,45.04C45.82,43.85 40.74,36.90 39.94,35.78C38.47,33.73 37.41,33.09 35.65,33.20C34.10,33.29 33.01,33.98 32.34,35.29C31.94,36.09 31.70,37.13 31.53,38.85C31.46,39.61 31.23,41.21 31.03,42.42C30.83,43.62 30.61,45.22 30.53,45.98C30.46,46.73 30.23,48.31 30.03,49.48C29.84,50.65 29.61,52.23 29.54,52.99C29.46,53.75 29.24,55.38 29.04,56.61C28.83,57.84 28.58,59.64 28.48,60.60C28.38,61.57 28.18,62.94 28.04,63.66C27.90,64.39 27.73,65.46 27.67,66.04C27.60,66.62 27.45,67.87 27.33,68.82C27.22,69.76 27.16,70.77 27.21,71.07C27.40,72.34 28.34,73.62 29.51,74.19C30.19,74.51 32.03,74.64 33.04,74.43C33.41,74.35 34.02,74.08 34.38,73.84C35.57,73.06 36.17,71.77 36.47,69.38C36.58,68.54 36.83,66.98 37.03,65.92C37.23,64.85 37.46,63.44 37.53,62.79C37.83,60.17 38.42,57.78 38.94,57.07C39.37,56.50 40.26,55.81 40.78,55.67C41.34,55.51 42.59,55.50 43.13,55.66C43.92,55.89 44.76,56.68 46.10,58.49C47.93,60.97 48.42,61.38 49.86,61.67C51.22,61.93 52.57,61.49 53.54,60.46C53.99,59.98 55.58,57.89 57.80,54.85C58.46,53.96 59.78,52.16 60.74,50.85C64.48,45.76 70.66,37.36 72.32,35.10C73.28,33.80 74.50,32.14 75.03,31.42C75.56,30.69 76.71,29.12 77.59,27.92C78.47,26.71 79.74,25.00 80.40,24.10C81.07,23.21 82.25,21.61 83.03,20.54C86.46,15.84 86.29,16.04 86.98,16.04C87.47,16.04 88.21,16.80 89.36,18.49C92.03,22.39 93.34,25.73 94.30,31.04C94.55,32.42 94.55,68.66 94.30,70.04C93.31,75.52 91.94,78.92 89.03,83.07C87.96,84.61 84.60,87.97 83.06,89.04C80.92,90.54 78.08,92.10 76.72,92.54C76.44,92.63 75.89,92.83 75.49,93.00C74.79,93.29 73.49,93.61 70.72,94.19C69.49,94.45 69.21,94.46 51.41,94.48C41.47,94.49 33.03,94.48 32.65,94.46ZM71.57,74.17C71.90,74.02 72.44,73.62 72.78,73.29C73.26,72.82 73.44,72.53 73.64,71.86C73.79,71.39 73.91,70.75 73.91,70.43C73.91,69.55 73.34,64.76 72.91,62.04C72.78,61.18 72.58,59.62 72.47,58.58C72.26,56.49 71.88,54.16 71.61,53.26C71.26,52.10 70.51,51.47 69.30,51.33C68.08,51.19 67.27,51.78 65.03,54.47C63.64,56.13 63.36,56.77 63.35,58.23C63.34,59.66 63.58,61.89 64.03,64.66C64.23,65.87 64.46,67.50 64.53,68.29C64.81,71.12 65.27,72.53 66.22,73.40C67.25,74.36 67.84,74.54 69.66,74.50C70.74,74.47 71.09,74.41 71.57,74.17Z\" fill=\"var(--plate-ink)\" fill-rule=\"evenodd\"></path></svg><g stroke=\"var(--plate-accent)\"><line x1=\"292\" y1=\"75\" x2=\"292\" y2=\"225\"></line><line x1=\"286\" y1=\"75\" x2=\"298\" y2=\"75\"></line><line x1=\"286\" y1=\"225\" x2=\"298\" y2=\"225\"></line></g><text x=\"302\" y=\"154\" fill=\"var(--plate-accent)\" style=\"font:9px var(--font-mono)\">1 : 1</text></g></svg></div></div>",
+  "frames": "<div class=\"relative overflow-hidden plate\" style=\"--plate-bg:var(--color-paper);--plate-line:rgb(11 18 32 / .38);--plate-line-soft:rgb(11 18 32 / .09);--plate-ink:#0b1220;--plate-accent:#003b89;--plate-accent-soft:#dbe6f6;background:var(--plate-bg)\"><div class=\"absolute inset-0\"><svg viewBox=\"0 0 400 300\" preserveAspectRatio=\"xMidYMid slice\" class=\"absolute inset-0 h-full w-full\" role=\"img\" aria-label=\"Abstract technical line drawing\"><g fill=\"none\" stroke-width=\"1\"><g><rect x=\"30\" y=\"40\" width=\"62\" height=\"46\" stroke=\"var(--plate-line)\" fill=\"none\"></rect><rect x=\"100\" y=\"40\" width=\"62\" height=\"46\" stroke=\"var(--plate-line)\" fill=\"none\"></rect><rect x=\"170\" y=\"40\" width=\"62\" height=\"46\" stroke=\"var(--plate-line)\" fill=\"none\"></rect><rect x=\"240\" y=\"40\" width=\"62\" height=\"46\" stroke=\"var(--plate-line)\" fill=\"none\"></rect><rect x=\"310\" y=\"40\" width=\"62\" height=\"46\" stroke=\"var(--plate-line)\" fill=\"none\"></rect></g><g><rect x=\"30\" y=\"98\" width=\"62\" height=\"46\" stroke=\"var(--plate-line)\" fill=\"none\"></rect><rect x=\"100\" y=\"98\" width=\"62\" height=\"46\" stroke=\"var(--plate-line)\" fill=\"none\"></rect><rect x=\"170\" y=\"98\" width=\"62\" height=\"46\" stroke=\"var(--plate-accent)\" fill=\"var(--plate-accent-soft)\"></rect><rect x=\"240\" y=\"98\" width=\"62\" height=\"46\" stroke=\"var(--plate-line)\" fill=\"none\"></rect><rect x=\"310\" y=\"98\" width=\"62\" height=\"46\" stroke=\"var(--plate-line)\" fill=\"none\"></rect></g><g><rect x=\"30\" y=\"156\" width=\"62\" height=\"46\" stroke=\"var(--plate-line)\" fill=\"none\"></rect><rect x=\"100\" y=\"156\" width=\"62\" height=\"46\" stroke=\"var(--plate-line)\" fill=\"none\"></rect><rect x=\"170\" y=\"156\" width=\"62\" height=\"46\" stroke=\"var(--plate-line)\" fill=\"none\"></rect><rect x=\"240\" y=\"156\" width=\"62\" height=\"46\" stroke=\"var(--plate-line)\" fill=\"none\"></rect><rect x=\"310\" y=\"156\" width=\"62\" height=\"46\" stroke=\"var(--plate-line)\" fill=\"none\"></rect></g><path d=\"M190 104 l14 9 -14 9z\" fill=\"var(--plate-accent)\"></path><rect x=\"30\" y=\"244.8958490821533\" width=\"2\" height=\"10.208301835693419\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"35.4\" y=\"236.1245875589084\" width=\"2\" height=\"27.750824882183224\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"40.8\" y=\"240.0376083375886\" width=\"2\" height=\"19.924783324822783\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"46.2\" y=\"235.9492410311941\" width=\"2\" height=\"28.10151793761179\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"51.6\" y=\"247.35856472188607\" width=\"2\" height=\"5.282870556227863\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"57\" y=\"236.87481376132928\" width=\"2\" height=\"26.250372477341443\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"62.400000000000006\" y=\"243.30719297006726\" width=\"2\" height=\"13.385614059865475\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"67.80000000000001\" y=\"247.30961756338365\" width=\"2\" height=\"5.3807648732326925\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"73.2\" y=\"247.10580752929673\" width=\"2\" height=\"5.788384941406548\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"78.6\" y=\"235.20881898584776\" width=\"2\" height=\"29.582362028304487\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"84\" y=\"235.3535345895216\" width=\"2\" height=\"29.292930820956826\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"89.4\" y=\"241.09373977244832\" width=\"2\" height=\"17.812520455103368\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"94.80000000000001\" y=\"242.12585088657215\" width=\"2\" height=\"15.748298226855695\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"100.2\" y=\"240.8780878649559\" width=\"2\" height=\"18.243824270088226\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"105.60000000000001\" y=\"240.13453205116093\" width=\"2\" height=\"19.730935897678137\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"111\" y=\"237.89357500267215\" width=\"2\" height=\"24.2128499946557\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"116.4\" y=\"237.8624392147176\" width=\"2\" height=\"24.275121570564806\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"121.80000000000001\" y=\"242.5649941607844\" width=\"2\" height=\"14.870011678431183\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"127.2\" y=\"241.83659602049738\" width=\"2\" height=\"16.326807959005237\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"132.60000000000002\" y=\"236.92213475727476\" width=\"2\" height=\"26.155730485450476\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"138\" y=\"243.28796912590042\" width=\"2\" height=\"13.424061748199165\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"143.4\" y=\"241.74040574557148\" width=\"2\" height=\"16.51918850885704\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"148.8\" y=\"246.8047637194395\" width=\"2\" height=\"6.390472561120987\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"154.2\" y=\"238.26121639763005\" width=\"2\" height=\"23.4775672047399\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"159.60000000000002\" y=\"237.15538151329383\" width=\"2\" height=\"25.689236973412335\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"165\" y=\"243.34453176963143\" width=\"2\" height=\"13.310936460737139\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"170.4\" y=\"245.6749621098861\" width=\"2\" height=\"8.65007578022778\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"175.8\" y=\"235.23707452998497\" width=\"2\" height=\"29.525850940030068\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"181.20000000000002\" y=\"246.41313957842067\" width=\"2\" height=\"7.173720843158662\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"186.60000000000002\" y=\"242.08788701682352\" width=\"2\" height=\"15.82422596635297\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"192\" y=\"242.06779451481998\" width=\"2\" height=\"15.86441097036004\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"197.4\" y=\"246.59589707967825\" width=\"2\" height=\"6.808205840643495\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"202.8\" y=\"246.5176677959971\" width=\"2\" height=\"6.964664408005774\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"208.20000000000002\" y=\"239.91924844752066\" width=\"2\" height=\"20.161503104958683\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"213.60000000000002\" y=\"237.95322567690164\" width=\"2\" height=\"24.093548646196723\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"219\" y=\"246.9009610528592\" width=\"2\" height=\"6.198077894281596\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"224.4\" y=\"240.12762681627646\" width=\"2\" height=\"19.74474636744708\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"229.8\" y=\"235.9574789290782\" width=\"2\" height=\"28.085042141843587\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"235.20000000000002\" y=\"244.5455402545631\" width=\"2\" height=\"10.908919490873814\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"240.60000000000002\" y=\"240.3233429857064\" width=\"2\" height=\"19.353314028587192\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"246\" y=\"243.41439930489287\" width=\"2\" height=\"13.171201390214264\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"251.4\" y=\"243.93409315380268\" width=\"2\" height=\"12.131813692394644\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"256.8\" y=\"241.33794975560158\" width=\"2\" height=\"17.32410048879683\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"262.20000000000005\" y=\"238.7480590811465\" width=\"2\" height=\"22.503881837707013\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"267.6\" y=\"243.9731617202051\" width=\"2\" height=\"12.053676559589803\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"273\" y=\"245.9434407444205\" width=\"2\" height=\"8.113118511158973\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"278.4\" y=\"236.63622290827334\" width=\"2\" height=\"26.72755418345332\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"283.8\" y=\"239.8675100330729\" width=\"2\" height=\"20.264979933854192\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"289.20000000000005\" y=\"243.06891702814028\" width=\"2\" height=\"13.862165943719447\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"294.6\" y=\"235.04738154704683\" width=\"2\" height=\"29.90523690590635\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"300\" y=\"241.70071446988732\" width=\"2\" height=\"16.598571060225368\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"305.40000000000003\" y=\"245.6841055380646\" width=\"2\" height=\"8.631788923870772\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"310.8\" y=\"244.70186335453764\" width=\"2\" height=\"10.596273290924728\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"316.20000000000005\" y=\"236.03132811165415\" width=\"2\" height=\"27.937343776691705\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"321.6\" y=\"240.35616747289896\" width=\"2\" height=\"19.28766505420208\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"327\" y=\"241.5939434946049\" width=\"2\" height=\"16.8121130107902\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"332.40000000000003\" y=\"245.72647357499227\" width=\"2\" height=\"8.547052850015461\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"337.8\" y=\"242.3585303600412\" width=\"2\" height=\"15.282939279917628\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"343.20000000000005\" y=\"245.67866390850395\" width=\"2\" height=\"8.6426721829921\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"348.6\" y=\"247.9734188898001\" width=\"2\" height=\"4.053162220399827\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"354\" y=\"239.00866084219888\" width=\"2\" height=\"21.982678315602243\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"359.40000000000003\" y=\"238.11947744130157\" width=\"2\" height=\"23.76104511739686\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"364.8\" y=\"246.11909884773195\" width=\"2\" height=\"7.761802304536104\" fill=\"var(--plate-line-soft)\"></rect><rect x=\"370.20000000000005\" y=\"240.9406373735983\" width=\"2\" height=\"18.118725252803415\" fill=\"var(--plate-line-soft)\"></rect><line x1=\"205\" y1=\"24\" x2=\"205\" y2=\"276\" stroke=\"var(--plate-accent)\" stroke-width=\"1.2\"></line><rect x=\"199\" y=\"18\" width=\"12\" height=\"8\" fill=\"var(--plate-accent)\"></rect></g></svg></div></div>",
+  "wireframe": "<div class=\"relative overflow-hidden plate\" style=\"--plate-bg:var(--color-paper);--plate-line:rgb(11 18 32 / .38);--plate-line-soft:rgb(11 18 32 / .09);--plate-ink:#0b1220;--plate-accent:#003b89;--plate-accent-soft:#dbe6f6;background:var(--plate-bg)\"><div class=\"absolute inset-0\"><svg viewBox=\"0 0 400 300\" preserveAspectRatio=\"xMidYMid slice\" class=\"absolute inset-0 h-full w-full\" role=\"img\" aria-label=\"Abstract technical line drawing\"><g fill=\"none\" stroke-width=\"1\"><g stroke=\"var(--plate-line-soft)\" stroke-width=\"0.5\"><line x1=\"20\" y1=\"0\" x2=\"20\" y2=\"300\"></line><line x1=\"40\" y1=\"0\" x2=\"40\" y2=\"300\"></line><line x1=\"60\" y1=\"0\" x2=\"60\" y2=\"300\"></line><line x1=\"80\" y1=\"0\" x2=\"80\" y2=\"300\"></line><line x1=\"100\" y1=\"0\" x2=\"100\" y2=\"300\"></line><line x1=\"120\" y1=\"0\" x2=\"120\" y2=\"300\"></line><line x1=\"140\" y1=\"0\" x2=\"140\" y2=\"300\"></line><line x1=\"160\" y1=\"0\" x2=\"160\" y2=\"300\"></line><line x1=\"180\" y1=\"0\" x2=\"180\" y2=\"300\"></line><line x1=\"200\" y1=\"0\" x2=\"200\" y2=\"300\"></line><line x1=\"220\" y1=\"0\" x2=\"220\" y2=\"300\"></line><line x1=\"240\" y1=\"0\" x2=\"240\" y2=\"300\"></line><line x1=\"260\" y1=\"0\" x2=\"260\" y2=\"300\"></line><line x1=\"280\" y1=\"0\" x2=\"280\" y2=\"300\"></line><line x1=\"300\" y1=\"0\" x2=\"300\" y2=\"300\"></line><line x1=\"320\" y1=\"0\" x2=\"320\" y2=\"300\"></line><line x1=\"340\" y1=\"0\" x2=\"340\" y2=\"300\"></line><line x1=\"360\" y1=\"0\" x2=\"360\" y2=\"300\"></line><line x1=\"380\" y1=\"0\" x2=\"380\" y2=\"300\"></line><line x1=\"0\" y1=\"20\" x2=\"400\" y2=\"20\"></line><line x1=\"0\" y1=\"40\" x2=\"400\" y2=\"40\"></line><line x1=\"0\" y1=\"60\" x2=\"400\" y2=\"60\"></line><line x1=\"0\" y1=\"80\" x2=\"400\" y2=\"80\"></line><line x1=\"0\" y1=\"100\" x2=\"400\" y2=\"100\"></line><line x1=\"0\" y1=\"120\" x2=\"400\" y2=\"120\"></line><line x1=\"0\" y1=\"140\" x2=\"400\" y2=\"140\"></line><line x1=\"0\" y1=\"160\" x2=\"400\" y2=\"160\"></line><line x1=\"0\" y1=\"180\" x2=\"400\" y2=\"180\"></line><line x1=\"0\" y1=\"200\" x2=\"400\" y2=\"200\"></line><line x1=\"0\" y1=\"220\" x2=\"400\" y2=\"220\"></line><line x1=\"0\" y1=\"240\" x2=\"400\" y2=\"240\"></line><line x1=\"0\" y1=\"260\" x2=\"400\" y2=\"260\"></line><line x1=\"0\" y1=\"280\" x2=\"400\" y2=\"280\"></line></g><ellipse cx=\"200\" cy=\"70\" rx=\"60\" ry=\"19.2\" stroke=\"var(--plate-line)\"></ellipse><ellipse cx=\"200\" cy=\"110\" rx=\"60\" ry=\"19.2\" stroke=\"var(--plate-line)\"></ellipse><ellipse cx=\"200\" cy=\"110\" rx=\"120\" ry=\"38.4\" stroke=\"var(--plate-line)\"></ellipse><ellipse cx=\"200\" cy=\"150\" rx=\"120\" ry=\"38.4\" stroke=\"var(--plate-line)\"></ellipse><ellipse cx=\"200\" cy=\"150\" rx=\"85\" ry=\"27.2\" stroke=\"var(--plate-line)\"></ellipse><ellipse cx=\"200\" cy=\"225\" rx=\"85\" ry=\"27.2\" stroke=\"var(--plate-line)\"></ellipse><ellipse cx=\"200\" cy=\"70\" rx=\"28\" ry=\"8.96\" stroke=\"var(--plate-accent)\"></ellipse><ellipse cx=\"200\" cy=\"225\" rx=\"85\" ry=\"27.2\" stroke=\"var(--plate-line)\" stroke-dasharray=\"3 4\"></ellipse><g stroke=\"var(--plate-line)\"><line x1=\"140\" y1=\"70\" x2=\"140\" y2=\"110\"></line><line x1=\"80\" y1=\"110\" x2=\"80\" y2=\"150\"></line><line x1=\"115\" y1=\"150\" x2=\"115\" y2=\"225\"></line></g><g stroke=\"var(--plate-line)\"><line x1=\"260\" y1=\"70\" x2=\"260\" y2=\"110\"></line><line x1=\"320\" y1=\"110\" x2=\"320\" y2=\"150\"></line><line x1=\"285\" y1=\"150\" x2=\"285\" y2=\"225\"></line></g><circle cx=\"302\" cy=\"110\" r=\"3\" stroke=\"var(--plate-line)\"></circle><circle cx=\"288.33459118601274\" cy=\"126.32\" r=\"3\" stroke=\"var(--plate-line)\"></circle><circle cx=\"251\" cy=\"138.26706917952407\" r=\"3\" stroke=\"var(--plate-line)\"></circle><circle cx=\"200\" cy=\"142.64\" r=\"3\" stroke=\"var(--plate-line)\"></circle><circle cx=\"149.00000000000003\" cy=\"138.26706917952407\" r=\"3\" stroke=\"var(--plate-line)\"></circle><circle cx=\"111.66540881398726\" cy=\"126.32\" r=\"3\" stroke=\"var(--plate-line)\"></circle><circle cx=\"98\" cy=\"110\" r=\"3\" stroke=\"var(--plate-line)\"></circle><circle cx=\"111.66540881398727\" cy=\"93.67999999999999\" r=\"3\" stroke=\"var(--plate-line)\"></circle><circle cx=\"148.99999999999994\" cy=\"81.73293082047593\" r=\"3\" stroke=\"var(--plate-line)\"></circle><circle cx=\"199.99999999999997\" cy=\"77.36\" r=\"3\" stroke=\"var(--plate-line)\"></circle><circle cx=\"251\" cy=\"81.73293082047593\" r=\"3\" stroke=\"var(--plate-line)\"></circle><circle cx=\"288.33459118601274\" cy=\"93.67999999999998\" r=\"3\" stroke=\"var(--plate-line)\"></circle><line x1=\"200\" y1=\"20\" x2=\"200\" y2=\"280\" stroke=\"var(--plate-accent)\" stroke-dasharray=\"8 4 2 4\"></line></g></svg></div></div>",
+  "stereo": "<div class=\"relative overflow-hidden plate\" style=\"--plate-bg:var(--color-paper);--plate-line:rgb(11 18 32 / .38);--plate-line-soft:rgb(11 18 32 / .09);--plate-ink:#0b1220;--plate-accent:#003b89;--plate-accent-soft:#dbe6f6;background:var(--plate-bg)\"><div class=\"absolute inset-0\"><svg viewBox=\"0 0 400 300\" preserveAspectRatio=\"xMidYMid slice\" class=\"absolute inset-0 h-full w-full\" role=\"img\" aria-label=\"Abstract technical line drawing\"><g fill=\"none\" stroke-width=\"1\"><g stroke=\"var(--plate-line-soft)\"><line x1=\"200\" y1=\"120\" x2=\"-200\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"-160\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"-120\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"-80\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"-40\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"0\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"40\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"80\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"120\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"160\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"200\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"240\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"280\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"360\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"400\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"440\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"480\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"520\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"560\" y2=\"300\"></line><line x1=\"200\" y1=\"120\" x2=\"600\" y2=\"300\"></line><line x1=\"0\" y1=\"122.8125\" x2=\"400\" y2=\"122.8125\"></line><line x1=\"0\" y1=\"131.25\" x2=\"400\" y2=\"131.25\"></line><line x1=\"0\" y1=\"145.3125\" x2=\"400\" y2=\"145.3125\"></line><line x1=\"0\" y1=\"165\" x2=\"400\" y2=\"165\"></line><line x1=\"0\" y1=\"190.3125\" x2=\"400\" y2=\"190.3125\"></line><line x1=\"0\" y1=\"221.25\" x2=\"400\" y2=\"221.25\"></line><line x1=\"0\" y1=\"257.8125\" x2=\"400\" y2=\"257.8125\"></line><line x1=\"0\" y1=\"300\" x2=\"400\" y2=\"300\"></line></g><line x1=\"0\" y1=\"120\" x2=\"400\" y2=\"120\" stroke=\"var(--plate-line)\"></line><circle cx=\"160\" cy=\"120\" r=\"62\" stroke=\"var(--plate-line)\"></circle><circle cx=\"240\" cy=\"120\" r=\"62\" stroke=\"var(--plate-line)\"></circle><path d=\"M200 70 A62 62 0 0 1 200 170 A62 62 0 0 1 200 70\" fill=\"var(--plate-accent-soft)\" stroke=\"var(--plate-accent)\"></path><g stroke=\"var(--plate-accent)\"><path d=\"M188 128 l12 -22 12 22 z\"></path><circle cx=\"200\" cy=\"120\" r=\"2.5\" fill=\"var(--plate-accent)\"></circle></g></g></svg></div></div>",
+  "blueprint": "<div class=\"relative overflow-hidden plate\" style=\"--plate-bg:var(--color-paper);--plate-line:rgb(11 18 32 / .38);--plate-line-soft:rgb(11 18 32 / .09);--plate-ink:#0b1220;--plate-accent:#003b89;--plate-accent-soft:#dbe6f6;background:var(--plate-bg)\"><div class=\"absolute inset-0\"><svg viewBox=\"0 0 400 300\" preserveAspectRatio=\"xMidYMid slice\" class=\"absolute inset-0 h-full w-full\" role=\"img\" aria-label=\"Abstract technical line drawing\"><g fill=\"none\" stroke-width=\"1\"><g stroke=\"var(--plate-line-soft)\" stroke-width=\"0.5\"><line x1=\"10\" y1=\"0\" x2=\"10\" y2=\"300\"></line><line x1=\"20\" y1=\"0\" x2=\"20\" y2=\"300\"></line><line x1=\"30\" y1=\"0\" x2=\"30\" y2=\"300\"></line><line x1=\"40\" y1=\"0\" x2=\"40\" y2=\"300\"></line><line x1=\"50\" y1=\"0\" x2=\"50\" y2=\"300\"></line><line x1=\"60\" y1=\"0\" x2=\"60\" y2=\"300\"></line><line x1=\"70\" y1=\"0\" x2=\"70\" y2=\"300\"></line><line x1=\"80\" y1=\"0\" x2=\"80\" y2=\"300\"></line><line x1=\"90\" y1=\"0\" x2=\"90\" y2=\"300\"></line><line x1=\"100\" y1=\"0\" x2=\"100\" y2=\"300\"></line><line x1=\"110\" y1=\"0\" x2=\"110\" y2=\"300\"></line><line x1=\"120\" y1=\"0\" x2=\"120\" y2=\"300\"></line><line x1=\"130\" y1=\"0\" x2=\"130\" y2=\"300\"></line><line x1=\"140\" y1=\"0\" x2=\"140\" y2=\"300\"></line><line x1=\"150\" y1=\"0\" x2=\"150\" y2=\"300\"></line><line x1=\"160\" y1=\"0\" x2=\"160\" y2=\"300\"></line><line x1=\"170\" y1=\"0\" x2=\"170\" y2=\"300\"></line><line x1=\"180\" y1=\"0\" x2=\"180\" y2=\"300\"></line><line x1=\"190\" y1=\"0\" x2=\"190\" y2=\"300\"></line><line x1=\"200\" y1=\"0\" x2=\"200\" y2=\"300\"></line><line x1=\"210\" y1=\"0\" x2=\"210\" y2=\"300\"></line><line x1=\"220\" y1=\"0\" x2=\"220\" y2=\"300\"></line><line x1=\"230\" y1=\"0\" x2=\"230\" y2=\"300\"></line><line x1=\"240\" y1=\"0\" x2=\"240\" y2=\"300\"></line><line x1=\"250\" y1=\"0\" x2=\"250\" y2=\"300\"></line><line x1=\"260\" y1=\"0\" x2=\"260\" y2=\"300\"></line><line x1=\"270\" y1=\"0\" x2=\"270\" y2=\"300\"></line><line x1=\"280\" y1=\"0\" x2=\"280\" y2=\"300\"></line><line x1=\"290\" y1=\"0\" x2=\"290\" y2=\"300\"></line><line x1=\"300\" y1=\"0\" x2=\"300\" y2=\"300\"></line><line x1=\"310\" y1=\"0\" x2=\"310\" y2=\"300\"></line><line x1=\"320\" y1=\"0\" x2=\"320\" y2=\"300\"></line><line x1=\"330\" y1=\"0\" x2=\"330\" y2=\"300\"></line><line x1=\"340\" y1=\"0\" x2=\"340\" y2=\"300\"></line><line x1=\"350\" y1=\"0\" x2=\"350\" y2=\"300\"></line><line x1=\"360\" y1=\"0\" x2=\"360\" y2=\"300\"></line><line x1=\"370\" y1=\"0\" x2=\"370\" y2=\"300\"></line><line x1=\"380\" y1=\"0\" x2=\"380\" y2=\"300\"></line><line x1=\"390\" y1=\"0\" x2=\"390\" y2=\"300\"></line><line x1=\"0\" y1=\"10\" x2=\"400\" y2=\"10\"></line><line x1=\"0\" y1=\"20\" x2=\"400\" y2=\"20\"></line><line x1=\"0\" y1=\"30\" x2=\"400\" y2=\"30\"></line><line x1=\"0\" y1=\"40\" x2=\"400\" y2=\"40\"></line><line x1=\"0\" y1=\"50\" x2=\"400\" y2=\"50\"></line><line x1=\"0\" y1=\"60\" x2=\"400\" y2=\"60\"></line><line x1=\"0\" y1=\"70\" x2=\"400\" y2=\"70\"></line><line x1=\"0\" y1=\"80\" x2=\"400\" y2=\"80\"></line><line x1=\"0\" y1=\"90\" x2=\"400\" y2=\"90\"></line><line x1=\"0\" y1=\"100\" x2=\"400\" y2=\"100\"></line><line x1=\"0\" y1=\"110\" x2=\"400\" y2=\"110\"></line><line x1=\"0\" y1=\"120\" x2=\"400\" y2=\"120\"></line><line x1=\"0\" y1=\"130\" x2=\"400\" y2=\"130\"></line><line x1=\"0\" y1=\"140\" x2=\"400\" y2=\"140\"></line><line x1=\"0\" y1=\"150\" x2=\"400\" y2=\"150\"></line><line x1=\"0\" y1=\"160\" x2=\"400\" y2=\"160\"></line><line x1=\"0\" y1=\"170\" x2=\"400\" y2=\"170\"></line><line x1=\"0\" y1=\"180\" x2=\"400\" y2=\"180\"></line><line x1=\"0\" y1=\"190\" x2=\"400\" y2=\"190\"></line><line x1=\"0\" y1=\"200\" x2=\"400\" y2=\"200\"></line><line x1=\"0\" y1=\"210\" x2=\"400\" y2=\"210\"></line><line x1=\"0\" y1=\"220\" x2=\"400\" y2=\"220\"></line><line x1=\"0\" y1=\"230\" x2=\"400\" y2=\"230\"></line><line x1=\"0\" y1=\"240\" x2=\"400\" y2=\"240\"></line><line x1=\"0\" y1=\"250\" x2=\"400\" y2=\"250\"></line><line x1=\"0\" y1=\"260\" x2=\"400\" y2=\"260\"></line><line x1=\"0\" y1=\"270\" x2=\"400\" y2=\"270\"></line><line x1=\"0\" y1=\"280\" x2=\"400\" y2=\"280\"></line><line x1=\"0\" y1=\"290\" x2=\"400\" y2=\"290\"></line></g><path d=\"M70 90 H260 V130 H320 V210 H70 Z\" stroke=\"var(--plate-ink)\" stroke-width=\"1.6\"></path><circle cx=\"130\" cy=\"150\" r=\"28\" stroke=\"var(--plate-ink)\" stroke-width=\"1.4\"></circle><circle cx=\"130\" cy=\"150\" r=\"12\" stroke=\"var(--plate-line)\"></circle><circle cx=\"260\" cy=\"170\" r=\"14\" stroke=\"var(--plate-line)\"></circle><g stroke=\"var(--plate-line)\" stroke-dasharray=\"10 3 2 3\"><line x1=\"130\" y1=\"70\" x2=\"130\" y2=\"230\"></line><line x1=\"50\" y1=\"150\" x2=\"340\" y2=\"150\"></line></g><g stroke=\"var(--plate-accent)\"><line x1=\"70\" y1=\"245\" x2=\"320\" y2=\"245\"></line><line x1=\"70\" y1=\"238\" x2=\"70\" y2=\"252\"></line><line x1=\"320\" y1=\"238\" x2=\"320\" y2=\"252\"></line><line x1=\"345\" y1=\"90\" x2=\"345\" y2=\"210\"></line><line x1=\"338\" y1=\"90\" x2=\"352\" y2=\"90\"></line><line x1=\"338\" y1=\"210\" x2=\"352\" y2=\"210\"></line><line x1=\"158\" y1=\"122\" x2=\"200\" y2=\"60\"></line><line x1=\"200\" y1=\"60\" x2=\"240\" y2=\"60\"></line></g><line x1=\"262\" y1=\"208\" x2=\"282\" y2=\"132\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"268\" y1=\"208\" x2=\"288\" y2=\"132\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"274\" y1=\"208\" x2=\"294\" y2=\"132\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"280\" y1=\"208\" x2=\"300\" y2=\"132\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"286\" y1=\"208\" x2=\"306\" y2=\"132\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"292\" y1=\"208\" x2=\"312\" y2=\"132\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"298\" y1=\"208\" x2=\"318\" y2=\"132\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"304\" y1=\"208\" x2=\"324\" y2=\"132\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"310\" y1=\"208\" x2=\"330\" y2=\"132\" stroke=\"var(--plate-line-soft)\"></line></g></svg></div></div>",
+  "layers": "<div class=\"relative overflow-hidden plate\" style=\"--plate-bg:var(--color-paper);--plate-line:rgb(11 18 32 / .38);--plate-line-soft:rgb(11 18 32 / .09);--plate-ink:#0b1220;--plate-accent:#003b89;--plate-accent-soft:#dbe6f6;background:var(--plate-bg)\"><div class=\"absolute inset-0\"><svg viewBox=\"0 0 400 300\" preserveAspectRatio=\"xMidYMid slice\" class=\"absolute inset-0 h-full w-full\" role=\"img\" aria-label=\"Abstract technical line drawing\"><g fill=\"none\" stroke-width=\"1\"><g stroke=\"var(--plate-line-soft)\" stroke-dasharray=\"2 4\"><line x1=\"80\" y1=\"70\" x2=\"80\" y2=\"220\"></line><line x1=\"320\" y1=\"70\" x2=\"320\" y2=\"220\"></line><line x1=\"200\" y1=\"110\" x2=\"200\" y2=\"260\"></line></g><path d=\"M200 180 L320 220 L200 260 L80 220 Z\" stroke=\"var(--plate-line)\" fill=\"var(--plate-bg)\"></path><path d=\"M200 130 L320 170 L200 210 L80 170 Z\" stroke=\"var(--plate-line)\" fill=\"var(--plate-bg)\"></path><path d=\"M200 80 L320 120 L200 160 L80 120 Z\" stroke=\"var(--plate-accent)\" fill=\"var(--plate-accent-soft)\"></path><path d=\"M200 30 L320 70 L200 110 L80 70 Z\" stroke=\"var(--plate-line)\" fill=\"var(--plate-bg)\"></path><g stroke=\"var(--plate-line)\"><circle cx=\"200\" cy=\"70\" r=\"14\"></circle><rect x=\"150\" y=\"157\" width=\"26\" height=\"14\" transform=\"skewY(18)\"></rect></g></g></svg></div></div>",
+  "contour": "<div class=\"relative overflow-hidden plate\" style=\"--plate-bg:var(--color-paper);--plate-line:rgb(11 18 32 / .38);--plate-line-soft:rgb(11 18 32 / .09);--plate-ink:#0b1220;--plate-accent:#003b89;--plate-accent-soft:#dbe6f6;background:var(--plate-bg)\"><div class=\"absolute inset-0\"><svg viewBox=\"0 0 400 300\" preserveAspectRatio=\"xMidYMid slice\" class=\"absolute inset-0 h-full w-full\" role=\"img\" aria-label=\"Abstract technical line drawing\"><g fill=\"none\" stroke-width=\"1\"><polyline points=\"207.6,150.0 208.8,152.3 208.6,154.7 207.0,156.8 204.5,158.3 201.6,159.4 198.7,160.2 196.2,160.8 194.0,161.5 191.9,162.4 189.8,163.2 187.5,163.9 185.0,164.2 182.5,164.1 180.0,163.8 177.5,163.5 174.8,163.1 171.9,162.7 168.9,161.9 166.3,160.7 164.3,158.8 163.6,156.6 164.0,154.2 165.4,151.9 167.1,150.0 168.6,148.4 169.4,146.9 169.6,145.3 169.4,143.3 169.4,141.2 170.1,138.9 171.5,137.0 173.7,135.6 176.4,134.7 179.3,134.3 182.2,134.1 185.0,134.2 187.8,134.3 190.5,134.8 193.0,135.7 195.0,137.1 196.5,138.9 197.6,140.7 198.4,142.4 199.4,143.8 201.0,145.1 203.1,146.4 205.5,148.0 207.6,150.0\" stroke=\"var(--plate-line-soft)\"></polyline><polyline points=\"229.6,150.0 231.4,154.5 231.2,159.2 228.7,163.4 223.9,166.6 217.7,168.6 211.3,169.5 205.7,170.0 201.2,170.8 197.5,172.4 194.0,174.9 189.9,177.8 185.0,180.4 179.3,181.9 173.5,181.9 167.9,180.6 162.9,178.3 158.5,175.5 154.6,172.5 151.0,169.4 147.9,165.9 145.9,162.0 145.4,157.9 146.4,153.8 148.6,150.0 151.1,146.7 153.0,143.6 153.8,140.4 153.7,136.6 153.4,132.1 154.0,127.1 156.4,122.4 160.7,118.8 166.5,117.0 173.1,117.0 179.4,118.4 185.0,120.4 189.9,122.4 194.4,123.9 198.9,125.2 203.4,126.4 207.9,127.9 211.8,130.1 215.2,132.8 218.1,135.9 220.7,139.0 223.6,142.3 226.7,145.9 229.6,150.0\" stroke=\"var(--plate-line-soft)\"></polyline><polyline points=\"249.8,150.0 249.1,156.3 247.5,162.4 244.4,168.2 239.4,173.2 232.5,177.0 224.7,179.4 216.8,180.7 209.9,182.0 204.0,184.0 198.5,187.5 192.5,192.1 185.0,196.9 176.0,200.5 166.3,201.7 157.1,199.8 149.7,195.3 144.5,189.1 141.3,182.4 139.1,176.1 137.0,170.5 134.4,165.5 131.7,160.6 129.4,155.4 128.3,150.0 128.7,144.5 130.2,139.1 132.2,133.8 134.1,128.2 136.1,122.2 138.7,115.7 142.9,109.3 149.2,104.0 157.5,100.9 167.1,100.5 176.6,102.8 185.0,106.9 191.9,111.3 197.8,114.7 203.6,116.7 210.4,117.4 218.5,117.7 227.2,118.8 235.5,121.3 242.2,125.5 246.7,131.1 249.0,137.3 249.9,143.7 249.8,150.0\" stroke=\"var(--plate-line)\"></polyline><polyline points=\"270.0,150.0 263.6,157.7 257.8,164.5 253.1,170.9 248.8,177.3 244.2,183.6 238.3,189.5 230.9,194.3 222.6,198.2 213.8,201.6 204.9,205.0 195.5,208.9 185.0,213.0 173.2,216.5 160.5,217.8 148.1,215.9 137.9,210.4 131.0,202.1 127.8,192.4 127.0,183.0 126.7,174.9 125.0,168.4 120.8,162.7 114.6,156.9 108.0,150.0 103.0,142.0 101.4,133.4 103.4,125.0 108.5,117.3 115.6,110.6 123.7,104.6 132.3,99.1 141.6,94.3 151.8,90.7 163.0,89.0 174.3,89.9 185.0,93.0 194.3,97.5 202.4,101.9 210.1,105.1 218.9,106.5 229.7,106.9 242.3,107.5 255.5,109.9 267.0,114.9 274.7,122.5 277.3,131.7 275.2,141.2 270.0,150.0\" stroke=\"var(--plate-line-soft)\"></polyline><polyline points=\"290.3,150.0 279.4,159.2 268.7,166.6 260.8,173.2 256.1,180.4 253.6,189.0 251.0,198.9 246.2,209.1 238.1,218.1 226.8,224.8 213.5,228.7 199.3,230.3 185.0,230.4 170.9,229.6 156.8,227.9 143.2,224.7 130.9,219.4 121.2,211.5 115.0,201.8 112.1,191.5 110.9,181.7 109.2,173.2 105.0,165.9 97.5,158.5 87.8,150.0 78.6,139.6 73.1,127.8 73.7,115.8 80.7,105.4 92.9,97.7 107.8,92.8 122.9,90.1 136.8,88.2 149.3,86.2 161.0,83.8 172.8,81.5 185.0,80.4 197.3,80.9 209.2,83.0 220.7,86.2 232.2,89.5 244.5,92.5 258.2,95.8 272.7,100.1 286.3,106.7 296.3,115.8 300.6,127.1 298.2,139.0 290.3,150.0\" stroke=\"var(--plate-line-soft)\"></polyline><polyline points=\"307.1,150.0 297.8,161.0 286.6,170.2 276.7,178.1 269.9,186.3 266.3,196.2 264.2,208.6 260.4,222.8 252.6,236.7 239.6,247.7 222.5,253.7 203.5,254.0 185.0,249.5 168.6,242.4 154.3,234.8 141.5,227.8 129.0,221.8 116.7,215.9 105.2,209.1 95.4,200.9 87.9,191.5 82.2,181.5 77.2,171.4 71.3,161.1 64.1,150.0 56.8,137.5 51.9,123.6 52.2,109.2 59.4,96.3 73.5,86.6 92.3,81.4 112.5,80.0 131.1,80.8 146.6,81.4 159.6,79.8 171.8,75.5 185.0,69.5 200.3,64.0 217.2,60.9 234.5,61.5 250.5,65.9 264.7,73.1 277.0,81.8 288.2,91.3 298.3,101.5 306.8,112.6 311.9,124.8 312.2,137.6 307.1,150.0\" stroke=\"var(--plate-accent)\"></polyline><polyline points=\"316.9,150.0 315.8,162.8 311.4,175.1 304.5,186.7 296.5,197.7 289.0,209.1 282.0,221.9 274.2,236.1 263.6,250.8 248.5,263.5 228.9,271.5 206.8,272.7 185.0,267.0 166.1,256.3 151.1,243.6 139.0,232.2 127.5,223.8 114.0,218.5 97.8,214.6 79.7,209.8 62.2,202.5 48.0,192.0 38.7,179.0 34.3,164.7 33.4,150.0 34.7,135.3 37.6,120.7 42.5,106.3 51.0,92.7 64.1,81.3 81.6,73.4 101.6,69.5 121.8,68.9 140.0,69.5 155.6,68.6 169.8,64.5 185.0,57.0 203.1,48.1 224.5,40.8 247.5,38.2 269.2,42.0 286.6,51.9 298.3,66.1 304.6,82.0 307.8,97.5 309.9,111.7 312.5,124.7 315.3,137.3 316.9,150.0\" stroke=\"var(--plate-line-soft)\"></polyline><polyline points=\"322.8,150.0 331.1,164.3 337.5,180.3 338.5,197.1 333.1,213.3 322.0,227.9 307.1,240.4 290.1,251.5 272.0,261.7 252.5,270.6 231.0,277.3 208.1,279.8 185.0,276.8 163.9,268.6 146.4,256.7 132.3,244.2 119.7,233.7 105.5,226.7 87.2,222.5 64.3,218.6 39.4,212.3 16.7,201.7 0.9,186.5 -5.1,168.5 -1.2,150.0 9.9,132.9 24.5,118.1 39.2,105.3 52.5,93.3 64.9,81.8 78.0,70.7 92.9,61.1 110.0,53.8 128.5,48.9 147.2,45.5 165.8,41.8 185.0,36.8 206.2,30.6 230.3,24.9 256.3,22.4 281.7,25.9 302.8,36.3 316.3,52.7 321.4,72.5 320.0,92.3 316.0,109.8 313.8,124.4 316.1,137.2 322.8,150.0\" stroke=\"var(--plate-line-soft)\"></polyline><polyline points=\"335.9,150.0 347.8,165.9 360.6,184.9 368.8,206.4 367.9,228.2 356.0,247.2 335.0,261.1 308.6,269.3 280.8,272.9 254.5,274.2 230.3,275.1 207.4,276.3 185.0,276.9 162.7,275.6 141.1,271.2 121.3,264.0 103.1,255.1 85.5,246.1 66.3,237.9 44.2,230.0 19.6,220.7 -4.5,208.2 -23.4,191.4 -32.2,171.2 -28.6,150.0 -13.6,130.6 8.6,115.0 32.1,103.1 52.2,93.2 66.9,82.9 77.3,70.2 86.7,55.1 98.6,39.1 115.0,24.8 135.9,14.3 159.9,8.6 185.0,6.9 210.3,7.9 235.5,10.4 260.7,14.5 285.4,21.2 307.4,31.9 324.1,47.0 333.4,65.7 335.2,85.7 332.2,104.8 328.7,121.5 329.2,135.9 335.9,150.0\" stroke=\"var(--plate-line)\"></polyline><polyline points=\"367.7,150.0 374.8,168.5 383.6,189.4 390.1,212.9 389.5,237.5 378.2,259.8 355.6,276.3 324.7,284.8 290.6,285.5 258.2,281.0 230.4,275.5 206.8,272.7 185.0,274.1 162.1,278.8 136.6,283.9 109.0,286.0 81.4,282.9 56.1,274.4 34.3,261.7 15.4,246.4 -1.7,229.8 -17.3,212.1 -30.4,192.7 -38.1,171.8 -37.3,150.0 -26.7,129.4 -7.6,111.8 16.0,98.1 38.8,87.5 56.9,77.2 69.2,64.2 78.1,46.8 88.1,25.6 103.2,3.8 125.6,-14.3 153.9,-24.8 185.0,-25.9 215.0,-18.6 241.4,-5.9 263.9,8.8 283.9,23.1 302.7,36.4 320.6,49.5 336.7,63.8 349.1,79.8 356.8,97.3 360.8,115.1 363.5,132.6 367.7,150.0\" stroke=\"var(--plate-line-soft)\"></polyline><polyline points=\"417.5,150.0 416.6,172.6 412.5,195.2 406.2,217.9 396.8,240.6 382.1,262.0 360.2,279.8 331.4,291.4 298.3,295.3 264.8,292.7 234.4,286.6 208.4,281.7 185.0,281.5 160.6,287.1 132.1,296.4 98.4,304.9 62.0,307.8 27.6,301.9 -0.0,287.0 -18.1,265.4 -26.9,240.6 -29.4,215.8 -29.2,192.5 -28.7,170.8 -28.0,150.0 -25.1,129.5 -17.8,109.7 -5.4,91.6 11.0,75.6 28.6,61.1 45.2,46.5 60.2,29.6 75.5,9.6 94.3,-12.2 119.1,-32.1 150.3,-45.5 185.0,-48.5 218.8,-40.1 247.4,-22.4 268.9,-0.0 284.8,22.0 298.8,40.1 315.0,53.7 335.4,64.5 358.9,75.6 382.2,89.5 401.1,107.1 413.0,127.8 417.5,150.0\" stroke=\"var(--plate-line-soft)\"></polyline><g><rect x=\"106\" y=\"96\" width=\"8\" height=\"8\" fill=\"var(--plate-accent)\"></rect><polyline points=\"110,100 60,100 60,46\" stroke=\"var(--plate-line)\"></polyline><rect x=\"38\" y=\"37\" width=\"44\" height=\"18\" stroke=\"var(--plate-line)\" fill=\"var(--plate-bg)\"></rect><line x1=\"46\" y1=\"46\" x2=\"66.52345174783841\" y2=\"46\" stroke=\"var(--plate-line)\"></line></g><g><rect x=\"258\" y=\"116\" width=\"8\" height=\"8\" fill=\"var(--plate-accent)\"></rect><polyline points=\"262,120 330,120 330,70\" stroke=\"var(--plate-line)\"></polyline><rect x=\"308\" y=\"61\" width=\"44\" height=\"18\" stroke=\"var(--plate-line)\" fill=\"var(--plate-bg)\"></rect><line x1=\"316\" y1=\"70\" x2=\"334.8812504541129\" y2=\"70\" stroke=\"var(--plate-line)\"></line></g><g><rect x=\"218\" y=\"201\" width=\"8\" height=\"8\" fill=\"var(--plate-accent)\"></rect><polyline points=\"222,205 320,205 320,240\" stroke=\"var(--plate-line)\"></polyline><rect x=\"298\" y=\"231\" width=\"44\" height=\"18\" stroke=\"var(--plate-line)\" fill=\"var(--plate-bg)\"></rect><line x1=\"306\" y1=\"240\" x2=\"329.77281198231503\" y2=\"240\" stroke=\"var(--plate-line)\"></line></g></g></svg></div></div>",
+  "grid": "<div class=\"relative overflow-hidden plate\" style=\"--plate-bg:var(--color-paper);--plate-line:rgb(11 18 32 / .38);--plate-line-soft:rgb(11 18 32 / .09);--plate-ink:#0b1220;--plate-accent:#003b89;--plate-accent-soft:#dbe6f6;background:var(--plate-bg)\"><div class=\"absolute inset-0\"><svg viewBox=\"0 0 400 300\" preserveAspectRatio=\"xMidYMid slice\" class=\"absolute inset-0 h-full w-full\" role=\"img\" aria-label=\"Abstract technical line drawing\"><g fill=\"none\" stroke-width=\"1\"><g stroke=\"var(--plate-line-soft)\" stroke-width=\"0.5\"><line x1=\"20\" y1=\"0\" x2=\"20\" y2=\"300\"></line><line x1=\"40\" y1=\"0\" x2=\"40\" y2=\"300\"></line><line x1=\"60\" y1=\"0\" x2=\"60\" y2=\"300\"></line><line x1=\"80\" y1=\"0\" x2=\"80\" y2=\"300\"></line><line x1=\"100\" y1=\"0\" x2=\"100\" y2=\"300\"></line><line x1=\"120\" y1=\"0\" x2=\"120\" y2=\"300\"></line><line x1=\"140\" y1=\"0\" x2=\"140\" y2=\"300\"></line><line x1=\"160\" y1=\"0\" x2=\"160\" y2=\"300\"></line><line x1=\"180\" y1=\"0\" x2=\"180\" y2=\"300\"></line><line x1=\"200\" y1=\"0\" x2=\"200\" y2=\"300\"></line><line x1=\"220\" y1=\"0\" x2=\"220\" y2=\"300\"></line><line x1=\"240\" y1=\"0\" x2=\"240\" y2=\"300\"></line><line x1=\"260\" y1=\"0\" x2=\"260\" y2=\"300\"></line><line x1=\"280\" y1=\"0\" x2=\"280\" y2=\"300\"></line><line x1=\"300\" y1=\"0\" x2=\"300\" y2=\"300\"></line><line x1=\"320\" y1=\"0\" x2=\"320\" y2=\"300\"></line><line x1=\"340\" y1=\"0\" x2=\"340\" y2=\"300\"></line><line x1=\"360\" y1=\"0\" x2=\"360\" y2=\"300\"></line><line x1=\"380\" y1=\"0\" x2=\"380\" y2=\"300\"></line><line x1=\"0\" y1=\"20\" x2=\"400\" y2=\"20\"></line><line x1=\"0\" y1=\"40\" x2=\"400\" y2=\"40\"></line><line x1=\"0\" y1=\"60\" x2=\"400\" y2=\"60\"></line><line x1=\"0\" y1=\"80\" x2=\"400\" y2=\"80\"></line><line x1=\"0\" y1=\"100\" x2=\"400\" y2=\"100\"></line><line x1=\"0\" y1=\"120\" x2=\"400\" y2=\"120\"></line><line x1=\"0\" y1=\"140\" x2=\"400\" y2=\"140\"></line><line x1=\"0\" y1=\"160\" x2=\"400\" y2=\"160\"></line><line x1=\"0\" y1=\"180\" x2=\"400\" y2=\"180\"></line><line x1=\"0\" y1=\"200\" x2=\"400\" y2=\"200\"></line><line x1=\"0\" y1=\"220\" x2=\"400\" y2=\"220\"></line><line x1=\"0\" y1=\"240\" x2=\"400\" y2=\"240\"></line><line x1=\"0\" y1=\"260\" x2=\"400\" y2=\"260\"></line><line x1=\"0\" y1=\"280\" x2=\"400\" y2=\"280\"></line></g><rect x=\"30\" y=\"50\" width=\"220\" height=\"160\" stroke=\"var(--plate-ink)\"></rect><line x1=\"30\" y1=\"66\" x2=\"250\" y2=\"66\" stroke=\"var(--plate-line)\"></line><rect x=\"45.400000000000006\" y=\"78.8\" width=\"189.2\" height=\"41.6\" fill=\"var(--plate-accent-soft)\" stroke=\"var(--plate-accent)\"></rect><rect x=\"45.400000000000006\" y=\"130\" width=\"60.4\" height=\"60.8\" stroke=\"var(--plate-line)\"></rect><rect x=\"109.80000000000001\" y=\"130\" width=\"60.4\" height=\"60.8\" stroke=\"var(--plate-line)\"></rect><rect x=\"174.20000000000002\" y=\"130\" width=\"60.4\" height=\"60.8\" stroke=\"var(--plate-line)\"></rect><rect x=\"270\" y=\"80\" width=\"90\" height=\"130\" stroke=\"var(--plate-ink)\"></rect><line x1=\"270\" y1=\"93\" x2=\"360\" y2=\"93\" stroke=\"var(--plate-line)\"></line><rect x=\"276.3\" y=\"103.4\" width=\"77.4\" height=\"33.800000000000004\" fill=\"var(--plate-accent-soft)\" stroke=\"var(--plate-accent)\"></rect><rect x=\"276.3\" y=\"145\" width=\"36.7\" height=\"49.4\" stroke=\"var(--plate-line)\"></rect><rect x=\"317\" y=\"145\" width=\"36.7\" height=\"49.4\" stroke=\"var(--plate-line)\"></rect><rect x=\"300\" y=\"150\" width=\"52\" height=\"110\" stroke=\"var(--plate-ink)\"></rect><line x1=\"300\" y1=\"161\" x2=\"352\" y2=\"161\" stroke=\"var(--plate-line)\"></line><rect x=\"303.64\" y=\"169.8\" width=\"44.72\" height=\"28.6\" fill=\"var(--plate-accent-soft)\" stroke=\"var(--plate-accent)\"></rect><rect x=\"303.64\" y=\"205\" width=\"44.72\" height=\"41.8\" stroke=\"var(--plate-line)\"></rect></g></svg></div></div>",
+  "modules": "<div class=\"relative overflow-hidden plate\" style=\"--plate-bg:var(--color-paper);--plate-line:rgb(11 18 32 / .38);--plate-line-soft:rgb(11 18 32 / .09);--plate-ink:#0b1220;--plate-accent:#003b89;--plate-accent-soft:#dbe6f6;background:var(--plate-bg)\"><div class=\"absolute inset-0\"><svg viewBox=\"0 0 400 300\" preserveAspectRatio=\"xMidYMid slice\" class=\"absolute inset-0 h-full w-full\" role=\"img\" aria-label=\"Abstract technical line drawing\"><g fill=\"none\" stroke-width=\"1\"><g stroke=\"var(--plate-line-soft)\" stroke-width=\"0.5\"><line x1=\"20\" y1=\"0\" x2=\"20\" y2=\"300\"></line><line x1=\"40\" y1=\"0\" x2=\"40\" y2=\"300\"></line><line x1=\"60\" y1=\"0\" x2=\"60\" y2=\"300\"></line><line x1=\"80\" y1=\"0\" x2=\"80\" y2=\"300\"></line><line x1=\"100\" y1=\"0\" x2=\"100\" y2=\"300\"></line><line x1=\"120\" y1=\"0\" x2=\"120\" y2=\"300\"></line><line x1=\"140\" y1=\"0\" x2=\"140\" y2=\"300\"></line><line x1=\"160\" y1=\"0\" x2=\"160\" y2=\"300\"></line><line x1=\"180\" y1=\"0\" x2=\"180\" y2=\"300\"></line><line x1=\"200\" y1=\"0\" x2=\"200\" y2=\"300\"></line><line x1=\"220\" y1=\"0\" x2=\"220\" y2=\"300\"></line><line x1=\"240\" y1=\"0\" x2=\"240\" y2=\"300\"></line><line x1=\"260\" y1=\"0\" x2=\"260\" y2=\"300\"></line><line x1=\"280\" y1=\"0\" x2=\"280\" y2=\"300\"></line><line x1=\"300\" y1=\"0\" x2=\"300\" y2=\"300\"></line><line x1=\"320\" y1=\"0\" x2=\"320\" y2=\"300\"></line><line x1=\"340\" y1=\"0\" x2=\"340\" y2=\"300\"></line><line x1=\"360\" y1=\"0\" x2=\"360\" y2=\"300\"></line><line x1=\"380\" y1=\"0\" x2=\"380\" y2=\"300\"></line><line x1=\"0\" y1=\"20\" x2=\"400\" y2=\"20\"></line><line x1=\"0\" y1=\"40\" x2=\"400\" y2=\"40\"></line><line x1=\"0\" y1=\"60\" x2=\"400\" y2=\"60\"></line><line x1=\"0\" y1=\"80\" x2=\"400\" y2=\"80\"></line><line x1=\"0\" y1=\"100\" x2=\"400\" y2=\"100\"></line><line x1=\"0\" y1=\"120\" x2=\"400\" y2=\"120\"></line><line x1=\"0\" y1=\"140\" x2=\"400\" y2=\"140\"></line><line x1=\"0\" y1=\"160\" x2=\"400\" y2=\"160\"></line><line x1=\"0\" y1=\"180\" x2=\"400\" y2=\"180\"></line><line x1=\"0\" y1=\"200\" x2=\"400\" y2=\"200\"></line><line x1=\"0\" y1=\"220\" x2=\"400\" y2=\"220\"></line><line x1=\"0\" y1=\"240\" x2=\"400\" y2=\"240\"></line><line x1=\"0\" y1=\"260\" x2=\"400\" y2=\"260\"></line><line x1=\"0\" y1=\"280\" x2=\"400\" y2=\"280\"></line></g><g stroke=\"var(--plate-line)\"><polyline points=\"110,80 200,80 200,140\"></polyline><polyline points=\"290,80 200,80\"></polyline><polyline points=\"200,180 200,230 100,230\"></polyline><polyline points=\"200,230 300,230\"></polyline></g><polyline points=\"110,80 200,80 200,140\" stroke=\"var(--plate-accent)\" class=\"dash-flow\"></polyline><g><rect x=\"40\" y=\"60\" width=\"80\" height=\"40\" rx=\"6\" stroke=\"var(--plate-ink)\" fill=\"var(--plate-bg)\"></rect><line x1=\"50\" y1=\"74\" x2=\"84\" y2=\"74\" stroke=\"var(--plate-line)\"></line><line x1=\"50\" y1=\"84\" x2=\"72\" y2=\"84\" stroke=\"var(--plate-line-soft)\"></line></g><g><rect x=\"280\" y=\"60\" width=\"80\" height=\"40\" rx=\"6\" stroke=\"var(--plate-ink)\" fill=\"var(--plate-bg)\"></rect><line x1=\"290\" y1=\"74\" x2=\"324\" y2=\"74\" stroke=\"var(--plate-line)\"></line><line x1=\"290\" y1=\"84\" x2=\"312\" y2=\"84\" stroke=\"var(--plate-line-soft)\"></line></g><g><rect x=\"150\" y=\"135\" width=\"100\" height=\"50\" rx=\"6\" stroke=\"var(--plate-accent)\" fill=\"var(--plate-accent-soft)\"></rect><line x1=\"160\" y1=\"149\" x2=\"205\" y2=\"149\" stroke=\"var(--plate-line)\"></line><line x1=\"160\" y1=\"159\" x2=\"190\" y2=\"159\" stroke=\"var(--plate-line-soft)\"></line></g><g><rect x=\"40\" y=\"210\" width=\"80\" height=\"40\" rx=\"6\" stroke=\"var(--plate-ink)\" fill=\"var(--plate-bg)\"></rect><line x1=\"50\" y1=\"224\" x2=\"84\" y2=\"224\" stroke=\"var(--plate-line)\"></line><line x1=\"50\" y1=\"234\" x2=\"72\" y2=\"234\" stroke=\"var(--plate-line-soft)\"></line></g><g><rect x=\"280\" y=\"210\" width=\"80\" height=\"40\" rx=\"6\" stroke=\"var(--plate-ink)\" fill=\"var(--plate-bg)\"></rect><line x1=\"290\" y1=\"224\" x2=\"324\" y2=\"224\" stroke=\"var(--plate-line)\"></line><line x1=\"290\" y1=\"234\" x2=\"312\" y2=\"234\" stroke=\"var(--plate-line-soft)\"></line></g></g></svg></div></div>",
+  "nodes": "<div class=\"relative overflow-hidden plate\" style=\"--plate-bg:var(--color-paper);--plate-line:rgb(11 18 32 / .38);--plate-line-soft:rgb(11 18 32 / .09);--plate-ink:#0b1220;--plate-accent:#003b89;--plate-accent-soft:#dbe6f6;background:var(--plate-bg)\"><div class=\"absolute inset-0\"><svg viewBox=\"0 0 400 300\" preserveAspectRatio=\"xMidYMid slice\" class=\"absolute inset-0 h-full w-full\" role=\"img\" aria-label=\"Abstract technical line drawing\"><g fill=\"none\" stroke-width=\"1\"><line x1=\"111.7125568445772\" y1=\"96.31399808451533\" x2=\"149.45041693747044\" y2=\"48.01126146689057\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"111.7125568445772\" y1=\"96.31399808451533\" x2=\"65.23915375582874\" y2=\"81.29543406888843\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"111.7125568445772\" y1=\"96.31399808451533\" x2=\"152.16287557967007\" y2=\"115.22637253627181\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"111.7125568445772\" y1=\"96.31399808451533\" x2=\"163.42593385837972\" y2=\"144.93086842820048\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"111.7125568445772\" y1=\"96.31399808451533\" x2=\"133.28938427381217\" y2=\"60.08574916049838\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"111.7125568445772\" y1=\"96.31399808451533\" x2=\"40.83346457220614\" y2=\"81.44482037052512\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"149.45041693747044\" y1=\"48.01126146689057\" x2=\"65.23915375582874\" y2=\"81.29543406888843\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"149.45041693747044\" y1=\"48.01126146689057\" x2=\"152.16287557967007\" y2=\"115.22637253627181\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"149.45041693747044\" y1=\"48.01126146689057\" x2=\"133.28938427381217\" y2=\"60.08574916049838\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"149.45041693747044\" y1=\"48.01126146689057\" x2=\"225.89339707046747\" y2=\"42.01540986075997\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"273.17011014558375\" y1=\"233.19048603996634\" x2=\"206.23652270063758\" y2=\"184.03156908228993\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"273.17011014558375\" y1=\"233.19048603996634\" x2=\"304.29110853001475\" y2=\"204.83931781724095\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"273.17011014558375\" y1=\"233.19048603996634\" x2=\"285.27329336851835\" y2=\"255.11106619611382\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"58.94531698897481\" y1=\"202.2523652203381\" x2=\"73.11602943576872\" y2=\"205.87742378935218\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"58.94531698897481\" y1=\"202.2523652203381\" x2=\"126.13299648277462\" y2=\"239.1060714237392\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"65.23915375582874\" y1=\"81.29543406888843\" x2=\"152.16287557967007\" y2=\"115.22637253627181\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"65.23915375582874\" y1=\"81.29543406888843\" x2=\"133.28938427381217\" y2=\"60.08574916049838\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"65.23915375582874\" y1=\"81.29543406888843\" x2=\"40.83346457220614\" y2=\"81.44482037052512\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"297.82059248536825\" y1=\"94.91987178102136\" x2=\"257.27124884724617\" y2=\"125.8239340223372\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"297.82059248536825\" y1=\"94.91987178102136\" x2=\"292.77648696675897\" y2=\"38.63396840170026\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"297.82059248536825\" y1=\"94.91987178102136\" x2=\"225.89339707046747\" y2=\"42.01540986075997\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"297.82059248536825\" y1=\"94.91987178102136\" x2=\"358.87358001433313\" y2=\"41.31986020132899\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"297.82059248536825\" y1=\"94.91987178102136\" x2=\"322.2350458987057\" y2=\"72.3795204050839\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"152.16287557967007\" y1=\"115.22637253627181\" x2=\"206.23652270063758\" y2=\"184.03156908228993\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"152.16287557967007\" y1=\"115.22637253627181\" x2=\"163.42593385837972\" y2=\"144.93086842820048\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"152.16287557967007\" y1=\"115.22637253627181\" x2=\"133.28938427381217\" y2=\"60.08574916049838\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"206.23652270063758\" y1=\"184.03156908228993\" x2=\"163.42593385837972\" y2=\"144.93086842820048\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"206.23652270063758\" y1=\"184.03156908228993\" x2=\"257.27124884724617\" y2=\"125.8239340223372\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"206.23652270063758\" y1=\"184.03156908228993\" x2=\"152.90262621827424\" y2=\"251.76641201600432\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"206.23652270063758\" y1=\"184.03156908228993\" x2=\"153.19040171802044\" y2=\"216.12903440371156\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"163.42593385837972\" y1=\"144.93086842820048\" x2=\"133.28938427381217\" y2=\"60.08574916049838\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"163.42593385837972\" y1=\"144.93086842820048\" x2=\"153.19040171802044\" y2=\"216.12903440371156\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"257.27124884724617\" y1=\"125.8239340223372\" x2=\"292.77648696675897\" y2=\"38.63396840170026\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"257.27124884724617\" y1=\"125.8239340223372\" x2=\"225.89339707046747\" y2=\"42.01540986075997\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"257.27124884724617\" y1=\"125.8239340223372\" x2=\"304.29110853001475\" y2=\"204.83931781724095\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"257.27124884724617\" y1=\"125.8239340223372\" x2=\"322.2350458987057\" y2=\"72.3795204050839\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"73.11602943576872\" y1=\"205.87742378935218\" x2=\"152.90262621827424\" y2=\"251.76641201600432\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"73.11602943576872\" y1=\"205.87742378935218\" x2=\"153.19040171802044\" y2=\"216.12903440371156\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"73.11602943576872\" y1=\"205.87742378935218\" x2=\"126.13299648277462\" y2=\"239.1060714237392\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"292.77648696675897\" y1=\"38.63396840170026\" x2=\"225.89339707046747\" y2=\"42.01540986075997\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"292.77648696675897\" y1=\"38.63396840170026\" x2=\"358.87358001433313\" y2=\"41.31986020132899\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"292.77648696675897\" y1=\"38.63396840170026\" x2=\"322.2350458987057\" y2=\"72.3795204050839\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"133.28938427381217\" y1=\"60.08574916049838\" x2=\"225.89339707046747\" y2=\"42.01540986075997\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"133.28938427381217\" y1=\"60.08574916049838\" x2=\"40.83346457220614\" y2=\"81.44482037052512\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"152.90262621827424\" y1=\"251.76641201600432\" x2=\"153.19040171802044\" y2=\"216.12903440371156\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"152.90262621827424\" y1=\"251.76641201600432\" x2=\"126.13299648277462\" y2=\"239.1060714237392\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"304.29110853001475\" y1=\"204.83931781724095\" x2=\"285.27329336851835\" y2=\"255.11106619611382\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"358.87358001433313\" y1=\"41.31986020132899\" x2=\"322.2350458987057\" y2=\"72.3795204050839\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"153.19040171802044\" y1=\"216.12903440371156\" x2=\"126.13299648277462\" y2=\"239.1060714237392\" stroke=\"var(--plate-line-soft)\"></line><polyline points=\"58.94531698897481,202.2523652203381 163.42593385837972,144.93086842820048 152.90262621827424,251.76641201600432 297.82059248536825,94.91987178102136 322.2350458987057,72.3795204050839\" stroke=\"var(--plate-accent)\" stroke-width=\"1.4\" class=\"dash-flow\"></polyline><circle cx=\"111.7125568445772\" cy=\"96.31399808451533\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"149.45041693747044\" cy=\"48.01126146689057\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"273.17011014558375\" cy=\"233.19048603996634\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"58.94531698897481\" cy=\"202.2523652203381\" r=\"5\" fill=\"var(--plate-accent)\" stroke=\"var(--plate-accent)\"></circle><circle cx=\"65.23915375582874\" cy=\"81.29543406888843\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"297.82059248536825\" cy=\"94.91987178102136\" r=\"5\" fill=\"var(--plate-accent)\" stroke=\"var(--plate-accent)\"></circle><circle cx=\"152.16287557967007\" cy=\"115.22637253627181\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"206.23652270063758\" cy=\"184.03156908228993\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"163.42593385837972\" cy=\"144.93086842820048\" r=\"5\" fill=\"var(--plate-accent)\" stroke=\"var(--plate-accent)\"></circle><circle cx=\"257.27124884724617\" cy=\"125.8239340223372\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"73.11602943576872\" cy=\"205.87742378935218\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"292.77648696675897\" cy=\"38.63396840170026\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"133.28938427381217\" cy=\"60.08574916049838\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"225.89339707046747\" cy=\"42.01540986075997\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"152.90262621827424\" cy=\"251.76641201600432\" r=\"5\" fill=\"var(--plate-accent)\" stroke=\"var(--plate-accent)\"></circle><circle cx=\"304.29110853001475\" cy=\"204.83931781724095\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"358.87358001433313\" cy=\"41.31986020132899\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"153.19040171802044\" cy=\"216.12903440371156\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"40.83346457220614\" cy=\"81.44482037052512\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"322.2350458987057\" cy=\"72.3795204050839\" r=\"5\" fill=\"var(--plate-accent)\" stroke=\"var(--plate-accent)\"></circle><circle cx=\"126.13299648277462\" cy=\"239.1060714237392\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle><circle cx=\"285.27329336851835\" cy=\"255.11106619611382\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle></g></svg></div></div>",
+  "molecule": "<div class=\"relative overflow-hidden plate\" style=\"--plate-bg:var(--color-paper);--plate-line:rgb(11 18 32 / .38);--plate-line-soft:rgb(11 18 32 / .09);--plate-ink:#0b1220;--plate-accent:#003b89;--plate-accent-soft:#dbe6f6;background:var(--plate-bg)\"><div class=\"absolute inset-0\"><svg viewBox=\"0 0 400 300\" preserveAspectRatio=\"xMidYMid slice\" class=\"absolute inset-0 h-full w-full\" role=\"img\" aria-label=\"Abstract technical line drawing\"><g fill=\"none\" stroke-width=\"1\"><g stroke=\"var(--plate-line-soft)\" stroke-width=\"0.5\"><line x1=\"20\" y1=\"0\" x2=\"20\" y2=\"300\"></line><line x1=\"40\" y1=\"0\" x2=\"40\" y2=\"300\"></line><line x1=\"60\" y1=\"0\" x2=\"60\" y2=\"300\"></line><line x1=\"80\" y1=\"0\" x2=\"80\" y2=\"300\"></line><line x1=\"100\" y1=\"0\" x2=\"100\" y2=\"300\"></line><line x1=\"120\" y1=\"0\" x2=\"120\" y2=\"300\"></line><line x1=\"140\" y1=\"0\" x2=\"140\" y2=\"300\"></line><line x1=\"160\" y1=\"0\" x2=\"160\" y2=\"300\"></line><line x1=\"180\" y1=\"0\" x2=\"180\" y2=\"300\"></line><line x1=\"200\" y1=\"0\" x2=\"200\" y2=\"300\"></line><line x1=\"220\" y1=\"0\" x2=\"220\" y2=\"300\"></line><line x1=\"240\" y1=\"0\" x2=\"240\" y2=\"300\"></line><line x1=\"260\" y1=\"0\" x2=\"260\" y2=\"300\"></line><line x1=\"280\" y1=\"0\" x2=\"280\" y2=\"300\"></line><line x1=\"300\" y1=\"0\" x2=\"300\" y2=\"300\"></line><line x1=\"320\" y1=\"0\" x2=\"320\" y2=\"300\"></line><line x1=\"340\" y1=\"0\" x2=\"340\" y2=\"300\"></line><line x1=\"360\" y1=\"0\" x2=\"360\" y2=\"300\"></line><line x1=\"380\" y1=\"0\" x2=\"380\" y2=\"300\"></line><line x1=\"0\" y1=\"20\" x2=\"400\" y2=\"20\"></line><line x1=\"0\" y1=\"40\" x2=\"400\" y2=\"40\"></line><line x1=\"0\" y1=\"60\" x2=\"400\" y2=\"60\"></line><line x1=\"0\" y1=\"80\" x2=\"400\" y2=\"80\"></line><line x1=\"0\" y1=\"100\" x2=\"400\" y2=\"100\"></line><line x1=\"0\" y1=\"120\" x2=\"400\" y2=\"120\"></line><line x1=\"0\" y1=\"140\" x2=\"400\" y2=\"140\"></line><line x1=\"0\" y1=\"160\" x2=\"400\" y2=\"160\"></line><line x1=\"0\" y1=\"180\" x2=\"400\" y2=\"180\"></line><line x1=\"0\" y1=\"200\" x2=\"400\" y2=\"200\"></line><line x1=\"0\" y1=\"220\" x2=\"400\" y2=\"220\"></line><line x1=\"0\" y1=\"240\" x2=\"400\" y2=\"240\"></line><line x1=\"0\" y1=\"260\" x2=\"400\" y2=\"260\"></line><line x1=\"0\" y1=\"280\" x2=\"400\" y2=\"280\"></line></g><g transform=\"translate(22 32) scale(0.88)\"><polygon points=\"179.44486372867092,167 150,184 120.55513627132909,167 120.55513627132908,133 150,116 179.4448637286709,133\" stroke=\"var(--plate-ink)\" stroke-width=\"1.4\" fill=\"none\"></polygon><polygon points=\"238.33459118601274,167 208.88972745734182,184 179.4448637286709,167 179.4448637286709,133 208.88972745734182,116 238.33459118601272,133\" stroke=\"var(--plate-accent)\" stroke-width=\"1.4\" fill=\"var(--plate-accent-soft)\"></polygon><polygon points=\"267.77945491468364,116 238.33459118601274,133 208.88972745734185,116.00000000000001 208.88972745734182,82.00000000000001 238.33459118601274,65 267.77945491468364,81.99999999999999\" stroke=\"var(--plate-ink)\" stroke-width=\"1.4\" fill=\"none\"></polygon><circle cx=\"150\" cy=\"150\" r=\"18.700000000000003\" stroke=\"var(--plate-line)\"></circle><g><line x1=\"120.55513627132908\" y1=\"133\" x2=\"80.55513627132908\" y2=\"133\" stroke=\"var(--plate-ink)\" stroke-width=\"1.4\"></line><circle cx=\"80.55513627132908\" cy=\"133\" r=\"7\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle></g><g><line x1=\"150\" y1=\"184\" x2=\"132\" y2=\"218\" stroke=\"var(--plate-ink)\" stroke-width=\"1.4\"></line><circle cx=\"132\" cy=\"218\" r=\"7\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle></g><g><line x1=\"238.33459118601274\" y1=\"167\" x2=\"268.33459118601274\" y2=\"191\" stroke=\"var(--plate-ink)\" stroke-width=\"1.4\"></line><circle cx=\"268.33459118601274\" cy=\"191\" r=\"7\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-accent)\"></circle></g><g><line x1=\"267.77945491468364\" y1=\"81.99999999999999\" x2=\"289.77945491468364\" y2=\"49.999999999999986\" stroke=\"var(--plate-ink)\" stroke-width=\"1.4\"></line><circle cx=\"289.77945491468364\" cy=\"49.999999999999986\" r=\"7\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-line)\"></circle></g><circle cx=\"179.4448637286709\" cy=\"167\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-ink)\"></circle><circle cx=\"150\" cy=\"184\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-ink)\"></circle><circle cx=\"120.55513627132909\" cy=\"167\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-ink)\"></circle><circle cx=\"120.55513627132908\" cy=\"133\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-ink)\"></circle><circle cx=\"150\" cy=\"116\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-ink)\"></circle><circle cx=\"179.4448637286709\" cy=\"133\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-ink)\"></circle><circle cx=\"238.33459118601274\" cy=\"167\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-ink)\"></circle><circle cx=\"208.88972745734182\" cy=\"184\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-ink)\"></circle><circle cx=\"208.88972745734185\" cy=\"116.00000000000001\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-ink)\"></circle><circle cx=\"238.33459118601274\" cy=\"133\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-ink)\"></circle><circle cx=\"267.77945491468364\" cy=\"116\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-ink)\"></circle><circle cx=\"208.88972745734182\" cy=\"82.00000000000001\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-ink)\"></circle><circle cx=\"238.33459118601274\" cy=\"65\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-ink)\"></circle><circle cx=\"267.77945491468364\" cy=\"81.99999999999999\" r=\"3\" fill=\"var(--plate-bg)\" stroke=\"var(--plate-ink)\"></circle><ellipse cx=\"205\" cy=\"140\" rx=\"150\" ry=\"95\" stroke=\"var(--plate-line-soft)\" stroke-dasharray=\"3 5\"></ellipse></g></g></svg></div></div>",
+  "architecture": "<div class=\"relative overflow-hidden plate\" style=\"--plate-bg:var(--color-paper);--plate-line:rgb(11 18 32 / .38);--plate-line-soft:rgb(11 18 32 / .09);--plate-ink:#0b1220;--plate-accent:#003b89;--plate-accent-soft:#dbe6f6;background:var(--plate-bg)\"><div class=\"absolute inset-0\"><svg viewBox=\"0 0 400 300\" preserveAspectRatio=\"xMidYMid slice\" class=\"absolute inset-0 h-full w-full\" role=\"img\" aria-label=\"Abstract technical line drawing\"><g fill=\"none\" stroke-width=\"1\"><line x1=\"200\" y1=\"105\" x2=\"26\" y2=\"205\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"200\" y1=\"105\" x2=\"374\" y2=\"205\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"217.4\" y1=\"115\" x2=\"43.400000000000006\" y2=\"215\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"182.6\" y1=\"115\" x2=\"356.6\" y2=\"215\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"234.8\" y1=\"125\" x2=\"60.80000000000001\" y2=\"225\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"165.2\" y1=\"125\" x2=\"339.2\" y2=\"225\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"252.2\" y1=\"135\" x2=\"78.2\" y2=\"235\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"147.8\" y1=\"135\" x2=\"321.8\" y2=\"235\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"269.6\" y1=\"145\" x2=\"95.6\" y2=\"245\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"130.4\" y1=\"145\" x2=\"304.4\" y2=\"245\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"287\" y1=\"155\" x2=\"113\" y2=\"255\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"113\" y1=\"155\" x2=\"287\" y2=\"255\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"304.4\" y1=\"165\" x2=\"130.4\" y2=\"265\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"95.6\" y1=\"165\" x2=\"269.6\" y2=\"265\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"321.8\" y1=\"175\" x2=\"147.8\" y2=\"275\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"78.2\" y1=\"175\" x2=\"252.2\" y2=\"275\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"339.2\" y1=\"185\" x2=\"165.2\" y2=\"285\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"60.80000000000001\" y1=\"185\" x2=\"234.8\" y2=\"285\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"356.6\" y1=\"195\" x2=\"182.6\" y2=\"295\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"43.400000000000006\" y1=\"195\" x2=\"217.4\" y2=\"295\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"374\" y1=\"205\" x2=\"200\" y2=\"305\" stroke=\"var(--plate-line-soft)\"></line><line x1=\"26\" y1=\"205\" x2=\"200\" y2=\"305\" stroke=\"var(--plate-line-soft)\"></line><g><polygon points=\"200,5 243.5,30 200,55 156.5,30\" fill=\"var(--plate-accent-soft)\" stroke=\"none\"></polygon><polyline points=\"243.5,152 200,177 156.5,152\" stroke=\"var(--plate-line-soft)\"></polyline><polyline points=\"243.5,134 200,159 156.5,134\" stroke=\"var(--plate-line-soft)\"></polyline><polyline points=\"243.5,116 200,141 156.5,116\" stroke=\"var(--plate-line-soft)\"></polyline><polyline points=\"243.5,98 200,123 156.5,98\" stroke=\"var(--plate-line-soft)\"></polyline><polyline points=\"243.5,80 200,105 156.5,80\" stroke=\"var(--plate-line-soft)\"></polyline><polyline points=\"243.5,62 200,87 156.5,62\" stroke=\"var(--plate-line-soft)\"></polyline><polyline points=\"243.5,44 200,69 156.5,44\" stroke=\"var(--plate-line-soft)\"></polyline><line x1=\"200\" y1=\"145\" x2=\"243.5\" y2=\"170\" stroke=\"var(--plate-ink)\"></line><line x1=\"243.5\" y1=\"170\" x2=\"200\" y2=\"195\" stroke=\"var(--plate-ink)\"></line><line x1=\"200\" y1=\"195\" x2=\"156.5\" y2=\"170\" stroke=\"var(--plate-ink)\"></line><line x1=\"156.5\" y1=\"170\" x2=\"200\" y2=\"145\" stroke=\"var(--plate-ink)\"></line><line x1=\"200\" y1=\"5\" x2=\"243.5\" y2=\"30\" stroke=\"var(--plate-accent)\"></line><line x1=\"243.5\" y1=\"30\" x2=\"200\" y2=\"55\" stroke=\"var(--plate-accent)\"></line><line x1=\"200\" y1=\"55\" x2=\"156.5\" y2=\"30\" stroke=\"var(--plate-accent)\"></line><line x1=\"156.5\" y1=\"30\" x2=\"200\" y2=\"5\" stroke=\"var(--plate-accent)\"></line><line x1=\"200\" y1=\"145\" x2=\"200\" y2=\"5\" stroke=\"var(--plate-ink)\"></line><line x1=\"243.5\" y1=\"170\" x2=\"243.5\" y2=\"30\" stroke=\"var(--plate-ink)\"></line><line x1=\"200\" y1=\"195\" x2=\"200\" y2=\"55\" stroke=\"var(--plate-ink)\"></line><line x1=\"156.5\" y1=\"170\" x2=\"156.5\" y2=\"30\" stroke=\"var(--plate-ink)\"></line></g><g><polygon points=\"243.5,130 304.4,165 269.6,185 208.7,150\" fill=\"var(--plate-bg)\" stroke=\"none\"></polygon><polyline points=\"304.4,207 269.6,227 208.7,192\" stroke=\"var(--plate-line-soft)\"></polyline><polyline points=\"304.4,189 269.6,209 208.7,174\" stroke=\"var(--plate-line-soft)\"></polyline><polyline points=\"304.4,171 269.6,191 208.7,156\" stroke=\"var(--plate-line-soft)\"></polyline><line x1=\"243.5\" y1=\"190\" x2=\"304.4\" y2=\"225\" stroke=\"var(--plate-ink)\"></line><line x1=\"304.4\" y1=\"225\" x2=\"269.6\" y2=\"245\" stroke=\"var(--plate-ink)\"></line><line x1=\"269.6\" y1=\"245\" x2=\"208.7\" y2=\"210\" stroke=\"var(--plate-ink)\"></line><line x1=\"208.7\" y1=\"210\" x2=\"243.5\" y2=\"190\" stroke=\"var(--plate-ink)\"></line><line x1=\"243.5\" y1=\"130\" x2=\"304.4\" y2=\"165\" stroke=\"var(--plate-ink)\"></line><line x1=\"304.4\" y1=\"165\" x2=\"269.6\" y2=\"185\" stroke=\"var(--plate-ink)\"></line><line x1=\"269.6\" y1=\"185\" x2=\"208.7\" y2=\"150\" stroke=\"var(--plate-ink)\"></line><line x1=\"208.7\" y1=\"150\" x2=\"243.5\" y2=\"130\" stroke=\"var(--plate-ink)\"></line><line x1=\"243.5\" y1=\"190\" x2=\"243.5\" y2=\"130\" stroke=\"var(--plate-ink)\"></line><line x1=\"304.4\" y1=\"225\" x2=\"304.4\" y2=\"165\" stroke=\"var(--plate-ink)\"></line><line x1=\"269.6\" y1=\"245\" x2=\"269.6\" y2=\"185\" stroke=\"var(--plate-ink)\"></line><line x1=\"208.7\" y1=\"210\" x2=\"208.7\" y2=\"150\" stroke=\"var(--plate-ink)\"></line></g><polyline points=\"69.5,190 139.1,230 243.5,170\" stroke=\"var(--plate-accent)\" class=\"dash-flow\"></polyline><circle cx=\"69.5\" cy=\"190\" r=\"4\" fill=\"var(--plate-accent)\"></circle></g></svg></div></div>",
+  "printing": "<div class=\"relative overflow-hidden plate\" style=\"--plate-bg:var(--color-paper);--plate-line:rgb(11 18 32 / .38);--plate-line-soft:rgb(11 18 32 / .09);--plate-ink:#0b1220;--plate-accent:#003b89;--plate-accent-soft:#dbe6f6;background:var(--plate-bg)\"><div class=\"absolute inset-0\"><svg viewBox=\"0 0 400 300\" preserveAspectRatio=\"xMidYMid slice\" class=\"absolute inset-0 h-full w-full\" role=\"img\" aria-label=\"Abstract technical line drawing\"><g fill=\"none\" stroke-width=\"1\"><g stroke=\"var(--plate-line-soft)\" stroke-width=\"0.5\"><line x1=\"20\" y1=\"0\" x2=\"20\" y2=\"300\"></line><line x1=\"40\" y1=\"0\" x2=\"40\" y2=\"300\"></line><line x1=\"60\" y1=\"0\" x2=\"60\" y2=\"300\"></line><line x1=\"80\" y1=\"0\" x2=\"80\" y2=\"300\"></line><line x1=\"100\" y1=\"0\" x2=\"100\" y2=\"300\"></line><line x1=\"120\" y1=\"0\" x2=\"120\" y2=\"300\"></line><line x1=\"140\" y1=\"0\" x2=\"140\" y2=\"300\"></line><line x1=\"160\" y1=\"0\" x2=\"160\" y2=\"300\"></line><line x1=\"180\" y1=\"0\" x2=\"180\" y2=\"300\"></line><line x1=\"200\" y1=\"0\" x2=\"200\" y2=\"300\"></line><line x1=\"220\" y1=\"0\" x2=\"220\" y2=\"300\"></line><line x1=\"240\" y1=\"0\" x2=\"240\" y2=\"300\"></line><line x1=\"260\" y1=\"0\" x2=\"260\" y2=\"300\"></line><line x1=\"280\" y1=\"0\" x2=\"280\" y2=\"300\"></line><line x1=\"300\" y1=\"0\" x2=\"300\" y2=\"300\"></line><line x1=\"320\" y1=\"0\" x2=\"320\" y2=\"300\"></line><line x1=\"340\" y1=\"0\" x2=\"340\" y2=\"300\"></line><line x1=\"360\" y1=\"0\" x2=\"360\" y2=\"300\"></line><line x1=\"380\" y1=\"0\" x2=\"380\" y2=\"300\"></line><line x1=\"0\" y1=\"20\" x2=\"400\" y2=\"20\"></line><line x1=\"0\" y1=\"40\" x2=\"400\" y2=\"40\"></line><line x1=\"0\" y1=\"60\" x2=\"400\" y2=\"60\"></line><line x1=\"0\" y1=\"80\" x2=\"400\" y2=\"80\"></line><line x1=\"0\" y1=\"100\" x2=\"400\" y2=\"100\"></line><line x1=\"0\" y1=\"120\" x2=\"400\" y2=\"120\"></line><line x1=\"0\" y1=\"140\" x2=\"400\" y2=\"140\"></line><line x1=\"0\" y1=\"160\" x2=\"400\" y2=\"160\"></line><line x1=\"0\" y1=\"180\" x2=\"400\" y2=\"180\"></line><line x1=\"0\" y1=\"200\" x2=\"400\" y2=\"200\"></line><line x1=\"0\" y1=\"220\" x2=\"400\" y2=\"220\"></line><line x1=\"0\" y1=\"240\" x2=\"400\" y2=\"240\"></line><line x1=\"0\" y1=\"260\" x2=\"400\" y2=\"260\"></line><line x1=\"0\" y1=\"280\" x2=\"400\" y2=\"280\"></line></g><g transform=\"translate(50 50) scale(0.75)\"><line x1=\"20\" y1=\"254\" x2=\"380\" y2=\"254\" stroke=\"var(--plate-line)\" stroke-width=\"1.5\"></line><path d=\"M79 136 L200 82 L321 136\" stroke=\"var(--plate-line)\" stroke-dasharray=\"4 5\"></path><line x1=\"85\" y1=\"246.5\" x2=\"228\" y2=\"246.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"262\" y1=\"246.5\" x2=\"315\" y2=\"246.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"239.5\" x2=\"228\" y2=\"239.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"262\" y1=\"239.5\" x2=\"315\" y2=\"239.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"232.5\" x2=\"228\" y2=\"232.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"262\" y1=\"232.5\" x2=\"315\" y2=\"232.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"225.5\" x2=\"228\" y2=\"225.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"262\" y1=\"225.5\" x2=\"315\" y2=\"225.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"218.5\" x2=\"228\" y2=\"218.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"262\" y1=\"218.5\" x2=\"315\" y2=\"218.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"211.5\" x2=\"135\" y2=\"211.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"180\" y1=\"211.5\" x2=\"228\" y2=\"211.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"262\" y1=\"211.5\" x2=\"315\" y2=\"211.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"204.5\" x2=\"135\" y2=\"204.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"180\" y1=\"204.5\" x2=\"228\" y2=\"204.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"262\" y1=\"204.5\" x2=\"315\" y2=\"204.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"197.5\" x2=\"135\" y2=\"197.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"180\" y1=\"197.5\" x2=\"228\" y2=\"197.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"262\" y1=\"197.5\" x2=\"315\" y2=\"197.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"190.5\" x2=\"135\" y2=\"190.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"180\" y1=\"190.5\" x2=\"228\" y2=\"190.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"262\" y1=\"190.5\" x2=\"315\" y2=\"190.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"183.5\" x2=\"135\" y2=\"183.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"180\" y1=\"183.5\" x2=\"315\" y2=\"183.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"176.5\" x2=\"135\" y2=\"176.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"180\" y1=\"176.5\" x2=\"315\" y2=\"176.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"169.5\" x2=\"315\" y2=\"169.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"162.5\" x2=\"315\" y2=\"162.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"155.5\" x2=\"315\" y2=\"155.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"148.5\" x2=\"315\" y2=\"148.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"141.5\" x2=\"315\" y2=\"141.5\" stroke=\"var(--plate-ink)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><line x1=\"85\" y1=\"137.5\" x2=\"236\" y2=\"137.5\" stroke=\"var(--plate-accent)\" stroke-width=\"4.2\" stroke-linecap=\"round\"></line><g stroke=\"var(--plate-ink)\" stroke-width=\"2\"><line x1=\"55\" y1=\"254\" x2=\"55\" y2=\"52\"></line><line x1=\"345\" y1=\"254\" x2=\"345\" y2=\"52\"></line><line x1=\"45\" y1=\"52\" x2=\"355\" y2=\"52\"></line><rect x=\"222\" y=\"46\" width=\"28\" height=\"14\" fill=\"var(--plate-bg)\"></rect><line x1=\"236\" y1=\"60\" x2=\"236\" y2=\"125.5\"></line></g><path d=\"M229 125.5 h14 l-5 8 h-4 z\" fill=\"var(--plate-accent)\" stroke=\"var(--plate-accent)\"></path><line x1=\"256\" y1=\"53\" x2=\"330\" y2=\"53\" stroke=\"var(--plate-accent)\" class=\"dash-flow\"></line><g stroke=\"var(--plate-accent)\"><line x1=\"364\" y1=\"137.5\" x2=\"364\" y2=\"250\"></line><line x1=\"358\" y1=\"137.5\" x2=\"370\" y2=\"137.5\"></line><line x1=\"358\" y1=\"250\" x2=\"370\" y2=\"250\"></line></g></g></g></svg></div></div>",
+  "turnaround": "<div class=\"relative overflow-hidden plate\" style=\"--plate-bg:var(--color-paper);--plate-line:rgb(11 18 32 / .38);--plate-line-soft:rgb(11 18 32 / .09);--plate-ink:#0b1220;--plate-accent:#003b89;--plate-accent-soft:#dbe6f6;background:var(--plate-bg)\"><div class=\"absolute inset-0\"><svg viewBox=\"0 0 400 300\" preserveAspectRatio=\"xMidYMid slice\" class=\"absolute inset-0 h-full w-full\" role=\"img\" aria-label=\"Abstract technical line drawing\"><g fill=\"none\" stroke-width=\"1\"><g stroke=\"var(--plate-line-soft)\" stroke-width=\"0.5\"><line x1=\"20\" y1=\"0\" x2=\"20\" y2=\"300\"></line><line x1=\"40\" y1=\"0\" x2=\"40\" y2=\"300\"></line><line x1=\"60\" y1=\"0\" x2=\"60\" y2=\"300\"></line><line x1=\"80\" y1=\"0\" x2=\"80\" y2=\"300\"></line><line x1=\"100\" y1=\"0\" x2=\"100\" y2=\"300\"></line><line x1=\"120\" y1=\"0\" x2=\"120\" y2=\"300\"></line><line x1=\"140\" y1=\"0\" x2=\"140\" y2=\"300\"></line><line x1=\"160\" y1=\"0\" x2=\"160\" y2=\"300\"></line><line x1=\"180\" y1=\"0\" x2=\"180\" y2=\"300\"></line><line x1=\"200\" y1=\"0\" x2=\"200\" y2=\"300\"></line><line x1=\"220\" y1=\"0\" x2=\"220\" y2=\"300\"></line><line x1=\"240\" y1=\"0\" x2=\"240\" y2=\"300\"></line><line x1=\"260\" y1=\"0\" x2=\"260\" y2=\"300\"></line><line x1=\"280\" y1=\"0\" x2=\"280\" y2=\"300\"></line><line x1=\"300\" y1=\"0\" x2=\"300\" y2=\"300\"></line><line x1=\"320\" y1=\"0\" x2=\"320\" y2=\"300\"></line><line x1=\"340\" y1=\"0\" x2=\"340\" y2=\"300\"></line><line x1=\"360\" y1=\"0\" x2=\"360\" y2=\"300\"></line><line x1=\"380\" y1=\"0\" x2=\"380\" y2=\"300\"></line><line x1=\"0\" y1=\"20\" x2=\"400\" y2=\"20\"></line><line x1=\"0\" y1=\"40\" x2=\"400\" y2=\"40\"></line><line x1=\"0\" y1=\"60\" x2=\"400\" y2=\"60\"></line><line x1=\"0\" y1=\"80\" x2=\"400\" y2=\"80\"></line><line x1=\"0\" y1=\"100\" x2=\"400\" y2=\"100\"></line><line x1=\"0\" y1=\"120\" x2=\"400\" y2=\"120\"></line><line x1=\"0\" y1=\"140\" x2=\"400\" y2=\"140\"></line><line x1=\"0\" y1=\"160\" x2=\"400\" y2=\"160\"></line><line x1=\"0\" y1=\"180\" x2=\"400\" y2=\"180\"></line><line x1=\"0\" y1=\"200\" x2=\"400\" y2=\"200\"></line><line x1=\"0\" y1=\"220\" x2=\"400\" y2=\"220\"></line><line x1=\"0\" y1=\"240\" x2=\"400\" y2=\"240\"></line><line x1=\"0\" y1=\"260\" x2=\"400\" y2=\"260\"></line><line x1=\"0\" y1=\"280\" x2=\"400\" y2=\"280\"></line></g><g transform=\"translate(56 43) scale(0.72)\"><g stroke=\"var(--plate-line)\" stroke-dasharray=\"3 5\"><line x1=\"20\" y1=\"62\" x2=\"380\" y2=\"62\"></line><line x1=\"20\" y1=\"112\" x2=\"380\" y2=\"112\"></line><line x1=\"20\" y1=\"172\" x2=\"380\" y2=\"172\"></line><line x1=\"20\" y1=\"236\" x2=\"380\" y2=\"236\"></line></g><g stroke=\"var(--plate-accent)\" stroke-width=\"1\"><line x1=\"30\" y1=\"62\" x2=\"30\" y2=\"236\"></line><line x1=\"24\" y1=\"62\" x2=\"36\" y2=\"62\"></line><line x1=\"24\" y1=\"236\" x2=\"36\" y2=\"236\"></line></g><g stroke=\"var(--plate-ink)\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"110\" cy=\"88\" r=\"26\" fill=\"var(--plate-bg)\"></circle><path d=\"M100 64 q10 -14 20 0\"></path><circle cx=\"102\" cy=\"86\" r=\"3.4\" fill=\"var(--plate-ink)\" stroke=\"none\"></circle><circle cx=\"118\" cy=\"86\" r=\"3.4\" fill=\"var(--plate-ink)\" stroke=\"none\"></circle><path d=\"M104 99 q6 5 12 0\"></path><path d=\"M92 120 q18 -10 36 0 l4 50 h-44 z\" fill=\"var(--plate-bg)\"></path><path d=\"M92 126 l-14 30 M128 126 l14 30\"></path><path d=\"M100 170 v62 h-8 M120 170 v62 h8\"></path></g><g stroke=\"var(--plate-ink)\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"210\" cy=\"88\" r=\"26\" fill=\"var(--plate-bg)\"></circle><path d=\"M204 63 q8 -14 20 -4\"></path><circle cx=\"210\" cy=\"86\" r=\"3.4\" fill=\"var(--plate-ink)\" stroke=\"none\"></circle><circle cx=\"223\" cy=\"86\" r=\"3.4\" fill=\"var(--plate-ink)\" stroke=\"none\"></circle><path d=\"M210 99 q6 5 12 0\"></path><path d=\"M192 120 q18 -10 36 0 l4 50 h-44 z\" fill=\"var(--plate-bg)\"></path><path d=\"M192 126 l-14 30 M228 126 l14 30\"></path><path d=\"M200 170 v62 h-8 M220 170 v62 h8\"></path></g><g stroke=\"var(--plate-ink)\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"310\" cy=\"88\" r=\"26\" fill=\"var(--plate-bg)\"></circle><path d=\"M304 63 q8 -14 20 -4\"></path><circle cx=\"322\" cy=\"86\" r=\"3.4\" fill=\"var(--plate-ink)\" stroke=\"none\"></circle><path d=\"M322 98 q8 2 12 -2\"></path><path d=\"M297 120 q13 -10 26 0 l4 50 h-34 z\" fill=\"var(--plate-bg)\"></path><path d=\"M310 126 l10 32\"></path><path d=\"M304 170 v62 h12 M316 170 v62 h12\"></path></g><text x=\"110\" y=\"262\" text-anchor=\"middle\" fill=\"var(--plate-accent)\" style=\"font:10px var(--font-mono);letter-spacing:0.12em;text-transform:uppercase\">front</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"var(--plate-accent)\" style=\"font:10px var(--font-mono);letter-spacing:0.12em;text-transform:uppercase\">3/4</text><text x=\"310\" y=\"262\" text-anchor=\"middle\" fill=\"var(--plate-accent)\" style=\"font:10px var(--font-mono);letter-spacing:0.12em;text-transform:uppercase\">side</text></g></g></svg></div></div>"
+ }
+}
