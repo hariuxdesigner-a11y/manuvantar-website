@@ -46,11 +46,11 @@ export function CapabilityExplorer({ initial = "engineering-manufacturing" as In
                 const svc = getService(s)!;
                 const c = links.find((l) => l.service === s);
                 return (
-                  <li key={s} className={`transition-opacity duration-500 ${c ? "opacity-100" : "opacity-30"}`}>
+                  <li key={s} className={`transition-opacity duration-500 ${c ? "" : "text-muted"}`}>
                     <Link href={`/services/${s}`} className="group flex items-start gap-3">
                       <span className={`mt-2 size-2 shrink-0 rounded-full transition-colors duration-500 ${c ? "bg-accent" : "border border-line-strong"}`} aria-hidden />
                       <span>
-                        <span className="block font-medium tracking-tight group-hover:text-accent">{svc.shortName}</span>
+                        <span className={`block tracking-tight group-hover:text-accent ${c ? "font-medium" : ""}`}>{svc.shortName}{!c && <span className="sr-only"> (not typically used in this sector)</span>}</span>
                         <AnimatePresence mode="wait" initial={false}>
                           {c && (
                             <motion.span

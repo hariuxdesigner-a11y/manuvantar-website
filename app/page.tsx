@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Play, MessageCircle } from "lucide-react";
 import { HeroCanvas } from "@/components/HeroCanvas";
 import { Plate } from "@/components/Plate";
 import { Reveal, LineReveal } from "@/components/Reveal";
@@ -11,7 +11,8 @@ import { ScrollMarquee } from "@/components/ScrollMarquee";
 import { CountUp } from "@/components/CountUp";
 import { Parallax } from "@/components/Parallax";
 import { ProcessLine } from "@/components/ProcessLine";
-import { groups, industries, services, connections, servicesInGroup, featuredConnections, industriesForService } from "@/lib/content";
+import { VideoShowcase } from "@/components/VideoShowcase";
+import { groups, industries, services, servicesInGroup, featuredConnections, industriesForService, orderedServices, getGroup } from "@/lib/content";
 import { publishedProjects } from "@/content/work";
 import { articles } from "@/content/insights";
 import { pageMetadata } from "@/lib/seo";
@@ -32,7 +33,9 @@ const approach = [
 ];
 
 export default function Home() {
-  const featured = featuredConnections();
+  const featured = featuredConnections().slice(0, 3);
+  const withVideo = orderedServices().filter((s) => s.video);
+  const showcase = withVideo.map((s) => ({ slug: s.slug, name: s.shortName, group: `${getGroup(s.group).index} / ${getGroup(s.group).verb}`, video: s.video! }));
   return (
     <>
       {/* ── HERO */}
@@ -51,12 +54,18 @@ export default function Home() {
               accentLast
             />
             <div className="grid-12 mt-10 gap-y-8 md:mt-14">
-              <Reveal className="col-span-12 md:col-span-6 lg:col-span-5" delay={0.35}>
+              <div className="col-span-12 md:col-span-6 lg:col-span-5">
                 <p className="t-lead text-ink-2">
                   Manuvantar Technologies brings together digital solutions, engineering expertise, visualisation and intelligent technologies to help businesses develop products, communicate ideas and transform the way they work.
                 </p>
-              </Reveal>
-              <Reveal className="col-span-12 flex flex-wrap items-end gap-3 md:col-span-6 md:justify-end lg:col-span-7" delay={0.45}>
+                <a href="#see-it" className="group mt-6 inline-flex items-center gap-3 text-sm font-medium text-accent">
+                  <span className="grid size-9 place-items-center rounded-full border border-accent transition-colors duration-300 group-hover:bg-accent group-hover:text-paper">
+                    <Play size={14} className="ml-0.5 fill-current" />
+                  </span>
+                  <span className="ulink">See any service explained in a minute</span>
+                </a>
+              </div>
+              <Reveal className="col-span-12 flex flex-wrap items-end gap-3 md:col-span-6 md:justify-end lg:col-span-7" delay={0.15}>
                 <Link href="/services" className="btn btn-ink">Explore Our Services <ArrowRight size={16} className="arrow" /></Link>
                 <Link href="/contact" className="btn btn-line">Discuss Your Project</Link>
                 <a href="#what-we-do-h" className="group relative ml-2 hidden size-28 place-items-center lg:grid" aria-label="Scroll to services">
@@ -112,8 +121,8 @@ export default function Home() {
           {[
             { n: groups.length, l: "Capability groups", s: "Communicate · Visualise · Engineer · Build · Construct" },
             { n: services.length, l: "Integrated services", s: "From branding to digital twins" },
-            { n: industries.length, l: "Industries served", s: "From pharma to aviation" },
-            { n: connections.length, l: "Documented use cases", s: "Where a service meets an industry" },
+            { n: industries.length, l: "Industries covered", s: "From pharma to aviation" },
+            { n: withVideo.length, l: "One-minute explainers", s: "One for every service, with captions" },
           ].map((f, i) => (
             <Reveal key={f.l} delay={i * 0.08} className={`border-line py-8 pr-4 ${i % 2 ? "pl-4 md:pl-6" : ""} ${i > 0 ? "md:border-l md:pl-6" : ""} ${i === 1 ? "border-l" : ""} ${i === 3 ? "border-l" : ""} ${i > 1 ? "border-t md:border-t-0" : ""}`}>
               <dt className="sr-only">{f.l}</dt>
@@ -173,7 +182,14 @@ export default function Home() {
                             <div className="col-span-12 md:col-span-7">
                               <h4 className="t-h3 transition-colors duration-300 group-hover:text-accent">{s.name}</h4>
                               <p className="mt-3 max-w-lg text-ink-2">{s.card}</p>
-                              <p className="t-label mt-4 text-muted">Applied in {count} industries</p>
+                              <p className="t-label mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-muted">
+                                <span>Applied in {count} industries</span>
+                                {s.video && (
+                                  <span className="inline-flex items-center gap-1.5 text-accent">
+                                    <Play size={10} className="fill-current" aria-hidden /> {s.video.durationLabel} explainer
+                                  </span>
+                                )}
+                              </p>
                             </div>
                             <div className="col-span-12 md:col-span-5">
                               <div className="relative">
@@ -194,6 +210,27 @@ export default function Home() {
               </div>
             );
           })}
+        </div>
+      </section>
+
+      {/* ── SEE IT IN A MINUTE: every service, explained on video */}
+      <section id="see-it" className="scroll-mt-16 border-t border-line" aria-labelledby="see-it-h">
+        <div className="shell py-24 md:py-32">
+          <div className="grid-12 gap-y-6">
+            <p className="t-label col-span-12 flex items-center gap-2 text-muted md:col-span-3">
+              <span className="inline-block size-1.5 rounded-full bg-accent" aria-hidden />
+              Watch
+            </p>
+            <div className="col-span-12 md:col-span-9">
+              <h2 id="see-it-h" className="t-h1">See it in a minute.</h2>
+              <p className="t-lead mt-6 max-w-2xl text-ink-2">
+                Every service has a short explainer with captions. Pick one and watch it here, then explore the full page.
+              </p>
+            </div>
+          </div>
+          <div className="mt-14">
+            <VideoShowcase items={showcase} />
+          </div>
         </div>
       </section>
 
@@ -253,6 +290,15 @@ export default function Home() {
               </Link>
             </li>
           ))}
+          <li className="col-span-1 bg-accent text-paper md:col-span-1">
+            <Link href="/contact" className="group flex h-full flex-col justify-between gap-10 p-5">
+              <MessageCircle size={18} className="text-sky" aria-hidden />
+              <span className="text-lg leading-tight tracking-tight">
+                Don&apos;t see your sector?{" "}
+                <span className="inline-flex items-center gap-1 text-sky group-hover:text-paper">Ask us <ArrowRight size={14} className="arrow" /></span>
+              </span>
+            </Link>
+          </li>
         </ul>
       </section>
 
@@ -268,7 +314,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── OUR WORK */}
+      {/* ── OUR WORK (appears once case studies are published) */}
+      {publishedProjects.length > 0 && (
       <section className="shell py-24 md:py-36" aria-labelledby="work-h">
         <SectionHead
           label="Our work"
@@ -290,17 +337,9 @@ export default function Home() {
               </li>
             ))}
           </ul>
-        ) : (
-          <div className="mt-16 grid-12 gap-y-8">
-            <p className="col-span-12 text-ink-2 md:col-span-6 md:col-start-4">
-              We publish case studies here as clients approve them. In the meantime, each capability page explains what we deliver, how it is applied in your industry and what to expect from the process.
-            </p>
-            <div className="col-span-12 md:col-span-3 md:col-start-10 md:justify-self-end">
-              <Link href="/work" className="btn btn-line">View our work <ArrowRight size={16} className="arrow" /></Link>
-            </div>
-          </div>
-        )}
+        ) : null}
       </section>
+      )}
 
       {/* ── INSIGHTS */}
       <section className="border-t border-line" aria-labelledby="insights-h">

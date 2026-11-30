@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ServiceVideoPlayer } from "@/components/ServiceVideoPlayer";
 import { notFound } from "next/navigation";
 import { Breadcrumbs, CtaBand } from "@/components/ui";
 import { JsonLd } from "@/components/JsonLd";
@@ -33,7 +34,7 @@ export default async function ArticlePage({ params }: Props) {
           <h1 className="t-h1 col-span-12 lg:col-span-10">{a.title}</h1>
           <p className="t-lead col-span-12 text-ink-2 lg:col-span-7">{a.description}</p>
           <p className="t-label col-span-12 text-muted">
-            <time dateTime={a.date}>{new Date(a.date).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</time> · {a.readingMinutes} min read
+            By the Manuvantar Technologies team · <time dateTime={a.date}>{new Date(a.date).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</time> · {a.readingMinutes} min read
           </p>
         </header>
         <div className="grid-12 mt-16 gap-y-12 border-t border-line pt-8">
@@ -59,6 +60,15 @@ export default async function ArticlePage({ params }: Props) {
                 <ul key={i}>{b.items.map((it) => <li key={it}>{it}</li>)}</ul>
               ),
             )}
+            {(() => {
+              const rel = a.services.map((x) => getService(x)).find((x) => x?.video);
+              return rel?.video ? (
+                <div className="not-prose mt-16 border-t border-line pt-8">
+                  <p className="t-label mb-4 text-muted">Watch: {rel.name} in {rel.video.durationLabel}</p>
+                  <ServiceVideoPlayer video={rel.video} showTranscript={false} label="Watch the explainer" />
+                </div>
+              ) : null;
+            })()}
           </div>
         </div>
       </article>

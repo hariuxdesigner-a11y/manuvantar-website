@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Play } from "lucide-react";
 import { Plate } from "@/components/Plate";
 import { Reveal } from "@/components/Reveal";
 import { Breadcrumbs, SectionHead, CtaBand } from "@/components/ui";
@@ -61,7 +61,14 @@ export default function ServicesPage() {
               {servicesInGroup(g.id).map((s, i) => (
                 <Reveal as="li" key={s.slug} delay={i * 0.06}>
                   <Link href={`/services/${s.slug}`} className="group flex h-full flex-col">
-                    <Plate visual={s.visual} tone={gi % 2 ? "paper" : "light"} className="aspect-[4/3] w-full" alt="" />
+                    <div className="relative">
+                      <Plate visual={s.visual} tone={gi % 2 ? "paper" : "light"} className="aspect-[4/3] w-full" alt="" />
+                      {s.video && (
+                        <span className="t-label absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-night/90 px-3 py-1.5 text-paper">
+                          <Play size={10} className="fill-current" aria-hidden /> {s.video.durationLabel} explainer
+                        </span>
+                      )}
+                    </div>
                     <div className="flex flex-1 flex-col border-b border-line py-5">
                       <h3 className="text-xl leading-tight tracking-tight group-hover:text-accent">{s.name}</h3>
                       <p className="mt-3 flex-1 text-sm text-ink-2">{s.card}</p>

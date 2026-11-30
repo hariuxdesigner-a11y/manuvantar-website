@@ -60,7 +60,7 @@ export function Footer() {
             <li><Link href="/privacy" className="ulink hover:text-paper">Privacy</Link></li>
           </ul>
         </div>
-        <p className="mt-10 text-xs text-paper/40">© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
+        <p className="mt-10 text-xs text-paper/60">© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
         <div aria-hidden className="mt-14 select-none opacity-[0.08]">
           <Wordmark className="w-full" color="#f5f3ef" />
         </div>

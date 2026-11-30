@@ -30,6 +30,21 @@ export default function ContactPage() {
               <dd className="mt-2 text-lg">{site.address.locality} – {site.address.postalCode}<br />{site.address.region}, {site.address.country}</dd>
             </div>
           </dl>
+          <div className="mt-12 border-t border-line pt-8">
+            <p className="t-label text-muted">What happens next</p>
+            <ol className="mt-5 space-y-5">
+              {[
+                ["We read your brief", "and reply with any questions about scope, audience and timing."],
+                ["We suggest an approach", "with the services that fit, and leave out the ones that don't."],
+                ["You get a written proposal", "with scope, timeline and quote. Nothing starts until you approve it."],
+              ].map(([t, d], i) => (
+                <li key={t} className="flex gap-4">
+                  <span className="grid size-8 shrink-0 place-items-center rounded-full bg-accent-soft font-mono text-xs text-accent">{i + 1}</span>
+                  <p className="text-ink-2"><span className="font-medium text-ink">{t}</span> {d}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
         </div>
         <div className="col-span-12 lg:col-span-6 lg:col-start-7">
           <ContactForm />

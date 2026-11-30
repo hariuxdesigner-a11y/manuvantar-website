@@ -14,13 +14,15 @@ export function HeroCanvas({ className = "" }: { className?: string }) {
     const canvas = ref.current!;
     const ctx = canvas.getContext("2d")!;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    // Phones: lighter canvas and ~30fps so the page stays responsive.
+    const small = window.matchMedia("(max-width: 767px)").matches;
     const accent = getComputedStyle(document.documentElement).getPropertyValue("--color-signal").trim() || "#ff7a33";
 
     let w = 0,
       h = 0,
       dpr = 1;
     const resize = () => {
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      dpr = Math.min(window.devicePixelRatio || 1, small ? 1.25 : 2);
       const r = canvas.getBoundingClientRect();
       w = r.width;
       h = r.height;
@@ -123,9 +125,13 @@ export function HeroCanvas({ className = "" }: { className?: string }) {
 
     let raf = 0;
     let visible = true;
+    let last = 0;
     const loop = (time: number) => {
-      t = time;
-      draw(time);
+      if (!small || time - last > 32) {
+        t = time;
+        last = time;
+        draw(time);
+      }
       raf = requestAnimationFrame(loop);
     };
     const io = new IntersectionObserver(([e]) => {

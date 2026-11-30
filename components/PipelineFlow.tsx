@@ -152,7 +152,7 @@ export function PipelineFlow({ steps }: { steps: PipelineStep[] }) {
               <span className={`t-label transition-colors duration-500 ${on ? "text-accent" : "text-muted"}`}>
                 {String(i + 1).padStart(2, "0")}
               </span>
-              <h3 className={`mt-2 text-xl font-medium tracking-tight transition-colors duration-500 ${on ? "text-ink" : "text-ink/55"}`}>{s.title}</h3>
+              <h3 className={`mt-2 text-xl font-medium tracking-tight transition-colors duration-500 ${on ? "text-ink" : "text-ink/70"}`}>{s.title}</h3>
               <p className={`mt-2 text-[0.95rem] leading-relaxed transition-colors duration-500 ${on ? "text-ink-2" : "text-ink-2/75"}`}>{s.text}</p>
               {s.items && (
                 <ul className="mt-3 flex flex-wrap gap-1.5 xl:block xl:space-y-1">

@@ -9,7 +9,7 @@ export function CapabilityMatrix() {
         <caption className="sr-only">Which Manuvantar services apply to which industries</caption>
         <thead>
           <tr>
-            <th scope="col" className="w-[18%]" />
+            <td className="w-[18%]" aria-hidden="true" />
             {groups.map((g) => (
               <th key={g.id} scope="colgroup" colSpan={g.services.length} className="border-b border-line pb-2 align-bottom">
                 <span className="t-label text-muted">{g.index} / {g.verb}</span>
@@ -49,7 +49,7 @@ export function CapabilityMatrix() {
                           aria-label={`${getService(s)!.name} for ${ind.name}`}
                         />
                       ) : (
-                        <span className="mx-auto block h-px w-2 bg-line-strong" aria-label="Not applicable" />
+                        <><span className="mx-auto block h-px w-2 bg-line-strong" aria-hidden="true" /><span className="sr-only">Not applicable</span></>
                       )}
                     </td>
                   );

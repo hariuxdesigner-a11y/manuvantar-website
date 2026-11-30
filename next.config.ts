@@ -16,7 +16,11 @@ const nextConfig: NextConfig = isPreview
   poweredByHeader: false,
   images: { formats: ["image/avif", "image/webp"] },
   async headers() {
-    return [{ source: "/(.*)", headers: securityHeaders }];
+    return [
+      { source: "/(.*)", headers: securityHeaders },
+      // Explainer videos, posters and captions: cache for a week in browsers and on the CDN.
+      { source: "/video/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }] },
+    ];
   },
   // Preserve rankings for URLs on the previous WordPress site.
   async redirects() {

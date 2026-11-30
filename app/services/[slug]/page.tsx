@@ -9,6 +9,7 @@ import { PipelineFlow } from "@/components/PipelineFlow";
 import { ServiceVideoPlayer } from "@/components/ServiceVideoPlayer";
 import { services, getService, getGroup, servicesInGroup, industriesForService } from "@/lib/content";
 import { articles } from "@/content/insights";
+import { engagementSteps, commonFaqs } from "@/content/engagement";
 import { pageMetadata, serviceLd, faqLd, absoluteUrl } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -49,7 +50,7 @@ export default async function ServicePage({ params }: Props) {
             serviceType: s.seo.primaryKeyword,
             audience: applied.map((a) => a.industryData.name),
           }),
-          faqLd(s.faqs),
+          faqLd([...s.faqs, ...commonFaqs]),
           ...(s.video
             ? [
                 {
@@ -87,23 +88,23 @@ export default async function ServicePage({ params }: Props) {
             <LineReveal as="h1" className="t-h1 mt-6" lines={[s.h1]} />
           </div>
           <div className="col-span-12 flex flex-col justify-end lg:col-span-4">
-            <Reveal delay={0.15}>
+            <div>
               <p className="t-lead text-ink-2">{s.intro}</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link href={`/contact?service=${s.slug}`} className="btn btn-ink">Discuss your project <ArrowUpRight size={16} className="arrow" /></Link>
                 <a href="#applied" className="btn btn-line">Industries</a>
               </div>
-            </Reveal>
+            </div>
           </div>
         </div>
       </section>
-      <Reveal className="shell">
+      <div className="shell">
         {s.video ? (
-          <ServiceVideoPlayer video={s.video} />
+          <ServiceVideoPlayer video={s.video} priority />
         ) : (
           <Plate visual={s.visual} className="aspect-[16/9] w-full md:aspect-[21/9]" alt={`Illustration for ${s.name}`} label={`${g.index} / ${s.shortName}`} />
         )}
-      </Reveal>
+      </div>
 
       {/* Production pipeline (animated infographic) */}
       {s.pipeline && (
@@ -186,6 +187,28 @@ export default async function ServicePage({ params }: Props) {
         </div>
       </section>
 
+      {/* Working together */}
+      <section className="border-t border-line" aria-labelledby="together-h">
+        <div className="shell py-24 md:py-32">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <div>
+              <p className="t-label text-muted">Working together</p>
+              <h2 id="together-h" className="t-h2 mt-4">How a {s.shortName} project runs</h2>
+            </div>
+            <Link href={`/contact?service=${s.slug}`} className="btn btn-ink">Start with a short brief <ArrowRight size={16} className="arrow" /></Link>
+          </div>
+          <ol className="mt-14 grid gap-px border-y border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+            {engagementSteps.map((st, i) => (
+              <Reveal as="li" key={st.n} delay={i * 0.06} className="bg-paper p-6 md:p-8">
+                <span className="grid size-10 place-items-center rounded-full bg-accent-soft font-mono text-sm text-accent">{st.n}</span>
+                <h3 className="mt-6 text-xl tracking-tight">{st.t}</h3>
+                <p className="mt-3 text-ink-2">{st.d}</p>
+              </Reveal>
+            ))}
+          </ol>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="border-t border-line" aria-labelledby="faq-h">
         <div className="shell grid-12 gap-y-10 py-24 md:py-32">
@@ -194,7 +217,7 @@ export default async function ServicePage({ params }: Props) {
             <h2 id="faq-h" className="t-h2 mt-4">Questions about {s.shortName}</h2>
           </div>
           <div className="col-span-12 lg:col-span-8">
-            <FaqList faqs={s.faqs} />
+            <FaqList faqs={[...s.faqs, ...commonFaqs]} />
           </div>
         </div>
       </section>

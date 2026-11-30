@@ -39,7 +39,7 @@ export function ProcessLine({ steps }: { steps: Step[] }) {
               aria-hidden
             />
             <span className={`t-label transition-colors duration-500 ${on ? "text-accent" : "text-muted"}`}>{s.n}</span>
-            <h3 className={`t-h3 mt-4 transition-colors duration-500 md:mt-6 ${on ? "text-ink" : "text-ink/55"}`}>{s.t}</h3>
+            <h3 className={`t-h3 mt-4 transition-colors duration-500 md:mt-6 ${on ? "text-ink" : "text-ink/70"}`}>{s.t}</h3>
             <p className={`mt-3 transition-colors duration-500 ${on ? "text-ink-2" : "text-ink-2/75"}`}>{s.d}</p>
           </li>
         );

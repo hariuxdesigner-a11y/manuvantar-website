@@ -63,10 +63,10 @@ export default async function IndustryPage({ params }: Props) {
             <LineReveal as="h1" className="t-h1 mt-6" lines={[ind.h1]} />
           </div>
           <div className="col-span-12 flex flex-col justify-end lg:col-span-4">
-            <Reveal delay={0.15}>
+            <div>
               <p className="t-lead text-ink-2">{ind.intro}</p>
               <Link href={`/contact?industry=${ind.slug}`} className="btn btn-ink mt-8">Discuss your requirement <ArrowUpRight size={16} className="arrow" /></Link>
-            </Reveal>
+            </div>
           </div>
         </div>
       </section>

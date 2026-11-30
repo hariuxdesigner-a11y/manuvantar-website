@@ -61,7 +61,7 @@ export function CapabilityNetwork() {
         ref={ref}
         viewBox="-270 -50 1540 1080"
         className="h-auto w-full select-none"
-        role="img"
+        role="group"
         aria-label="Diagram connecting Manuvantar's capability groups and services to the industries they serve"
         onMouseLeave={() => setHover(null)}
       >
@@ -194,7 +194,7 @@ export function CapabilityNetwork() {
         <span className="flex items-center gap-2"><span className="inline-block size-3 rounded-full bg-paper" /> Capability group</span>
         <span className="flex items-center gap-2"><span className="inline-block size-3 rounded-full bg-sky" /> Service</span>
         <span className="flex items-center gap-2"><span className="inline-block size-3 rounded-[3px] bg-paper" /> Industry</span>
-        <span className="text-paper/45">Hover a service or industry to trace its connections. Click to open it.</span>
+        <span className="text-paper/60">Hover a service or industry to trace its connections. Click to open it.</span>
       </figcaption>
     </figure>
   );
