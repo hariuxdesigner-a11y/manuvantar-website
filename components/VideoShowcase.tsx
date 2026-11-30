@@ -22,7 +22,7 @@ export function VideoShowcase({ items }: { items: ShowcaseItem[] }) {
       <div className="col-span-12 lg:col-span-4">
         <p className="t-label text-muted" id="showcase-pick">Choose a service</p>
         <ul
-          className="-mx-5 mt-4 flex snap-x gap-2 overflow-x-auto px-5 pb-2 lg:mx-0 lg:block lg:max-h-[34rem] lg:overflow-y-auto lg:px-0 lg:pb-0"
+          className="-mx-5 mt-4 flex snap-x gap-2 overflow-x-auto px-5 pb-2 lg:mx-0 lg:block lg:overflow-visible lg:px-0 lg:pb-0"
           aria-labelledby="showcase-pick"
         >
           {items.map((it, i) => {
@@ -36,7 +36,7 @@ export function VideoShowcase({ items }: { items: ShowcaseItem[] }) {
                     setActive(i);
                     setStarted(true);
                   }}
-                  className={`group flex w-full items-center gap-3 rounded-full border px-4 py-2.5 text-left transition-colors duration-300 lg:rounded-none lg:border-0 lg:px-2 lg:py-3.5 ${
+                  className={`group flex w-full items-center gap-3 rounded-full border px-4 py-2.5 text-left transition-colors duration-300 lg:rounded-none lg:border-0 lg:px-2 lg:py-2.5 ${
                     on ? "border-accent bg-accent text-paper lg:bg-accent-soft lg:text-accent" : "border-line hover:text-accent"
                   }`}
                 >
@@ -57,12 +57,14 @@ export function VideoShowcase({ items }: { items: ShowcaseItem[] }) {
         </ul>
       </div>
       <div className="col-span-12 lg:col-span-8">
+        <div className="lg:sticky lg:top-24">
         <ServiceVideoPlayer key={cur.slug} video={cur.video} autoStart={started} showTranscript={false} label={`Watch: ${cur.name}`} />
         <div className="mt-4 flex flex-wrap items-center justify-between gap-4">
           <p className="t-label text-muted">{cur.group}</p>
           <Link href={`/services/${cur.slug}`} className="ulink inline-flex items-center gap-2 text-sm">
             Explore {cur.name} <ArrowRight size={14} />
           </Link>
+        </div>
         </div>
       </div>
     </div>

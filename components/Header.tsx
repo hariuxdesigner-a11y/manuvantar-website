@@ -258,6 +258,7 @@ function MobileMenu() {
   return (
     <motion.div
       id="mobile-menu"
+      data-lenis-prevent
       className="fixed inset-0 top-[4.5rem] z-10 overflow-y-auto bg-paper lg:hidden"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
