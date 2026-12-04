@@ -128,7 +128,7 @@ export function ContactForm() {
       </div>
       <div className="sm:col-span-2">
         <label className="flex items-start gap-3 text-sm text-ink-2">
-          <input type="checkbox" name="consent" className="mt-0.5 size-4 accent-[var(--color-accent)]" aria-invalid={!!errors.consent} aria-describedby={errors.consent ? "consent-error" : undefined} />
+          <input type="checkbox" name="consent" className="mt-0.5 size-5 shrink-0 accent-[var(--color-accent)]" aria-invalid={!!errors.consent} aria-describedby={errors.consent ? "consent-error" : undefined} />
           <span>I agree that Manuvantar Technologies may use these details to respond to my enquiry. See the <a href="/privacy" className="underline">privacy policy</a>.</span>
         </label>
         {err("consent")}

@@ -14,6 +14,8 @@ const nextConfig: NextConfig = isPreview
   ? { output: "export", trailingSlash: true, images: { unoptimized: true }, env: { NEXT_PUBLIC_STATIC_PREVIEW: "1" } }
   : {
   poweredByHeader: false,
+  // The share-card route reads the Geist font files at runtime.
+  outputFileTracingIncludes: { "/og": ["./node_modules/geist/dist/fonts/geist-sans/*.ttf", "./node_modules/geist/dist/fonts/geist-mono/GeistMono-Regular.ttf"] },
   images: { formats: ["image/avif", "image/webp"] },
   async headers() {
     return [
@@ -25,7 +27,11 @@ const nextConfig: NextConfig = isPreview
   // Preserve rankings for URLs on the previous WordPress site.
   async redirects() {
     return [
+      // Old WordPress site (manuvantar.com/wp-sitemap.xml): /, /services/, /contact/ already match.
       { source: "/about-2", destination: "/about", permanent: true },
+      { source: "/author/:path*", destination: "/about", permanent: true },
+      { source: "/feed", destination: "/insights", permanent: true },
+      { source: "/home", destination: "/", permanent: true },
       { source: "/services/2d-3d-animation-visualisation", destination: "/services/3d-product-animation-simulation", permanent: true },
       { source: "/about-2/", destination: "/about", permanent: true },
     ];

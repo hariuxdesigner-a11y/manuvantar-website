@@ -105,7 +105,7 @@ export function Header() {
                       </Link>
                       <button
                         type="button"
-                        className="-ml-2 grid size-6 place-items-center text-muted hover:text-ink"
+                        className="-ml-1 grid size-8 place-items-center rounded-full text-muted hover:bg-paper-2 hover:text-ink"
                         aria-expanded={open === item.menu}
                         aria-controls={`menu-${item.menu}`}
                         aria-label={`Show ${item.label} menu`}

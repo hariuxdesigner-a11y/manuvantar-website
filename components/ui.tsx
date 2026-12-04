@@ -56,11 +56,15 @@ export function SectionHead({
       </div>
       <div className="col-span-12 md:col-span-9">
         <LineReveal as={as} className={as === "h1" ? "t-h1" : "t-h2"} lines={Array.isArray(title) ? title : [title]} />
-        {intro && (
-          <Reveal delay={0.1}>
+        {intro &&
+          (as === "h1" ? (
+            // Page hero: show the intro at once (it is the page's main paint).
             <div className="t-lead mt-6 max-w-3xl text-ink-2">{intro}</div>
-          </Reveal>
-        )}
+          ) : (
+            <Reveal delay={0.1}>
+              <div className="t-lead mt-6 max-w-3xl text-ink-2">{intro}</div>
+            </Reveal>
+          ))}
         {children}
       </div>
     </div>

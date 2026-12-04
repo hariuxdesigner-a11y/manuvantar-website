@@ -20,6 +20,10 @@ export function pageMetadata({
   publishedTime?: string;
 }): Metadata {
   const url = absoluteUrl(path);
+  // Branded share card: page title (without the site suffix) plus a section label.
+  const section = path.startsWith("/services/") ? "Service" : path.startsWith("/industries/") ? "Industry" : path.startsWith("/insights/") ? "Insight" : "Manuvantar Technologies";
+  const cardTitle = title.split(/ [|–—] /)[0];
+  const image = { url: `/og?t=${encodeURIComponent(cardTitle)}&e=${encodeURIComponent(section)}`, width: 1200, height: 630, alt: cardTitle };
   return {
     title: { absolute: title },
     description,
@@ -32,9 +36,10 @@ export function pageMetadata({
       siteName: site.name,
       locale: "en_IN",
       type,
+      images: [image],
       ...(publishedTime ? { publishedTime } : {}),
     },
-    twitter: { card: "summary_large_image", title, description },
+    twitter: { card: "summary_large_image", title, description, images: [image.url] },
   };
 }
 

@@ -27,7 +27,7 @@ export function Footer() {
                 <ul className="mt-4 space-y-2.5">
                   {g.services.map((s) => (
                     <li key={s}>
-                      <Link href={`/services/${s}`} className="ulink text-sm text-paper/80 hover:text-paper">{getService(s)!.shortName}</Link>
+                      <Link href={`/services/${s}`} className="ulink inline-block py-1 text-sm text-paper/80 hover:text-paper">{getService(s)!.shortName}</Link>
                     </li>
                   ))}
                 </ul>
@@ -40,7 +40,7 @@ export function Footer() {
             <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2.5">
               {industries.map((i) => (
                 <li key={i.slug}>
-                  <Link href={`/industries/${i.slug}`} className="ulink text-sm text-paper/80 hover:text-paper">{i.shortName}</Link>
+                  <Link href={`/industries/${i.slug}`} className="ulink inline-block py-1 text-sm text-paper/80 hover:text-paper">{i.shortName}</Link>
                 </li>
               ))}
             </ul>
