@@ -1,4 +1,5 @@
-import type { NextConfig } from "next";
+/** @type {import("next").NextConfig} */
+// Plain JavaScript (not .ts) so hosts without the native Next.js compiler (e.g. Hostinger shared Node.js) can load it.
 
 const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
@@ -10,7 +11,7 @@ const securityHeaders = [
 // STATIC_PREVIEW=1 builds a static export for design previews (no API routes, headers or redirects).
 const isPreview = process.env.STATIC_PREVIEW === "1";
 
-const nextConfig: NextConfig = isPreview
+const nextConfig = isPreview
   ? { output: "export", trailingSlash: true, images: { unoptimized: true }, env: { NEXT_PUBLIC_STATIC_PREVIEW: "1" } }
   : {
   poweredByHeader: false,
