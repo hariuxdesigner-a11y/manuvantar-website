@@ -28,6 +28,8 @@ const nextConfig = isPreview
   // Preserve rankings for URLs on the previous WordPress site.
   async redirects() {
     return [
+      // One canonical host: www.manuvantar.com → manuvantar.com
+      { source: "/:path*", has: [{ type: "host", value: "www.manuvantar.com" }], destination: "https://manuvantar.com/:path*", permanent: true },
       // Old WordPress site (manuvantar.com/wp-sitemap.xml): /, /services/, /contact/ already match.
       { source: "/about-2", destination: "/about", permanent: true },
       { source: "/author/:path*", destination: "/about", permanent: true },
