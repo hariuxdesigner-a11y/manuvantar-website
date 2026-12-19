@@ -15,7 +15,8 @@ import { VideoShowcase } from "@/components/VideoShowcase";
 import { groups, industries, services, servicesInGroup, featuredConnections, industriesForService, orderedServices, getGroup } from "@/lib/content";
 import { publishedProjects } from "@/content/work";
 import { articles } from "@/content/insights";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, absoluteUrl } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 
 export const metadata = pageMetadata({
   title: "Manuvantar Technologies | Technology & Engineering Solutions",
@@ -38,6 +39,21 @@ export default function Home() {
   const showcase = withVideo.map((s) => ({ slug: s.slug, name: s.shortName, group: `${getGroup(s.group).index} / ${getGroup(s.group).verb}`, video: s.video! }));
   return (
     <>
+      <JsonLd
+        data={[
+          {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            name: "Manuvantar Technologies services",
+            itemListElement: orderedServices().map((sv, n) => ({
+              "@type": "ListItem",
+              position: n + 1,
+              name: sv.name,
+              url: absoluteUrl(`/services/${sv.slug}`),
+            })),
+          },
+        ]}
+      />
       {/* ── HERO */}
       <section className="relative min-h-[100svh] overflow-hidden pt-[4.5rem]">
         <HeroCanvas className="absolute right-[-30%] top-[4%] h-[60vh] w-[110vw] opacity-30 md:right-[-6%] md:top-[6%] md:h-[88vh] md:w-[62vw]" />

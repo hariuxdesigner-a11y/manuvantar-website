@@ -22,6 +22,8 @@ const nextConfig = isPreview
   async headers() {
     return [
       { source: "/(.*)", headers: securityHeaders },
+      // RFC 8288 Link header: points agents at the site's Markdown summary.
+      { source: "/", headers: [{ key: "Link", value: '</llms.txt>; rel="alternate"; type="text/markdown"; title="LLM summary"' }] },
       // Explainer videos, posters and captions: cache for a week in browsers and on the CDN.
       { source: "/video/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }] },
     ];

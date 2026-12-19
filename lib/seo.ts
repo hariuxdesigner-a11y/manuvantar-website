@@ -29,7 +29,8 @@ export function pageMetadata({
     title: { absolute: title },
     description,
     keywords,
-    alternates: { canonical: url },
+    // The Markdown version (for AI agents) is advertised next to the canonical HTML page.
+    alternates: { canonical: url, ...(hasMarkdown(path) ? { types: { "text/markdown": `/md${path === "/" ? "" : path}` } } : {}) },
     openGraph: {
       title,
       description,
@@ -43,6 +44,10 @@ export function pageMetadata({
     twitter: { card: "summary_large_image", title, description, images: [image.url] },
   };
 }
+
+const hasMarkdown = (path: string) =>
+  ["/", "/services", "/industries", "/about", "/contact", "/insights"].includes(path) ||
+  /^\/(services|industries|insights)\/[a-z0-9-]+$/.test(path);
 
 // ── JSON-LD builders
 export const organizationLd = () => ({
