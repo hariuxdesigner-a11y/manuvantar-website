@@ -49,6 +49,8 @@ export default async function ServicePage({ params }: Props) {
             path: `/services/${s.slug}`,
             serviceType: s.seo.primaryKeyword,
             audience: applied.map((a) => a.industryData.name),
+            category: `${getGroup(s.group).verb}: ${getGroup(s.group).name}`,
+            offerings: s.offerings,
           }),
           faqLd([...s.faqs, ...commonFaqs]),
           ...(s.video
@@ -105,6 +107,29 @@ export default async function ServicePage({ params }: Props) {
           <Plate visual={s.visual} className="aspect-[16/9] w-full md:aspect-[21/9]" alt={`Illustration for ${s.name}`} label={`${g.index} / ${s.shortName}`} />
         )}
       </div>
+
+      {/* At a glance: short, self-contained answers (useful to readers and to AI answer engines) */}
+      <section className="shell pt-16 md:pt-20" aria-labelledby="glance-h">
+        <h2 id="glance-h" className="t-label text-muted">{s.shortName} at a glance</h2>
+        <dl className="mt-6 grid gap-px border-y border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            { k: "What it is", v: s.card },
+            {
+              k: "Who it is for",
+              v: applied.length
+                ? `Organisations in ${applied.map((a) => a.industryData.name).join(", ").replace(/, ([^,]*)$/, " and $1")}.`
+                : "Organisations of any sector with this requirement.",
+            },
+            { k: "What is included", v: `${s.offerings.map((o) => o.title).join(", ").replace(/, ([^,]*)$/, " and $1")}.` },
+            { k: "How to start", v: `Send a short brief to ${"info@manuvantar.com"} or through the contact form. You get a written scope, timeline and quote before any work begins.` },
+          ].map((it) => (
+            <div key={it.k} className="bg-paper p-6">
+              <dt className="text-sm font-medium text-ink">{it.k}</dt>
+              <dd className="mt-2 text-ink-2">{it.v}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
 
       {/* Production pipeline (animated infographic) */}
       {s.pipeline && (

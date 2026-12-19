@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { site } from "@/content/site";
+import { groups, servicesInGroup, orderedServices } from "@/lib/content";
 import type { Faq } from "@/content/types";
 
 export const absoluteUrl = (path = "/") => new URL(path, site.url).toString();
@@ -49,10 +50,33 @@ export const organizationLd = () => ({
   "@type": "Organization",
   "@id": absoluteUrl("/#organization"),
   name: site.name,
+  alternateName: [site.shortName, "Manuvantar Tech"],
   url: site.url,
   email: site.email,
   description: site.description,
-  logo: absoluteUrl("/icon.svg"),
+  slogan: "Technology, Engineering & Digital Experiences. Connected.",
+  logo: { "@type": "ImageObject", url: absoluteUrl("/logo.png"), width: 512, height: 512 },
+  image: absoluteUrl("/opengraph-image"),
+  contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: site.email, areaServed: "IN", availableLanguage: ["English"] }],
+  areaServed: { "@type": "Country", name: "India" },
+  // Topics the company works in: helps assistants place it in the right category.
+  knowsAbout: [
+    ...orderedServices().map((sv) => sv.name),
+    "Digital twins", "3D product animation", "Engineering simulation", "Augmented reality", "Virtual reality",
+    "2D and 3D animation", "Explainer videos", "AI agents", "Intelligent automation", "3D concrete printing",
+  ],
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Services",
+    itemListElement: groups.map((g) => ({
+      "@type": "OfferCatalog",
+      name: `${g.verb}: ${g.name}`,
+      itemListElement: servicesInGroup(g.id).map((sv) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", name: sv.name, url: absoluteUrl(`/services/${sv.slug}`) },
+      })),
+    })),
+  },
   address: {
     "@type": "PostalAddress",
     addressLocality: site.address.locality,
@@ -83,7 +107,15 @@ export const breadcrumbLd = (items: { name: string; path: string }[]) => ({
   })),
 });
 
-export const serviceLd = (s: { name: string; description: string; path: string; serviceType: string; audience?: string[] }) => ({
+export const serviceLd = (s: {
+  name: string;
+  description: string;
+  path: string;
+  serviceType: string;
+  audience?: string[];
+  category?: string;
+  offerings?: { title: string; items: string[] }[];
+}) => ({
   "@context": "https://schema.org",
   "@type": "Service",
   name: s.name,
@@ -92,9 +124,31 @@ export const serviceLd = (s: { name: string; description: string; path: string; 
   url: absoluteUrl(s.path),
   provider: { "@id": absoluteUrl("/#organization") },
   areaServed: { "@type": "Country", name: "India" },
+  ...(s.category ? { category: s.category } : {}),
   ...(s.audience?.length
     ? { audience: s.audience.map((a) => ({ "@type": "BusinessAudience", audienceType: a })) }
     : {}),
+  ...(s.offerings?.length
+    ? {
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: `${s.name}: what is included`,
+          itemListElement: s.offerings.map((o) => ({
+            "@type": "OfferCatalog",
+            name: o.title,
+            itemListElement: o.items.map((it) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: it } })),
+          })),
+        },
+      }
+    : {}),
+});
+
+export const aboutPageLd = () => ({
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  url: absoluteUrl("/about"),
+  name: `About ${site.name}`,
+  mainEntity: { "@id": absoluteUrl("/#organization") },
 });
 
 export const faqLd = (faqs: Faq[]) => ({

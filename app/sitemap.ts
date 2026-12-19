@@ -7,7 +7,8 @@ import { publishedProjects } from "@/content/work";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  // Date of the last content update; change it when pages are edited (a build date would mark every page as new on each deploy).
+  const now = new Date("2026-12-19");
   const u = (path: string, priority: number, lastModified: Date = now): MetadataRoute.Sitemap[number] => ({
     url: `${site.url}${path}`,
     lastModified,

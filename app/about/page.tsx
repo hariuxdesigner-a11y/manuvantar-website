@@ -4,7 +4,10 @@ import { Reveal, LineReveal } from "@/components/Reveal";
 import { Breadcrumbs, SectionHead, CtaBand } from "@/components/ui";
 import { Plate } from "@/components/Plate";
 import { groups, servicesInGroup, industries } from "@/lib/content";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, aboutPageLd } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { site } from "@/content/site";
+import { orderedServices } from "@/lib/content";
 
 export const metadata = pageMetadata({
   title: "About Us | Manuvantar Technologies, Hyderabad",
@@ -33,6 +36,27 @@ export default function AboutPage() {
             title={["Bringing Technology,", "Engineering and Digital", "Capabilities Together."]}
           />
         </div>
+      </section>
+
+      {/* Company facts: verified details only, stated the same way everywhere */}
+      <section className="shell pb-16" aria-labelledby="facts-h">
+        <JsonLd data={[aboutPageLd()]} />
+        <h2 id="facts-h" className="t-label text-muted">Company facts</h2>
+        <dl className="mt-6 grid gap-px border-y border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            { k: "Name", v: site.name },
+            { k: "What we are", v: "A multidisciplinary technology company covering communication, visualisation, engineering, software and AI, and 3D construction printing." },
+            { k: "Based in", v: `${site.address.locality}, ${site.address.region} ${site.address.postalCode}, ${site.address.country}` },
+            { k: "Services", v: `${orderedServices().length} services in ${groups.length} capability groups: ${groups.map((g) => g.verb).join(", ").replace(/, ([^,]*)$/, " and $1")}.` },
+            { k: "Industries", v: `${industries.length} industries, from pharmaceuticals and healthcare to aviation, education and media.` },
+            { k: "Contact", v: site.email },
+          ].map((it) => (
+            <div key={it.k} className="bg-paper p-6">
+              <dt className="text-sm font-medium text-ink">{it.k}</dt>
+              <dd className="mt-2 text-ink-2">{it.v}</dd>
+            </div>
+          ))}
+        </dl>
       </section>
 
       <section id="overview" className="scroll-mt-20 border-t border-line" aria-labelledby="overview-h">

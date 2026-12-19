@@ -74,6 +74,26 @@ export default async function IndustryPage({ params }: Props) {
         <Plate visual={ind.visual} tone="dark" className="aspect-[16/9] w-full md:aspect-[21/9]" alt={`Illustration for ${ind.name}`} label={ind.name} />
       </Reveal>
 
+      {/* At a glance: short, self-contained answers (useful to readers and to AI answer engines) */}
+      <section className="shell pt-16 md:pt-20" aria-labelledby="glance-h">
+        <h2 id="glance-h" className="t-label text-muted">{ind.shortName} at a glance</h2>
+        <dl className="mt-6 grid gap-px border-y border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            { k: "What Manuvantar does here", v: ind.card },
+            {
+              k: "Relevant services",
+              v: `${grouped.flatMap((g) => g.items.map((c) => c.serviceData.shortName)).filter((n, i, a) => a.indexOf(n) === i).join(", ").replace(/, ([^,]*)$/, " and $1")}.`,
+            },
+            { k: "How to start", v: "Send a short brief to info@manuvantar.com or through the contact form. You get a written scope, timeline and quote before any work begins." },
+          ].map((it) => (
+            <div key={it.k} className="bg-paper p-6">
+              <dt className="text-sm font-medium text-ink">{it.k}</dt>
+              <dd className="mt-2 text-ink-2">{it.v}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
       {/* Challenges */}
       <section className="shell py-24 md:py-32" aria-labelledby="challenges-h">
         <div className="grid-12 gap-y-6">
